@@ -21,18 +21,23 @@ jobs:
           set -e
           falhou=0
 
-          for alvo in "auth/v1/settings" "rest/v1/"; do
+          # IMPORTANTE: tem de ser uma consulta real a uma tabela.
+          # Pedidos a /auth/v1/settings ou /rest/v1/ nao tocam na base de
+          # dados e o Supabase na~o os conta como atividade - foi por isso
+          # que o projeto pausou mesmo com este robo a correr.
+          for alvo in "rest/v1/report_access?select=report_id&limit=1" \
+                      "rest/v1/access_log?select=id&limit=1"; do
             codigo=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 \
                       "$URL/$alvo" -H "apikey: $KEY")
             echo "$alvo -> HTTP $codigo"
             case "$codigo" in
-              2*|3*|4*) ;;            # respondeu: o projeto esta acordado
-              *) falhou=1 ;;          # 000/5xx: nao respondeu
+              2*) ;;                  # consulta feita: a base respondeu
+              *) falhou=1 ;;
             esac
           done
 
           if [ "$falhou" = "1" ]; then
-            echo "::error::O Supabase nao respondeu. O projeto pode estar pausado - reative em supabase.com."
+            echo "::error::O Supabase nao respondeu a uma consulta. O projeto pode estar pausado - reative em supabase.com."
             exit 1
           fi
-          echo "Supabase acordado."
+          echo "Supabase acordado (consulta a base feita)."
