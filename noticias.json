@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T19:40:15+00:00",
+ "atualizado": "2026-12-02T03:26:07+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
  "fontes_com_falha": [],
@@ -69,6 +69,34 @@
   }
  ],
  "clientes": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Paradies Lagardère appoints Alea LaRocque to senior business development role",
+   "url": "https://moodiedavittreport.com/paradies-lagardere-appoints-alea-larocque-to-senior-business-development-role/?utm_source=rss&utm_medium=rss&utm_campaign=paradies-lagardere-appoints-alea-larocque-to-senior-business-development-role",
+   "data": "2026-12-01T17:43:41+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "WiTR+ and Lagardère Travel Retail draw more than 300 attendees to Paris leadership event",
+   "url": "https://moodiedavittreport.com/witr-and-lagardere-travel-retail-draw-more-than-300-attendees-to-paris-leadership-event/?utm_source=rss&utm_medium=rss&utm_campaign=witr-and-lagardere-travel-retail-draw-more-than-300-attendees-to-paris-leadership-event",
+   "data": "2026-12-01T17:20:42+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "People Moves: Carolina Viviani named Thélios Americas TR Manager; Lagardère Travel Retail promotes Joyce Popall to senior Netherlands role",
+   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
+   "data": "2026-12-01T14:33:42+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Lagardère AWPL opens Trader & Co at Sunshine Coast Airport",
+   "url": "https://www.dfnionline.com/brand-news/food-beverage/lagardere-awpl-opens-trader-co-at-sunshine-coast-airport-01-12-2026/",
+   "data": "2026-12-01T11:29:39+00:00",
+   "tipo": "clientes"
+  },
   {
    "fonte": "TRBusiness",
    "titulo": "Avolta to bring PDL Coffee Co. to Dubai International",
@@ -743,6 +771,125 @@
   }
  ],
  "noticias": [
+  {
+   "fonte": "TRBusiness",
+   "titulo": "JFK T6 opens with a distinctly New York-led commercial vision",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/jfk-t6-opens-with-a-distinctly-new-york-led-commercial-vision/286257",
+   "data": "2026-12-01T23:49:34+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "New York JFK Airport Terminal 6 opens with diverse, locally-inspired commercial blend",
+   "url": "https://moodiedavittreport.com/new-york-jfk-airport-terminal-6-opens-with-diverse-locally-inspired-commercial-blend/?utm_source=rss&utm_medium=rss&utm_campaign=new-york-jfk-airport-terminal-6-opens-with-diverse-locally-inspired-commercial-blend",
+   "data": "2026-12-01T20:42:09+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Chicago O’Hare Airport launches tender for 26 concessions across two concourses",
+   "url": "https://moodiedavittreport.com/chicago-ohare-airport-launches-tender-for-26-concessions-across-two-concourses/?utm_source=rss&utm_medium=rss&utm_campaign=chicago-ohare-airport-launches-tender-for-26-concessions-across-two-concourses",
+   "data": "2026-12-01T19:16:22+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "VIEW ON DEMAND: How airports are turning self-care into a commercial opportunity",
+   "url": "https://www.trbusiness.com/sustainability/view-on-demand-how-airports-are-turning-self-care-into-a-commercial-cpportunity/286243",
+   "data": "2026-12-01T18:18:14+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "ACI World: Passenger wellbeing takes centre stage in 2027",
+   "url": "https://www.trbusiness.com/regional-news/international/aci-world-passenger-wellbeing-takes-centre-stage-in-2027/286059",
+   "data": "2026-12-01T15:00:25+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Chicago O’Hare seeks proposals for 26 F&B and retail concessions",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/chicago-ohare-seeks-proposals-for-26-fb-and-retail-concessions-in-new-concourses/286226",
+   "data": "2026-12-01T14:55:00+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Images of the Day: Venchi’s largest boutique at sea sets sail on MSC World Asia",
+   "url": "https://moodiedavittreport.com/images-of-the-day-venchis-largest-store-at-sea-sets-sail-on-msc-world-asia/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-venchis-largest-store-at-sea-sets-sail-on-msc-world-asia",
+   "data": "2026-12-01T14:21:17+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "On location: Lola Casademunt sets sights on travel retail expansion",
+   "url": "https://moodiedavittreport.com/on-location-lola-casademunt-sets-sights-on-travel-retail-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=on-location-lola-casademunt-sets-sights-on-travel-retail-expansion",
+   "data": "2026-12-01T13:26:46+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "The feel-good factor: Bringing a fresh approach to suncare in travel retail",
+   "url": "https://www.trbusiness.com/regional-news/international/the-feel-good-factor-bringing-a-fresh-approach-to-suncare-in-travel-retail/286006",
+   "data": "2026-12-01T13:00:31+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Moët Hennessy targets 30 million travellers with Hennessy X.O OOH media campaign in Asia Pacific",
+   "url": "https://moodiedavittreport.com/moet-hennessy-targets-30-million-travellers-with-hennessy-x-o-ooh-media-campaign-in-asia-pacific/?utm_source=rss&utm_medium=rss&utm_campaign=moet-hennessy-targets-30-million-travellers-with-hennessy-x-o-ooh-media-campaign-in-asia-pacific",
+   "data": "2026-12-01T12:42:37+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "SSP accelerates Asia Pacific expansion with airport openings in New Zealand, Thailand and Indonesia",
+   "url": "https://moodiedavittreport.com/a-taste-of-vietnam-rolld-extends-ssp-partnership-with-auckland-airport-opening/?utm_source=rss&utm_medium=rss&utm_campaign=a-taste-of-vietnam-rolld-extends-ssp-partnership-with-auckland-airport-opening",
+   "data": "2026-12-01T12:19:28+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Onboard Retail extends inflight services contract with Ryanair",
+   "url": "https://moodiedavittreport.com/onboard-retail-extends-inflight-services-contract-with-ryanair/?utm_source=rss&utm_medium=rss&utm_campaign=onboard-retail-extends-inflight-services-contract-with-ryanair",
+   "data": "2026-12-01T11:10:12+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "From Kunafa to Jabuticaba: how world flavours are leading the way in confectionery",
+   "url": "https://www.dfnionline.com/dfni-blog-comment/from-kunafa-to-jabuticaba-how-world-flavours-are-leading-the-way-01-12-2026/",
+   "data": "2026-12-01T11:00:59+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Onboard Retail secures extended contract with Ryanair",
+   "url": "https://www.dfnionline.com/brand-news/food-beverage/onboard-retail-secures-extended-contract-with-ryanair-01-12-2026/",
+   "data": "2026-12-01T10:49:29+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "“We work in generations, not quarters”: Mars Wrigley ITR share long-term ESG achievements",
+   "url": "https://www.dfnionline.com/csr/we-work-in-generations-not-quarters-mars-wrigley-itr-share-long-term-esg-achievements-01-12-2026/",
+   "data": "2026-12-01T10:17:07+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "“Customers don’t shop by category, they shop by need-state”",
+   "url": "https://www.trbusiness.com/sustainability/customers-dont-shop-by-category-they-shop-by-need-state/285426",
+   "data": "2026-12-01T10:00:51+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Enter the Travel Retail Awards; limited-time 10th anniversary rate available",
+   "url": "https://www.trbusiness.com/regional-news/international/enter-the-travel-retail-awards-limited-time-10th-anniversary-rate-available/286183",
+   "data": "2026-12-01T09:20:45+00:00",
+   "tipo": "noticia"
+  },
   {
    "fonte": "DFNI",
    "titulo": "MEADFA 2026: Agzoul calls for agility and resilience amid regional uncertainty",
@@ -2947,14 +3094,21 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-11-30T19:40:15.449360+00:00",
+   "data": "2026-12-02T03:26:07.106770+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-11-30T19:40:15.449360+00:00",
+   "data": "2026-12-02T03:26:07.106770+00:00",
+   "tipo": "estudo"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "VIEW ON DEMAND: TR Wellbeing Intelligence Report by m1nd-set",
+   "url": "https://www.trbusiness.com/sustainability/view-on-demand-tr-wellbeing-intelligence-report-by-m1nd-set/286234",
+   "data": "2026-12-01T17:33:25+00:00",
    "tipo": "estudo"
   },
   {
