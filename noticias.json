@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T03:26:07+00:00",
+ "atualizado": "2026-12-03T08:07:50+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
  "fontes_com_falha": [],
@@ -69,6 +69,27 @@
   }
  ],
  "clientes": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "2026 Recap: Lotte Duty Free rounds up online bestsellers for festive shopping push",
+   "url": "https://moodiedavittreport.com/2026-recap-lotte-duty-free-rounds-up-online-bestsellers-for-festive-shopping-push/?utm_source=rss&utm_medium=rss&utm_campaign=2026-recap-lotte-duty-free-rounds-up-online-bestsellers-for-festive-shopping-push",
+   "data": "2026-12-03T05:55:19+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "WiTR+ and Lagardère champion female leadership at Paris event",
+   "url": "https://www.trbusiness.com/regional-news/europe/witr-and-lagardere-champion-female-leadership-at-paris-event/286310",
+   "data": "2026-12-02T16:25:18+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Seja Coffee expands Lotte Duty Free presence to Incheon",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/seja-coffee-expands-lotte-duty-free-presence-to-incheon/286305",
+   "data": "2026-12-02T15:02:57+00:00",
+   "tipo": "clientes"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Paradies Lagardère appoints Alea LaRocque to senior business development role",
@@ -771,6 +792,153 @@
   }
  ],
  "noticias": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Qatar Duty Free announces founding support for SwanSong Smiles Charity Dinner in Singapore",
+   "url": "https://moodiedavittreport.com/qatar-duty-free-announces-founding-support-for-swansong-smiles-charity-dinner/?utm_source=rss&utm_medium=rss&utm_campaign=qatar-duty-free-announces-founding-support-for-swansong-smiles-charity-dinner",
+   "data": "2026-12-03T07:04:35+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Melbourne Airport unveils fresh retail mix as T1 Crossing opens at Qantas-dedicated domestic terminal",
+   "url": "https://moodiedavittreport.com/melbourne-airport-unveils-fresh-retail-mix-as-t1-crossing-opens-at-qantas-dedicated-domestic-terminal/?utm_source=rss&utm_medium=rss&utm_campaign=melbourne-airport-unveils-fresh-retail-mix-as-t1-crossing-opens-at-qantas-dedicated-domestic-terminal",
+   "data": "2026-12-03T05:48:57+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Guest article: James Prescott on the line that didn’t come back",
+   "url": "https://moodiedavittreport.com/guest-article-the-line-that-didnt-come-back/?utm_source=rss&utm_medium=rss&utm_campaign=guest-article-the-line-that-didnt-come-back",
+   "data": "2026-12-03T04:44:36+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Interview: How KIX is adapting to a fast-changing passenger mix",
+   "url": "https://moodiedavittreport.com/interview-how-kix-is-adapting-to-a-fast-changing-passenger-mix/?utm_source=rss&utm_medium=rss&utm_campaign=interview-how-kix-is-adapting-to-a-fast-changing-passenger-mix",
+   "data": "2026-12-03T04:39:09+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Exclusive: Vantage’s Sammy Patel on the retail strategy shaping JFK T6",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/exclusive-vantages-sammy-patel-on-the-retail-strategy-shaping-jfk-t6/286326",
+   "data": "2026-12-02T23:57:52+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Inside JFK Airport Terminal 6 as it officially opens",
+   "url": "https://www.dfnionline.com/latest-news/inside-jfk-airport-terminal-6-as-it-officially-opens-02-12-2026/",
+   "data": "2026-12-02T15:03:32+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Kansai Airports Retail & Services names Nicolas Savary Corporate EVP",
+   "url": "https://www.dfnionline.com/latest-news/kansai-airports-retail-services-names-nicolas-savary-corporate-evp-02-12-2026/",
+   "data": "2026-12-02T14:57:39+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Kansai Airport relaunches KIX Online Store",
+   "url": "https://www.dfnionline.com/latest-news/kansai-airport-relaunches-kix-online-store-02-12-2026/",
+   "data": "2026-12-02T14:28:24+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Maison Valentino finds a new home at Istanbul Airport with IGA and Unifree Duty Free",
+   "url": "https://moodiedavittreport.com/maison-valentino-finds-a-new-home-at-istanbul-airport-with-iga-and-unifree-duty-free/?utm_source=rss&utm_medium=rss&utm_campaign=maison-valentino-finds-a-new-home-at-istanbul-airport-with-iga-and-unifree-duty-free",
+   "data": "2026-12-02T14:27:01+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Valentino opens new boutique at Istanbul Airport",
+   "url": "https://www.trbusiness.com/regional-news/europe/valentino-opens-new-boutique-at-istanbul-airport/286298",
+   "data": "2026-12-02T14:07:33+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Penfolds and Troye Sivan unveil festive gifting collection",
+   "url": "https://www.trbusiness.com/regional-news/international/penfolds-and-troye-sivan-unveil-festive-gifting-collection/286286",
+   "data": "2026-12-02T13:25:30+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "VIEW ON DEMAND: Turning beauty into a feel-good experience in travel retail",
+   "url": "https://www.trbusiness.com/sustainability/view-on-demand-turning-beauty-into-a-feel-good-experience-in-travel-retail/286292",
+   "data": "2026-12-02T13:15:25+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Images of the Day: Is Hong Kong International’s Winter Wonderland the best airport Christmas activation ever?",
+   "url": "https://moodiedavittreport.com/images-of-the-day-is-hong-kong-internationals-winter-wonderland-the-greatest-ever-airport-christmas-activation/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-is-hong-kong-internationals-winter-wonderland-the-greatest-ever-airport-christmas-activation",
+   "data": "2026-12-02T13:01:05+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Beyond the boarding gate: Rituals sets its sights on Mind Oasis expansion",
+   "url": "https://www.trbusiness.com/regional-news/international/beyond-the-boarding-gate-rituals-sets-its-sights-on-mind-oasis-expansion/286023",
+   "data": "2026-12-02T13:00:30+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Penfolds unwraps second Troye Sivan collaboration in global travel retail",
+   "url": "https://moodiedavittreport.com/penfolds-unwraps-second-troye-sivan-collaboration-in-global-travel-retail/?utm_source=rss&utm_medium=rss&utm_campaign=penfolds-unwraps-second-troye-sivan-collaboration-in-global-travel-retail",
+   "data": "2026-12-02T12:59:55+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Blueprint: Putting the human touch back into travel retail",
+   "url": "https://www.trbusiness.com/regional-news/international/blueprint-putting-the-human-touch-back-into-travel-retail/286268",
+   "data": "2026-12-02T12:12:43+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Beluga Vodka launches Dubai Duty Free exclusive",
+   "url": "https://www.trbusiness.com/regional-news/middle-east/beluga-vodka-launches-dubai-duty-free-exclusive/286275",
+   "data": "2026-12-02T11:14:35+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Penfolds & Troye Sivan debut new collaboration in travel retail",
+   "url": "https://www.dfnionline.com/brand-news/penfolds-troye-sivan-debut-new-collaboration-in-travel-retail-02-12-2026/",
+   "data": "2026-12-02T10:07:12+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "L’Occitane en Provence introduces power nap concept for travelling consumers",
+   "url": "https://www.trbusiness.com/sustainability/loccitane-en-provence-introduces-power-nap-concept-for-travelling-consumers/285597",
+   "data": "2026-12-02T10:00:55+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Women’s leadership and career progression in focus at Paris WITR event",
+   "url": "https://www.dfnionline.com/brand-news/cosmetics/womens-leadership-and-career-progression-in-focus-at-paris-witr-event-02-12-2026/",
+   "data": "2026-12-02T10:00:55+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "TFWA to publish book marking 80 years of travel retail",
+   "url": "https://www.dfnionline.com/latest-news/tfwa-to-publish-book-marking-80-years-of-travel-retail-02-12-2026/",
+   "data": "2026-12-02T09:39:40+00:00",
+   "tipo": "noticia"
+  },
   {
    "fonte": "TRBusiness",
    "titulo": "JFK T6 opens with a distinctly New York-led commercial vision",
@@ -3003,90 +3171,6 @@
    "url": "https://moodiedavittreport.com/new-growth-models-and-duty-free-innovation-in-focus-at-key-chinese-airport-commercial-and-duty-free-summit/?utm_source=rss&utm_medium=rss&utm_campaign=new-growth-models-and-duty-free-innovation-in-focus-at-key-chinese-airport-commercial-and-duty-free-summit",
    "data": "2026-11-03T08:18:43+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "All-star: Oriental Club Lounge supervisor Miao Shu-na wins global Priority Pass award",
-   "url": "https://moodiedavittreport.com/oriental-club-lounge-supervisor-miao-shu-na-wins-global-priority-pass-award/?utm_source=rss&utm_medium=rss&utm_campaign=oriental-club-lounge-supervisor-miao-shu-na-wins-global-priority-pass-award",
-   "data": "2026-11-03T07:07:39+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Chanel captures the spirit of St. Moritz in new Les Eaux fragrance",
-   "url": "https://moodiedavittreport.com/chanel-captures-the-spirit-of-st-moritz-in-new-les-eaux-fragrance/?utm_source=rss&utm_medium=rss&utm_campaign=chanel-captures-the-spirit-of-st-moritz-in-new-les-eaux-fragrance",
-   "data": "2026-11-02T15:35:27+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Global Blue establishes Cash Japan at Japanese airports as new tax-free shopping refund system kicks in",
-   "url": "https://moodiedavittreport.com/global-blue-establishes-cash-japan-at-japanese-airports-as-new-tax-free-shopping-refund-system-kicks-in/?utm_source=rss&utm_medium=rss&utm_campaign=global-blue-establishes-cash-japan-at-japanese-airports-as-new-tax-free-shopping-refund-system-kicks-in",
-   "data": "2026-11-02T15:05:15+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Plaza Premium expands African footprint with Dar es Salaam lounge",
-   "url": "https://moodiedavittreport.com/plaza-premium-expands-african-footprint-with-dar-es-salaam-lounge/?utm_source=rss&utm_medium=rss&utm_campaign=plaza-premium-expands-african-footprint-with-dar-es-salaam-lounge",
-   "data": "2026-11-02T15:04:06+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Interview: Thélios’ Alessandro Eucaliptus puts luxury service at the heart of eyewear growth",
-   "url": "https://moodiedavittreport.com/interview-thelios-alessandro-eucaliptus-puts-luxury-service-at-the-heart-of-eyewear-growth/?utm_source=rss&utm_medium=rss&utm_campaign=interview-thelios-alessandro-eucaliptus-puts-luxury-service-at-the-heart-of-eyewear-growth",
-   "data": "2026-11-02T12:17:47+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Gassan celebrates 21 years of signature diamond cut",
-   "url": "https://www.dfnionline.com/brand-news/jewellery-watches/gassan-celebrates-21-years-of-signature-diamond-cut-02-11-2026/",
-   "data": "2026-11-02T11:36:21+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Revenues soft but China Tourism Group Duty Free posts +25% rise in Q3 net profits",
-   "url": "https://moodiedavittreport.com/revenues-soft-but-china-tourism-group-duty-free-posts-25-rise-in-q3-net-profits/?utm_source=rss&utm_medium=rss&utm_campaign=revenues-soft-but-china-tourism-group-duty-free-posts-25-rise-in-q3-net-profits",
-   "data": "2026-11-02T10:44:30+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Jägermeister unveils new travel retail-exclusive gift pack range",
-   "url": "https://www.dfnionline.com/brand-news/liquor-wines/jagermeister-unveils-new-travel-retail-exclusive-gift-pack-range-02-11-2026/",
-   "data": "2026-11-02T10:42:51+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Coty Travel Retail launches Marc Jacobs Beauty at Sydney Airport",
-   "url": "https://www.dfnionline.com/brand-news/cosmetics/coty-travel-retail-launches-marc-jacobs-beauty-at-sydney-airport-02-11-2026/",
-   "data": "2026-11-02T10:25:42+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "CTG Duty Free lifts profit as revenue falls",
-   "url": "https://www.dfnionline.com/latest-news/ctg-duty-free-lifts-profit-as-revenue-falls-02-11-2026/",
-   "data": "2026-11-02T09:51:12+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "‘Spirit of Excellence’ – Dubai Airports salutes commercial and airline partners",
-   "url": "https://moodiedavittreport.com/spirit-of-excellence-dubai-airports-salutes-commercial-and-airline-partners/?utm_source=rss&utm_medium=rss&utm_campaign=spirit-of-excellence-dubai-airports-salutes-commercial-and-airline-partners",
-   "data": "2026-11-02T09:03:13+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Strange Nature gains landmark Americas travel retail listing with 3Sixty Duty Free",
-   "url": "https://moodiedavittreport.com/strange-nature-gains-landmark-americas-listing-with-3sixty-duty-free/?utm_source=rss&utm_medium=rss&utm_campaign=strange-nature-gains-landmark-americas-listing-with-3sixty-duty-free",
-   "data": "2026-11-02T07:38:15+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3094,14 +3178,28 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-02T03:26:07.106770+00:00",
+   "data": "2026-12-03T08:07:50.891096+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-02T03:26:07.106770+00:00",
+   "data": "2026-12-03T08:07:50.891096+00:00",
+   "tipo": "estudo"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Open for nominations: The Moodie Davitt Report People of the Year",
+   "url": "https://moodiedavittreport.com/open-for-nominations-the-moodie-davitt-report-people-of-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=open-for-nominations-the-moodie-davitt-report-people-of-the-year",
+   "data": "2026-12-02T15:11:44+00:00",
+   "tipo": "estudo"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "The Moodie Davitt Report appoints Bluedog Group as support partner for SwanSong Smiles Charity Dinner",
+   "url": "https://moodiedavittreport.com/the-moodie-davitt-report-appoints-bluedog-group-as-support-partner-for-swansong-smiles-charity-dinner-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=the-moodie-davitt-report-appoints-bluedog-group-as-support-partner-for-swansong-smiles-charity-dinner-in-singapore",
+   "data": "2026-12-02T13:00:42+00:00",
    "tipo": "estudo"
   },
   {
