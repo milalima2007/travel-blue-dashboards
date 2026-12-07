@@ -1,8 +1,12 @@
 {
- "atualizado": "2026-12-04T15:17:24+00:00",
+ "atualizado": "2026-12-07T20:07:36+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
- "fontes_com_falha": [],
+ "fontes_com_falha": [
+  "DFNI",
+  "DFNI/TravelBlue",
+  "DFNI/clientes"
+ ],
  "travelblue": [
   {
    "fonte": "The Moodie Davitt Report",
@@ -70,6 +74,27 @@
  ],
  "clientes": [
   {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Avolta’s Jonatan Dahlbeck and Nina Johansson step into key European travel retail roles",
+   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
+   "data": "2026-12-07T18:24:42+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Avolta pilots new Scan, Pay & Travel checkout solution",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/avolta-pilots-new-scan-pay-travel-checkout-solution/286457",
+   "data": "2026-12-07T11:38:59+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Avolta digitally connects shopping and loyalty with Scan, Pay & Travel pilot at North American airports",
+   "url": "https://moodiedavittreport.com/avolta-connects-shopping-and-loyalty-with-scan-pay-travel-pilot-at-north-american-airports/?utm_source=rss&utm_medium=rss&utm_campaign=avolta-connects-shopping-and-loyalty-with-scan-pay-travel-pilot-at-north-american-airports",
+   "data": "2026-12-07T10:44:34+00:00",
+   "tipo": "clientes"
+  },
+  {
    "fonte": "DFNI",
    "titulo": "Proximo Spirits and Heinemann spotlight Kraken Black Cherry at Berlin Airport",
    "url": "https://www.dfnionline.com/brand-news/liquor-wines/proximo-spirits-and-heinemann-spotlight-kraken-black-cherry-at-berlin-airport-04-12-2026/",
@@ -130,13 +155,6 @@
    "titulo": "WiTR+ and Lagardère Travel Retail draw more than 300 attendees to Paris leadership event",
    "url": "https://moodiedavittreport.com/witr-and-lagardere-travel-retail-draw-more-than-300-attendees-to-paris-leadership-event/?utm_source=rss&utm_medium=rss&utm_campaign=witr-and-lagardere-travel-retail-draw-more-than-300-attendees-to-paris-leadership-event",
    "data": "2026-12-01T17:20:42+00:00",
-   "tipo": "clientes"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "People Moves: Carolina Viviani named Thélios Americas TR Manager; Lagardère Travel Retail promotes Joyce Popall to senior Netherlands role",
-   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
-   "data": "2026-12-01T14:33:42+00:00",
    "tipo": "clientes"
   },
   {
@@ -810,16 +828,114 @@
    "url": "https://www.dfnionline.com/brand-news/cosmetics/loreal-travel-retail-and-avolta-join-forces-to-accelerate-sustainability-12-10-2026/",
    "data": "2026-10-12T08:52:59+00:00",
    "tipo": "clientes"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Avolta’s Hudson extends Seattle-Tacoma duty-free contract with expanded 20-year deal",
-   "url": "https://www.dfnionline.com/latest-news/retail/airports/avoltas-hudson-extends-seattle-tacoma-duty-free-contract-with-expanded-20-year-deal-07-10-2026/",
-   "data": "2026-10-07T08:11:02+00:00",
-   "tipo": "clientes"
   }
  ],
  "noticias": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "In Memoriam: Liam Skelly, pioneering figure of Irish and global travel retail",
+   "url": "https://moodiedavittreport.com/in-memoriam-liam-skelly-pioneering-figure-of-irish-and-global-travel-retail/?utm_source=rss&utm_medium=rss&utm_campaign=in-memoriam-liam-skelly-pioneering-figure-of-irish-and-global-travel-retail",
+   "data": "2026-12-07T18:58:46+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "International tourist arrivals rise +1.3% in first nine months of 2026 despite geopolitical headwinds",
+   "url": "https://moodiedavittreport.com/international-tourist-arrivals-rise-1-3-in-first-nine-months-of-2026-despite-geopolitical-headwinds/?utm_source=rss&utm_medium=rss&utm_campaign=international-tourist-arrivals-rise-1-3-in-first-nine-months-of-2026-despite-geopolitical-headwinds",
+   "data": "2026-12-07T17:44:17+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Emma Hardie takes its skincare range to sea with Oceania Cruises",
+   "url": "https://moodiedavittreport.com/emma-hardie-takes-its-skincare-range-to-sea-with-oceania-cruises/?utm_source=rss&utm_medium=rss&utm_campaign=emma-hardie-takes-its-skincare-range-to-sea-with-oceania-cruises",
+   "data": "2026-12-07T17:24:16+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Organico Travel Retail launches B2B platform The Hive",
+   "url": "https://www.trbusiness.com/regional-news/africa/organico-travel-retail-launches-b2b-platform-the-hive/286476",
+   "data": "2026-12-07T16:24:18+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Proximo Spirits sets sights on Kraken growth in GTR",
+   "url": "https://www.trbusiness.com/regional-news/international/proximo-spirits-sets-sights-on-kraken-growth-in-gtr/286471",
+   "data": "2026-12-07T15:17:00+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "French luxury: Chanel unveils first duty-free boutique at Bengaluru International Airport",
+   "url": "https://moodiedavittreport.com/french-luxury-chanel-unveils-first-duty-free-boutique-at-bengaluru-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=french-luxury-chanel-unveils-first-duty-free-boutique-at-bengaluru-international-airport",
+   "data": "2026-12-07T14:13:55+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Teeling Whiskey unveils Margaritaville at Sea exclusive",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/teeling-whiskey-unveils-margaritaville-at-sea-exclusive/286466",
+   "data": "2026-12-07T14:06:13+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "The road to Antalya: FAB Awards and FAB Superstars Awards 2027 open for entries with 10 March deadline",
+   "url": "https://moodiedavittreport.com/the-road-to-antalya-fab-awards-and-fab-superstars-awards-2027-open-for-entries-with-10-march-deadline/?utm_source=rss&utm_medium=rss&utm_campaign=the-road-to-antalya-fab-awards-and-fab-superstars-awards-2027-open-for-entries-with-10-march-deadline",
+   "data": "2026-12-07T13:56:41+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Airport Dimensions expands lounge network across Peru",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/airport-dimensions-expands-lounge-network-across-peru/286455",
+   "data": "2026-12-07T13:54:39+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Opinion: Rituals’ Lotte Rozemuller on bringing wellbeing to the entire traveller journey",
+   "url": "https://moodiedavittreport.com/opinion-rituals-lotte-rozemuller-on-bringing-wellbeing-to-the-entire-traveller-journey/?utm_source=rss&utm_medium=rss&utm_campaign=opinion-rituals-lotte-rozemuller-on-bringing-wellbeing-to-the-entire-traveller-journey",
+   "data": "2026-12-07T13:31:44+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Heathrow Bears come out of hibernation for AI-created Christmas campaign with retail focus",
+   "url": "https://moodiedavittreport.com/heathrow-bears-come-out-of-hibernation-for-ai-created-christmas-campaign-with-retail-focus/?utm_source=rss&utm_medium=rss&utm_campaign=heathrow-bears-come-out-of-hibernation-for-ai-created-christmas-campaign-with-retail-focus",
+   "data": "2026-12-07T12:39:59+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Cleared for takeoff: Five brands ink three-year deals for JCDecaux’s Western Sydney media network",
+   "url": "https://moodiedavittreport.com/cleared-for-takeoff-five-brands-ink-three-year-deals-for-jcdecauxs-western-sydney-airport-media-network/?utm_source=rss&utm_medium=rss&utm_campaign=cleared-for-takeoff-five-brands-ink-three-year-deals-for-jcdecauxs-western-sydney-airport-media-network",
+   "data": "2026-12-07T11:17:36+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Estée Lauder Companies strengthens Hainan presence",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/estee-lauder-companies-strengthens-hainan-presence/286446",
+   "data": "2026-12-07T10:34:00+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Emma Hardie makes cruise retail debut with Oceania Cruises",
+   "url": "https://www.trbusiness.com/regional-news/international/emma-hardie-makes-cruise-retail-debut-with-oceania-cruises/286440",
+   "data": "2026-12-04T16:50:34+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Manchester Airport partners with Accessible Parenting Network",
+   "url": "https://www.trbusiness.com/regional-news/europe/manchester-airport-partners-with-accessible-parenting-network/286408",
+   "data": "2026-12-04T16:38:47+00:00",
+   "tipo": "noticia"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Formia partners with Fiji Airways and Singapore Airlines for new onboard amenity collections",
@@ -2870,307 +2986,6 @@
    "url": "https://moodiedavittreport.com/auckland-coffee-exports-makes-debut-as-ssp-accelerates-airport-dining-roll-out/?utm_source=rss&utm_medium=rss&utm_campaign=auckland-coffee-exports-makes-debut-as-ssp-accelerates-airport-dining-roll-out",
    "data": "2026-11-09T08:54:14+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Middle East: Gulf travel retail’s uneven recovery",
-   "url": "https://www.dfnionline.com/comment-insight/insight/middle-east-gulf-travel-retails-uneven-recovery-06-11-2026/",
-   "data": "2026-11-06T19:17:22+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Inside Teremana: Building a global tequila brand from the ground up",
-   "url": "https://www.trbusiness.com/regional-news/international/inside-teremana-building-a-global-tequila-brand-from-the-ground-up/285365",
-   "data": "2026-11-06T16:24:24+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "BAT: Collaborate to better understand and map the customer journey",
-   "url": "https://www.trbusiness.com/regional-news/international/bat-collaborate-to-better-understand-and-map-the-customer-journey/285397",
-   "data": "2026-11-06T16:12:38+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "“Give travellers a retail experience that feels distinctive & worth investing in”",
-   "url": "https://www.trbusiness.com/channel-news/other-stores/give-travellers-a-retail-experience-that-feels-distinctive-worth-investing-in/285393",
-   "data": "2026-11-06T14:22:31+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Frankfurt Airport lights up with first Diwali seasonal campaign",
-   "url": "https://moodiedavittreport.com/frankfurt-airport-lights-up-with-first-diwali-seasonal-campaign/?utm_source=rss&utm_medium=rss&utm_campaign=frankfurt-airport-lights-up-with-first-diwali-seasonal-campaign",
-   "data": "2026-11-06T14:16:49+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Asia Pacific travel retail picks up for Diageo in first quarter",
-   "url": "https://moodiedavittreport.com/asia-pacific-travel-retail-picks-up-for-diageo-in-first-quarter/?utm_source=rss&utm_medium=rss&utm_campaign=asia-pacific-travel-retail-picks-up-for-diageo-in-first-quarter",
-   "data": "2026-11-06T13:57:53+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "In Conversation: Lindt & Sprüngli’s Andres Chaveyriat on driving discovery through flavour innovation",
-   "url": "https://moodiedavittreport.com/in-conversation-lindt-sprunglis-andres-chaveyriat-on-driving-discovery-through-flavour-innovation/?utm_source=rss&utm_medium=rss&utm_campaign=in-conversation-lindt-sprunglis-andres-chaveyriat-on-driving-discovery-through-flavour-innovation",
-   "data": "2026-11-06T11:47:07+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Flemingo Duty Free opens new store at Las Palmas Cruise Port",
-   "url": "https://www.dfnionline.com/latest-news/flemingo-duty-free-opens-new-store-at-las-palmas-cruise-port-06-11-2026/",
-   "data": "2026-11-06T10:52:59+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Fortnum & Mason opens new store at Heathrow Terminal 2",
-   "url": "https://www.dfnionline.com/latest-news/fortnum-mason-opens-new-store-at-heathrow-terminal-2-06-11-2026/",
-   "data": "2026-11-06T10:35:43+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Images of the Day: On location as Teremana brings its story of provenance, people and the power of nature to life",
-   "url": "https://moodiedavittreport.com/images-of-the-day-on-location-as-teremanas-story-of-provenance-people-and-the-power-of-nature-comes-to-life/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-on-location-as-teremanas-story-of-provenance-people-and-the-power-of-nature-comes-to-life",
-   "data": "2026-11-06T08:23:29+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Queen Alia Airport RFP; Glenfiddich-Aston Martin launch; and Lark whisky video lead latest newsletter",
-   "url": "https://moodiedavittreport.com/major-queen-alia-airport-concession-opportunity-glenfiddich-aston-martin-launch-and-lark-whisky-showcase-lead-latest-newsletter/?utm_source=rss&utm_medium=rss&utm_campaign=major-queen-alia-airport-concession-opportunity-glenfiddich-aston-martin-launch-and-lark-whisky-showcase-lead-latest-newsletter",
-   "data": "2026-11-06T08:22:46+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "NeoLumo and Sportsbar take top honours at Düsseldorf Airport’s DUS Excellence Awards",
-   "url": "https://moodiedavittreport.com/neolumo-and-sportsbar-take-top-honours-at-dusseldorf-airports-dus-excellence-awards/?utm_source=rss&utm_medium=rss&utm_campaign=neolumo-and-sportsbar-take-top-honours-at-dusseldorf-airports-dus-excellence-awards",
-   "data": "2026-11-06T08:20:34+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Shanghai Hongqiao Airport and SAMDecaux give cultural storytelling a digital stage in ‘Gilded Theatre’",
-   "url": "https://moodiedavittreport.com/shanghai-hongqiao-airport-and-samdecaux-give-cultural-storytelling-a-digital-stage-in-gilded-theatre/?utm_source=rss&utm_medium=rss&utm_campaign=shanghai-hongqiao-airport-and-samdecaux-give-cultural-storytelling-a-digital-stage-in-gilded-theatre",
-   "data": "2026-11-06T08:08:11+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Aena’s F&B surges versus duty-free in Q3 2026 as average spends fall",
-   "url": "https://www.trbusiness.com/regional-news/europe/aenas-fb-surges-versus-duty-free-in-q3-2026-as-average-spends-fall/285388",
-   "data": "2026-11-06T08:04:59+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Lessons from Harding+: Why cruise retail runs to a different clock",
-   "url": "https://www.dfnionline.com/dfni-blog-comment/interviews-2/lessons-from-harding-why-cruise-retail-runs-to-a-different-clock-06-11-2026/",
-   "data": "2026-11-06T06:00:58+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "The Chocolate Box celebrates a 68-year journey from local shop to travel retail",
-   "url": "https://moodiedavittreport.com/the-chocolate-box-celebrates-a-68-year-journey-from-local-shop-to-travel-retail/?utm_source=rss&utm_medium=rss&utm_campaign=the-chocolate-box-celebrates-a-68-year-journey-from-local-shop-to-travel-retail",
-   "data": "2026-11-06T01:02:49+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "The TREX Factor: Tasting a trio of Tasmania’s finest single malt whiskies from Lark Distillery",
-   "url": "https://moodiedavittreport.com/the-trex-factor-tasting-a-trio-of-tasmanias-finest-single-malt-whiskies-from-lark-distillery/?utm_source=rss&utm_medium=rss&utm_campaign=the-trex-factor-tasting-a-trio-of-tasmanias-finest-single-malt-whiskies-from-lark-distillery",
-   "data": "2026-11-05T23:59:09+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Jägermeister introduces lighter, leaner GTR-exclusive gift pack range",
-   "url": "https://www.trbusiness.com/sustainability/jagermeister-introduces-lighter-leaner-gtr-exclusive-gift-pack-range/285384",
-   "data": "2026-11-05T17:52:36+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Air4casts identifies key destinations for Indian Diwali travel",
-   "url": "https://www.dfnionline.com/latest-news/air4casts-identifies-key-destinations-for-indian-diwali-travel-05-11-2026/",
-   "data": "2026-11-05T17:47:43+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Glenfiddich & Aston Martin unveil 28YO expression with GTR-centric rollout",
-   "url": "https://www.trbusiness.com/regional-news/international/glenfiddich-and-aston-martin-unveil-28yo-expression-with-gtr-centric-rollout/285364",
-   "data": "2026-11-05T17:40:11+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Teacher’s unveils first single malt range ahead of GTR launch",
-   "url": "https://www.dfnionline.com/brand-news/liquor-wines/teachers-unveils-first-single-malt-range-ahead-of-gtr-launch-05-11-2026/",
-   "data": "2026-11-05T16:28:20+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Africa’s first ultra-premium multi-category IQOS SIS opens at CAI",
-   "url": "https://www.trbusiness.com/regional-news/africa/africas-first-ultra-premium-multi-category-iqos-sis-opens-at-cairo-airport/285355",
-   "data": "2026-11-05T14:37:56+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Airport International Group launches Master Commercial Concessions RFQ at Queen Alia Airport",
-   "url": "https://moodiedavittreport.com/airport-international-group-launches-master-commercial-concessions-rfq-at-queen-alia-airport/?utm_source=rss&utm_medium=rss&utm_campaign=airport-international-group-launches-master-commercial-concessions-rfq-at-queen-alia-airport",
-   "data": "2026-11-05T14:33:25+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Indian travellers get a 10% discount at DDF by paying through UPI",
-   "url": "https://www.trbusiness.com/regional-news/middle-east/indian-travellers-get-a-10-discount-at-ddf-by-paying-through-upi/285351",
-   "data": "2026-11-05T14:14:27+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Oman Duty Free and CTG Duty-Free sign MOU for travel retail",
-   "url": "https://www.trbusiness.com/channel-news/airports/oman-duty-free-and-ctg-duty-free-sign-mou-for-travel-retail/285345",
-   "data": "2026-11-05T13:46:26+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "FRA places Diwali in the spotlight with airport retail campaign",
-   "url": "https://www.trbusiness.com/regional-news/indian-sub-cont/fra-places-diwali-in-the-spotlight-with-airport-retail-campaign/285339",
-   "data": "2026-11-05T13:16:32+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Posca Hydrate opens investment round to fund next phase of growth",
-   "url": "https://moodiedavittreport.com/posca-hydrate-opens-investment-round-to-fund-next-phase-of-growth/?utm_source=rss&utm_medium=rss&utm_campaign=posca-hydrate-opens-investment-round-to-fund-next-phase-of-growth",
-   "data": "2026-11-05T12:47:57+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Dates announced for TR Consumer Forum 2027 in Frankfurt",
-   "url": "https://www.trbusiness.com/regional-news/international/dates-announced-for-tr-consumer-forum-2027-in-frankfurt/285306",
-   "data": "2026-11-05T12:45:40+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Glenfiddich and Aston Martin unveil 28 Year Old expression with travel retail-led launch",
-   "url": "https://moodiedavittreport.com/glenfiddich-and-aston-martin-unveil-28-year-old-expression-with-travel-retail-led-launch/?utm_source=rss&utm_medium=rss&utm_campaign=glenfiddich-and-aston-martin-unveil-28-year-old-expression-with-travel-retail-led-launch",
-   "data": "2026-11-05T12:24:11+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Frankfurt Airport launches first Diwali retail campaign",
-   "url": "https://www.dfnionline.com/latest-news/frankfurt-airport-launches-first-diwali-retail-campaign-05-11-2026/",
-   "data": "2026-11-05T11:51:05+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Smartseller wins 10-year contract for retail and F&B at Bremen Airport",
-   "url": "https://www.trbusiness.com/regional-news/europe/smartseller-wins-10-year-contract-for-retail-and-fb-at-bremen-airport/285326",
-   "data": "2026-11-05T11:07:07+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Smartseller secures ten-year retail and F&B contract at Bremen Airport",
-   "url": "https://www.dfnionline.com/brand-news/food-beverage/smartseller-secures-ten-year-retail-and-fb-contract-at-bremen-airport-05-11-2026/",
-   "data": "2026-11-05T11:05:49+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Dubai Duty Free offers Indian travellers 10% discount through UPI payments",
-   "url": "https://www.dfnionline.com/latest-news/dubai-duty-free-offers-indian-travellers-10-discount-through-upi-payments-05-11-2026/",
-   "data": "2026-11-05T10:37:12+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Smartseller bolsters German footprint with ten-year Bremen Airport retail and F&B contract",
-   "url": "https://moodiedavittreport.com/smartseller-bolsters-german-footprint-with-ten-year-bremen-airport-retail-and-fb-contract/?utm_source=rss&utm_medium=rss&utm_campaign=smartseller-bolsters-german-footprint-with-ten-year-bremen-airport-retail-and-fb-contract",
-   "data": "2026-11-05T10:11:13+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Interview: Enrique Urioste – “People look for the wow effect”",
-   "url": "https://www.dfnionline.com/dfni-blog-comment/interview-enrique-urioste-people-look-for-the-wow-effect-05-11-2026/",
-   "data": "2026-11-05T10:04:06+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "PMI GTR opens Africa’s first multi-category IQOS shop-in-shop at Cairo Airport",
-   "url": "https://www.dfnionline.com/brand-news/tobacco-new-gen-products/pmi-gtr-opens-africas-first-multi-category-iqos-shop-in-shop-at-cairo-airport-05-11-2026/",
-   "data": "2026-11-05T10:00:36+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Teacher’s launches first range of single malts heading for GTR in 2027",
-   "url": "https://www.trbusiness.com/product-news/wine-spirits/teachers-launches-first-range-of-single-malts-heading-for-gtr-in-2027/285322",
-   "data": "2026-11-05T09:37:28+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Dubai Duty Free and NIPL advance UPI adoption with exclusive shopping rewards for Indian travellers",
-   "url": "https://moodiedavittreport.com/dubai-duty-free-and-nipl-advance-upi-adoption-with-exclusive-shopping-rewards-for-indian-travellers/?utm_source=rss&utm_medium=rss&utm_campaign=dubai-duty-free-and-nipl-advance-upi-adoption-with-exclusive-shopping-rewards-for-indian-travellers",
-   "data": "2026-11-05T09:10:01+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Images of the Day: Vietnam Duty Free brings “a little more to discover” at Phu Quoc Airport",
-   "url": "https://moodiedavittreport.com/images-of-the-day-vietnam-duty-free-brings-a-little-more-to-discover-at-phu-quoc-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-vietnam-duty-free-brings-a-little-more-to-discover-at-phu-quoc-international-airport",
-   "data": "2026-11-05T08:44:08+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Bacardi taps Ibiza nightlife appeal to engage travellers with Patrón El Alto this summer",
-   "url": "https://moodiedavittreport.com/bacardi-taps-ibiza-nightlife-appeal-to-engage-travellers-with-patron-el-alto-this-summer/?utm_source=rss&utm_medium=rss&utm_campaign=bacardi-taps-ibiza-nightlife-appeal-to-engage-travellers-with-patron-el-alto-this-summer",
-   "data": "2026-11-05T08:31:53+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Coco & Sebas spotlights festive gifting with dedicated pop-up at Amsterdam Airport Schiphol",
-   "url": "https://moodiedavittreport.com/coco-sebas-spotlights-festive-gifting-with-dedicated-pop-up-at-amsterdam-airport-schiphol/?utm_source=rss&utm_medium=rss&utm_campaign=coco-sebas-spotlights-festive-gifting-with-dedicated-pop-up-at-amsterdam-airport-schiphol",
-   "data": "2026-11-05T08:17:57+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Guest article: Is this the end for downtown duty-free shopping in Australia?",
-   "url": "https://moodiedavittreport.com/guest-article-is-this-the-end-for-downtown-duty-free-in-australia/?utm_source=rss&utm_medium=rss&utm_campaign=guest-article-is-this-the-end-for-downtown-duty-free-in-australia",
-   "data": "2026-11-05T02:22:20+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Downtown duty-free’s woes continue as Lotte prepares to shutter its Sydney store",
-   "url": "https://moodiedavittreport.com/downtown-duty-frees-woes-continue-as-lotte-prepares-to-shutter-sydney-store/?utm_source=rss&utm_medium=rss&utm_campaign=downtown-duty-frees-woes-continue-as-lotte-prepares-to-shutter-sydney-store",
-   "data": "2026-11-04T23:26:37+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3178,14 +2993,21 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-04T15:17:24.872556+00:00",
+   "data": "2026-12-07T20:07:36.786986+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-04T15:17:24.872556+00:00",
+   "data": "2026-12-07T20:07:36.786986+00:00",
+   "tipo": "estudo"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Bacardi introduces travel retail into annual cocktail trends report",
+   "url": "https://www.trbusiness.com/product-news/wine-spirits/bacardi-introduces-travel-retail-into-annual-cocktail-trends-report/286431",
+   "data": "2026-12-04T16:28:33+00:00",
    "tipo": "estudo"
   },
   {
