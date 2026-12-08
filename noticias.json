@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T20:07:36+00:00",
+ "atualizado": "2026-12-08T18:58:49+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
  "fontes_com_falha": [
@@ -75,9 +75,44 @@
  "clientes": [
   {
    "fonte": "The Moodie Davitt Report",
-   "titulo": "Avolta’s Jonatan Dahlbeck and Nina Johansson step into key European travel retail roles",
-   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
-   "data": "2026-12-07T18:24:42+00:00",
+   "titulo": "Chivas Regal races to F1 grand finale at DXB and Abu Dhabi Airport with Dubai Duty Free and Lagardère",
+   "url": "https://moodiedavittreport.com/chivas-regal-races-to-formula-1-grand-finale-at-dxb-and-abu-dhabi-airport-with-dubai-duty-free-and-lagardere/?utm_source=rss&utm_medium=rss&utm_campaign=chivas-regal-races-to-formula-1-grand-finale-at-dxb-and-abu-dhabi-airport-with-dubai-duty-free-and-lagardere",
+   "data": "2026-12-08T15:48:43+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "SkinCeuticals brings ‘Clinical Futurism’ to Haitang Bay with China Duty Free Group",
+   "url": "https://moodiedavittreport.com/skinceuticals-brings-clinical-futurism-to-haitang-bay-with-china-duty-free-group/?utm_source=rss&utm_medium=rss&utm_campaign=skinceuticals-brings-clinical-futurism-to-haitang-bay-with-china-duty-free-group",
+   "data": "2026-12-08T14:43:44+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Lotte Duty Free wins recognition for VIP brand redesign",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/lotte-duty-free-wins-recognition-for-vip-brand-redesign/286487",
+   "data": "2026-12-08T13:08:43+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Lotte Duty Free brings sense of place to VIP branding and earns recognition at Korea Design Award",
+   "url": "https://moodiedavittreport.com/lotte-duty-free-brings-a-sense-of-place-to-vip-branding-and-earns-recognition-at-korea-design-award-2026/?utm_source=rss&utm_medium=rss&utm_campaign=lotte-duty-free-brings-a-sense-of-place-to-vip-branding-and-earns-recognition-at-korea-design-award-2026",
+   "data": "2026-12-08T12:18:29+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "A Voyage of Dreams: Dior and The Shilla Duty Free sparkle in Changi with ‘Sweet Atelier’ holiday campaign",
+   "url": "https://moodiedavittreport.com/dior-and-the-shilla-duty-free-sparkle-in-changi-with-sweet-atelier-holiday-campaign/?utm_source=rss&utm_medium=rss&utm_campaign=dior-and-the-shilla-duty-free-sparkle-in-changi-with-sweet-atelier-holiday-campaign",
+   "data": "2026-12-08T11:31:00+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Heinemann Oceania reveals new Victoria’s Secret boutique at Sydney Airport T1",
+   "url": "https://moodiedavittreport.com/heinemann-oceania-reveals-new-victorias-secret-boutique-at-sydney-airport-t1/?utm_source=rss&utm_medium=rss&utm_campaign=heinemann-oceania-reveals-new-victorias-secret-boutique-at-sydney-airport-t1",
+   "data": "2026-12-08T09:45:32+00:00",
    "tipo": "clientes"
   },
   {
@@ -831,6 +866,62 @@
   }
  ],
  "noticias": [
+  {
+   "fonte": "TRBusiness",
+   "titulo": "ARI pays tribute to founding Director General Liam Skelly",
+   "url": "https://www.trbusiness.com/channel-news/other-stores/ari-pays-tribute-to-founding-director-general-liam-skelly/286501",
+   "data": "2026-12-08T17:49:28+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Marc Jacobs rolls out Daisy Violet limited editions in travel retail",
+   "url": "https://www.trbusiness.com/regional-news/international/marc-jacobs-rolls-out-daisy-violet-limited-editions-in-travel-retail/286495",
+   "data": "2026-12-08T16:45:39+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "‘Time Among Stars’ – Extime partners with Dior for immersive seasonal journey at Paris Charles de Gaulle Airport",
+   "url": "https://moodiedavittreport.com/time-among-stars-extime-partners-with-dior-for-immersive-seasonal-journey-at-paris-charles-de-gaulle-airport/?utm_source=rss&utm_medium=rss&utm_campaign=time-among-stars-extime-partners-with-dior-for-immersive-seasonal-journey-at-paris-charles-de-gaulle-airport",
+   "data": "2026-12-08T14:29:26+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "cdf Beauty partners with Pakho Chau to support the Hong Kong Hereditary Breast Cancer Family Registry",
+   "url": "https://moodiedavittreport.com/beauty-with-purpose-cdf-beauty-partners-with-pakho-chau-to-support-the-hong-kong-hereditary-breast-cancer-family-registry/?utm_source=rss&utm_medium=rss&utm_campaign=beauty-with-purpose-cdf-beauty-partners-with-pakho-chau-to-support-the-hong-kong-hereditary-breast-cancer-family-registry",
+   "data": "2026-12-08T12:28:18+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Championing Emirati culinary heritage: Emirates Leisure Retail opens Home Bakery at Dubai Airport",
+   "url": "https://moodiedavittreport.com/championing-emirati-culinary-heritage-emirates-leisure-retail-launches-home-bakery-at-dubai-airport/?utm_source=rss&utm_medium=rss&utm_campaign=championing-emirati-culinary-heritage-emirates-leisure-retail-launches-home-bakery-at-dubai-airport",
+   "data": "2026-12-08T11:17:44+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Shinsegae Duty Free, DealMe and Visa extend cross-border instalment payment service to Incheon Airport",
+   "url": "https://moodiedavittreport.com/shinsegae-duty-free-visa-and-dealme-extend-cross-border-instalment-payment-service-to-incheon-airport/?utm_source=rss&utm_medium=rss&utm_campaign=shinsegae-duty-free-visa-and-dealme-extend-cross-border-instalment-payment-service-to-incheon-airport",
+   "data": "2026-12-08T11:03:48+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Patrick Coveney to step down as SSP Group CEO; Andrew Martin to assume interim leadership",
+   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
+   "data": "2026-12-08T09:17:42+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "SK-II doubles down on ambitions to outpace the market",
+   "url": "https://www.trbusiness.com/channel-news/other-stores/sk-ii-doubles-down-on-ambitions-to-outpace-the-market/286483",
+   "data": "2026-12-08T02:16:47+00:00",
+   "tipo": "noticia"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "In Memoriam: Liam Skelly, pioneering figure of Irish and global travel retail",
@@ -2993,14 +3084,14 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-07T20:07:36.786986+00:00",
+   "data": "2026-12-08T18:58:49.605270+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-07T20:07:36.786986+00:00",
+   "data": "2026-12-08T18:58:49.605270+00:00",
    "tipo": "estudo"
   },
   {
@@ -3057,6 +3148,13 @@
    "titulo": "VIEW ON DEMAND: TR Wellbeing Intelligence Report by m1nd-set",
    "url": "https://www.trbusiness.com/sustainability/view-on-demand-tr-wellbeing-intelligence-report-by-m1nd-set/286234",
    "data": "2026-12-01T17:33:25+00:00",
+   "tipo": "estudo"
+  },
+  {
+   "fonte": "IATA",
+   "titulo": "Global outlook for air transport december 2026",
+   "url": "https://www.iata.org/en/publications/economics/reports/global-outlook-for-air-transport-december-2026/",
+   "data": "2026-12-01T00:00:00+00:00",
    "tipo": "estudo"
   },
   {
