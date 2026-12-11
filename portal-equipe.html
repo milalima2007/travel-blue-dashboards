@@ -717,6 +717,30 @@
     <p style="text-align:center;margin-top:14px;">
       <a href="#" id="forgot-link" style="font-size:12px;color:#1B2A6B;text-decoration:none;">Forgot your password?</a>
     </p>
+    <p style="text-align:center;margin-top:8px;" id="signup-row">
+      <span style="font-size:12px;color:#999;">First time here?</span>
+      <a href="#" id="signup-link" style="font-size:12px;color:#1B2A6B;font-weight:600;text-decoration:none;margin-left:5px;">Create your account</a>
+    </p>
+
+    <!-- CREATE ACCOUNT PANEL (hidden by default) -->
+    <div id="signup-panel" style="display:none;margin-top:16px;padding-top:16px;border-top:1px solid #eee;">
+      <p style="font-size:13px;color:#555;margin-bottom:12px;">
+        Use your work email. Only people already registered in the portal can create an account.
+      </p>
+      <div class="lf">
+        <label>Email address</label>
+        <input type="email" id="su-email" placeholder="name@travel-blue.com" autocomplete="email"/>
+      </div>
+      <div class="lf">
+        <label>Choose a password</label>
+        <input type="password" id="su-pass" placeholder="At least 8 characters"/>
+      </div>
+      <button class="login-btn" id="su-btn" style="margin-top:4px;">Create account</button>
+      <div id="su-msg" style="font-size:12px;margin-top:10px;display:none;padding:9px 12px;border-radius:8px;"></div>
+      <p style="text-align:center;margin-top:10px;">
+        <a href="#" id="su-back" style="font-size:12px;color:#888;text-decoration:none;">← Back to sign in</a>
+      </p>
+    </div>
 
     <!-- RESET PASSWORD PANEL (hidden by default) -->
     <div id="reset-panel" style="display:none;margin-top:16px;padding-top:16px;border-top:1px solid #eee;">
@@ -2206,6 +2230,62 @@ function setupLogin() {
   btn.addEventListener('click', doLogin);
   document.getElementById('login-password').addEventListener('keydown', function(e){ if(e.key==='Enter') doLogin(); });
 
+  // ── Create account ──
+  // El Supabase permite el alta; el portal sólo deja crear cuenta a
+  // quien ya está en la lista de personas, así nadie de fuera entra.
+  function mostrarAlta(ver) {
+    document.getElementById('signup-panel').style.display = ver ? 'block' : 'none';
+    document.querySelectorAll('.login-box > .lf').forEach(function(el){ el.style.display = ver ? 'none' : ''; });
+    document.getElementById('login-btn').style.display = ver ? 'none' : '';
+    document.querySelector('#login-screen p').style.display = ver ? 'none' : '';
+    document.getElementById('forgot-link').parentElement.style.display = ver ? 'none' : '';
+    document.getElementById('signup-row').style.display = ver ? 'none' : '';
+    if (!ver) document.getElementById('su-msg').style.display = 'none';
+  }
+
+  document.getElementById('signup-link').addEventListener('click', function(e){
+    e.preventDefault(); mostrarAlta(true);
+  });
+  document.getElementById('su-back').addEventListener('click', function(e){
+    e.preventDefault(); mostrarAlta(false);
+  });
+
+  document.getElementById('su-btn').addEventListener('click', async function(){
+    var email = document.getElementById('su-email').value.trim().toLowerCase();
+    var pass  = document.getElementById('su-pass').value;
+    var msg   = document.getElementById('su-msg');
+    function aviso(txt, ok) {
+      msg.textContent = txt;
+      msg.style.background = ok ? '#f0fdf4' : '#fdf0f0';
+      msg.style.color      = ok ? '#166534' : '#c0392b';
+      msg.style.display = 'block';
+    }
+
+    if (!email)            return aviso('Enter your email.', false);
+    if (!USER_PROFILES[email])
+      return aviso('This email is not registered in the portal. Ask Camila to add you first.', false);
+    if (pass.length < 8)   return aviso('The password must have at least 8 characters.', false);
+
+    this.textContent = 'Creating…'; this.disabled = true;
+    var r = await sb.auth.signUp({
+      email: email, password: pass,
+      options: { emailRedirectTo: 'https://travel-blue-dashboards.vercel.app/portal-equipe.html' }
+    });
+    this.textContent = 'Create account'; this.disabled = false;
+
+    if (r.error) {
+      var m = r.error.message || '';
+      return aviso(/already/i.test(m)
+        ? 'You already have an account. Use “Forgot your password?” instead.'
+        : m, false);
+    }
+    if (r.data && r.data.session) {     // sin confirmación por correo
+      document.getElementById('login-screen').classList.remove('active');
+      return showApp(r.data.user);
+    }
+    aviso('✓ Account created. Check your email to confirm it, then sign in.', true);
+  });
+
   // ── Forgot password ──
   document.getElementById('forgot-link').addEventListener('click', function(e){
     e.preventDefault();
@@ -2214,6 +2294,7 @@ function setupLogin() {
     document.getElementById('login-btn').style.display = 'none';
     document.querySelector('#login-screen p').style.display = 'none';
     document.getElementById('forgot-link').parentElement.style.display = 'none';
+    document.getElementById('signup-row').style.display = 'none';
   });
 
   document.getElementById('back-login').addEventListener('click', function(e){
@@ -2223,6 +2304,7 @@ function setupLogin() {
     document.getElementById('login-btn').style.display = '';
     document.querySelector('#login-screen p').style.display = '';
     document.getElementById('forgot-link').parentElement.style.display = '';
+    document.getElementById('signup-row').style.display = '';
     document.getElementById('reset-msg').style.display = 'none';
   });
 
