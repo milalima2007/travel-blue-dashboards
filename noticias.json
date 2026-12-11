@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-09T21:36:35+00:00",
+ "atualizado": "2026-12-10T23:26:10+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
  "fontes_com_falha": [],
  "travelblue": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Travel Blue brings festive cheer to Beijing’s British Christmas Market",
+   "url": "https://moodiedavittreport.com/travel-blue-brings-festive-cheer-to-beijings-british-christmas-market/?utm_source=rss&utm_medium=rss&utm_campaign=travel-blue-brings-festive-cheer-to-beijings-british-christmas-market",
+   "data": "2026-12-10T13:40:37+00:00",
+   "tipo": "travelblue"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Shanghai Pudong Airport commercial vision, China duty-free cosmetics ruling and TREX Awards countdown lead our newsletter",
@@ -69,6 +76,27 @@
   }
  ],
  "clientes": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Dior dazzles in Hong Kong Airport festive partnership with JCDecaux and The Shilla Duty Free",
+   "url": "https://moodiedavittreport.com/dior-presents-a-holiday-showcase-across-hong-kong-airport-with-jcdecaux-and-the-shilla-duty-free/?utm_source=rss&utm_medium=rss&utm_campaign=dior-presents-a-holiday-showcase-across-hong-kong-airport-with-jcdecaux-and-the-shilla-duty-free",
+   "data": "2026-12-10T19:24:56+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Nestlé and Avolta bring three new After Eight flavours to Heathrow Terminal 5",
+   "url": "https://moodiedavittreport.com/nestle-and-avolta-bring-three-new-after-eight-flavours-to-heathrow-terminal-5/?utm_source=rss&utm_medium=rss&utm_campaign=nestle-and-avolta-bring-three-new-after-eight-flavours-to-heathrow-terminal-5",
+   "data": "2026-12-10T14:21:14+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Avolta’s Hudson debuts first LEGO store at Boston Logan International Airport",
+   "url": "https://www.dfnionline.com/latest-news/avoltas-hudson-debuts-first-lego-store-at-boston-logan-international-airport-10-12-2026/",
+   "data": "2026-12-10T12:18:19+00:00",
+   "tipo": "clientes"
+  },
   {
    "fonte": "DFNI",
    "titulo": "Seja Coffee expands South Korean travel retail presence with Lotte Duty Free",
@@ -905,6 +933,118 @@
  ],
  "noticias": [
   {
+   "fonte": "TRBusiness",
+   "titulo": "Manchester Airport targets last-minute festive retail spend",
+   "url": "https://www.trbusiness.com/channel-news/airports/manchester-airport-targets-last-minute-festive-retail-spend/286585",
+   "data": "2026-12-10T19:57:32+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "The Singleton brings age statements back to travel retail",
+   "url": "https://www.trbusiness.com/product-news/wine-spirits/the-singleton-brings-age-statements-back-to-travel-retail/286580",
+   "data": "2026-12-10T19:41:39+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "After Eight expands beyond mint with Heathrow activation",
+   "url": "https://www.trbusiness.com/product-news/confectionery-fine-food/after-eight-expands-beyond-mint-with-heathrow-activation/286576",
+   "data": "2026-12-10T19:25:50+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "NEOOH expands Brazilian airport media network to 60 locations",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/neooh-expands-brazilian-airport-media-network-to-60-locations/286568",
+   "data": "2026-12-10T19:02:43+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "WiTR+ celebrates Scottish heritage with Walker’s Shortbread and Glenfarclas on St Andrew’s Day",
+   "url": "https://moodiedavittreport.com/on-location-witr-celebrates-scottish-heritage-with-walkers-shortbread-and-glenfarclas-on-st-andrews-day/?utm_source=rss&utm_medium=rss&utm_campaign=on-location-witr-celebrates-scottish-heritage-with-walkers-shortbread-and-glenfarclas-on-st-andrews-day",
+   "data": "2026-12-10T19:02:14+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "People Moves – The Hershey Company promotes Melissa Benner to TR Director role; Lars Schmidt named Venchi CEO Asia Pacific",
+   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
+   "data": "2026-12-10T18:48:42+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Brown-Forman builds The Glendronach in travel retail with big activations and influencer campaign",
+   "url": "https://moodiedavittreport.com/brown-forman-builds-the-glendronach-presence-in-travel-retail-with-big-activations-and-influencer-campaign/?utm_source=rss&utm_medium=rss&utm_campaign=brown-forman-builds-the-glendronach-presence-in-travel-retail-with-big-activations-and-influencer-campaign",
+   "data": "2026-12-10T16:37:02+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "OAG 2026 rankings: Asia Pacific tightens grip on busiest air routes as Heathrow–Gulf capacity slumps",
+   "url": "https://moodiedavittreport.com/oag-2026-rankings-asia-pacific-tightens-grip-on-busiest-air-routes-as-heathrow-gulf-capacity-slumps/?utm_source=rss&utm_medium=rss&utm_campaign=oag-2026-rankings-asia-pacific-tightens-grip-on-busiest-air-routes-as-heathrow-gulf-capacity-slumps",
+   "data": "2026-12-10T15:50:04+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "GMR Aero Duty Free and DFNI named partners of APTRA India Conference 2027",
+   "url": "https://www.dfnionline.com/latest-news/gmr-aero-duty-free-and-dfni-named-partners-of-aptra-india-conference-2027-10-12-2026/",
+   "data": "2026-12-10T13:51:14+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "L’Oréal Travel Retail rolls out Prada Beauty Holiday Post Office campaign",
+   "url": "https://www.dfnionline.com/brand-news/cosmetics/loreal-travel-retail-rolls-out-prada-beauty-holiday-post-office-campaign-10-12-2026/",
+   "data": "2026-12-10T13:23:47+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Plaza Premium Group launches Sydney Airport’s first independent domestic lounge",
+   "url": "https://moodiedavittreport.com/plaza-premium-group-reveals-sydney-airports-first-independent-domestic-lounge/?utm_source=rss&utm_medium=rss&utm_campaign=plaza-premium-group-reveals-sydney-airports-first-independent-domestic-lounge",
+   "data": "2026-12-10T12:50:22+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Airport Hospitality World: Plaza Premium Group and Desjardins Group partner on Montréal lounge; Qantas to unveil new Sydney facility",
+   "url": "https://moodiedavittreport.com/airport-hospitality-world-plaza-premium-group-and-desjardins-group-partner-on-montreal-lounge-qantas-to-unveil-new-sydney-facility/?utm_source=rss&utm_medium=rss&utm_campaign=airport-hospitality-world-plaza-premium-group-and-desjardins-group-partner-on-montreal-lounge-qantas-to-unveil-new-sydney-facility",
+   "data": "2026-12-10T12:42:02+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "In Conversation: Champagne Lanson’s François Van Aal on putting value before volume in travel retail",
+   "url": "https://moodiedavittreport.com/in-conversation-champagne-lansons-francois-van-aal-on-putting-value-before-volume-in-travel-retail/?utm_source=rss&utm_medium=rss&utm_campaign=in-conversation-champagne-lansons-francois-van-aal-on-putting-value-before-volume-in-travel-retail",
+   "data": "2026-12-10T12:10:02+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "APAC set to be lead engine driving global aviation growth in 2027, forecasts m1nd-set",
+   "url": "https://www.trbusiness.com/regional-news/international/m1nd-set-identifies-asia-pacific-as-key-growth-market-for-2027/286549",
+   "data": "2026-12-10T11:59:09+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "The Singleton unveils GTR exclusive The Flavour Odyssey Collection",
+   "url": "https://www.dfnionline.com/brand-news/liquor-wines/the-singleton-unveils-gtr-exclusive-the-flavour-odyssey-collection-10-12-2026/",
+   "data": "2026-12-10T11:08:02+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Estée Lauder brings Skin Longevity concept to life across Asia Pacific travel retail",
+   "url": "https://www.dfnionline.com/brand-news/cosmetics/estee-lauder-brings-skin-longevity-concept-to-life-across-asia-pacific-travel-retail-10-12-2026/",
+   "data": "2026-12-10T09:36:29+00:00",
+   "tipo": "noticia"
+  },
+  {
    "fonte": "The Moodie Davitt Report",
    "titulo": "The Moodie Dialogues: Eleni Stefania Kalapoda on families, women travelling alone and connecting passengers",
    "url": "https://moodiedavittreport.com/the-moodie-dialogues-eleni-stefania-kalapoda-on-families-women-travelling-alone-and-connecting-passengers/?utm_source=rss&utm_medium=rss&utm_campaign=the-moodie-dialogues-eleni-stefania-kalapoda-on-families-women-travelling-alone-and-connecting-passengers",
@@ -1112,13 +1252,6 @@
    "titulo": "ARI pays tribute to founding Director General Liam Skelly",
    "url": "https://www.dfnionline.com/latest-news/ari-pays-tribute-to-founding-director-general-liam-skelly-08-12-2026/",
    "data": "2026-12-08T10:18:43+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Patrick Coveney to step down as SSP Group CEO; Andrew Martin to assume interim leadership",
-   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
-   "data": "2026-12-08T09:17:42+00:00",
    "tipo": "noticia"
   },
   {
@@ -3059,125 +3192,6 @@
    "url": "https://moodiedavittreport.com/bacardi-taps-festive-gifting-demand-with-dewars-diwali-travel-retail-exclusive-collection/?utm_source=rss&utm_medium=rss&utm_campaign=bacardi-taps-festive-gifting-demand-with-dewars-diwali-travel-retail-exclusive-collection",
    "data": "2026-11-11T08:00:50+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Fortnum & Mason expands Heathrow presence with two new openings",
-   "url": "https://www.trbusiness.com/regional-news/europe/fortnum-mason-expands-heathrow-presence-with-two-new-openings/285482",
-   "data": "2026-11-10T18:08:02+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Cointreau Spicy turns up the heat with multi-market travel retail campaign",
-   "url": "https://moodiedavittreport.com/cointreau-spicy-turns-up-the-heat-with-multi-market-travel-retail-campaign/?utm_source=rss&utm_medium=rss&utm_campaign=cointreau-spicy-turns-up-the-heat-with-multi-market-travel-retail-campaign",
-   "data": "2026-11-10T17:15:37+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "La Martiniquaise-Bardinet brings Diwali-themed Glen Moray exclusive to UAE travel retail",
-   "url": "https://moodiedavittreport.com/la-martiniquaise-bardinet-brings-diwali-themed-glen-moray-exclusive-to-uae-travel-retail/?utm_source=rss&utm_medium=rss&utm_campaign=la-martiniquaise-bardinet-brings-diwali-themed-glen-moray-exclusive-to-uae-travel-retail",
-   "data": "2026-11-10T16:05:02+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Qatar Duty Free boosts luxury allure with Brunello Cucinelli boutique opening",
-   "url": "https://moodiedavittreport.com/qatar-duty-free-boosts-luxury-allure-with-brunello-cucinelli-boutique-opening/?utm_source=rss&utm_medium=rss&utm_campaign=qatar-duty-free-boosts-luxury-allure-with-brunello-cucinelli-boutique-opening",
-   "data": "2026-11-10T14:45:19+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "L’OCCITANE Group strikes deal to sell Elemis brand to PAI Partners",
-   "url": "https://moodiedavittreport.com/loccitane-group-strikes-deal-to-sell-elemis-brand-to-pai-partners/?utm_source=rss&utm_medium=rss&utm_campaign=loccitane-group-strikes-deal-to-sell-elemis-brand-to-pai-partners",
-   "data": "2026-11-10T14:33:02+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "WiTR+ webinar: Recruit GTR’s Jilly Brocklebank on navigating the hiring process in a changing world",
-   "url": "https://moodiedavittreport.com/witr-webinar-recruit-gtrs-jilly-brocklebank-on-navigating-the-hiring-process-in-a-changing-world/?utm_source=rss&utm_medium=rss&utm_campaign=witr-webinar-recruit-gtrs-jilly-brocklebank-on-navigating-the-hiring-process-in-a-changing-world",
-   "data": "2026-11-10T14:17:40+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Glen Moray launches Diwali travel retail exclusive in UAE",
-   "url": "https://www.dfnionline.com/brand-news/liquor-wines/glen-moray-launches-diwali-travel-retail-exclusive-in-uae-10-11-2026/",
-   "data": "2026-11-10T10:52:14+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "The Estée Lauder Companies holds high-level Hainan talks to explore new growth opportunities",
-   "url": "https://moodiedavittreport.com/the-estee-lauder-companies-holds-high-level-hainan-talks-to-explore-new-growth-opportunities/?utm_source=rss&utm_medium=rss&utm_campaign=the-estee-lauder-companies-holds-high-level-hainan-talks-to-explore-new-growth-opportunities",
-   "data": "2026-11-10T10:49:41+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Nestlé International Travel Retail appoints Roberto Fernandez as CDT Manager",
-   "url": "https://www.dfnionline.com/latest-news/nestle-international-travel-retail-appoints-roberto-fernandez-as-cdt-manager-10-11-2026/",
-   "data": "2026-11-10T10:28:07+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Kamiki Single Malt expands Japanese whisky offering in travel retail",
-   "url": "https://www.trbusiness.com/regional-news/asia-pacific/kamiki-single-malt-expands-japanese-whisky-offering-in-travel-retail/285457",
-   "data": "2026-11-10T10:27:01+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Brunello Cucinelli unveils permanent space with Qatar Duty Free",
-   "url": "https://www.dfnionline.com/latest-news/brunello-cucinelli-unveils-permanent-space-with-qatar-duty-free-at-hamad-10-11-2026/",
-   "data": "2026-11-10T10:06:36+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Brunello Cucinelli opens new boutique at DOH following pop-up success",
-   "url": "https://www.trbusiness.com/regional-news/middle-east/brunello-cucinelli-opens-permanent-boutique-at-doh-following-pop-up-success/285465",
-   "data": "2026-11-10T09:56:25+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Interview: Puig’s Felipe Grant on niche fragrance in travel retail",
-   "url": "https://www.dfnionline.com/brand-news/fragrances/interview-puigs-felipe-grant-on-niche-fragrance-in-travel-retail-10-11-2026/",
-   "data": "2026-11-10T09:39:21+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Ferrero Travel Market adds to growing industry support for The Trinity Forum 2027 as Coffee Break Partner",
-   "url": "https://moodiedavittreport.com/ferrero-travel-market-adds-to-growing-industry-support-for-the-trinity-forum-2027-as-coffee-break-partner/?utm_source=rss&utm_medium=rss&utm_campaign=ferrero-travel-market-adds-to-growing-industry-support-for-the-trinity-forum-2027-as-coffee-break-partner",
-   "data": "2026-11-10T08:00:04+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Images of the Day: TWG Tea Gallery steeps Changi Airport in grandeur",
-   "url": "https://moodiedavittreport.com/images-of-the-day-twg-tea-gallery-steeps-changi-airport-in-grandeur/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-twg-tea-gallery-steeps-changi-airport-in-grandeur",
-   "data": "2026-11-10T07:02:03+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Travel Hub enhances Manila International Airport retail offer with one-stop shopping concept",
-   "url": "https://moodiedavittreport.com/travel-hub-enhances-manila-international-airport-retail-offer-with-one-stop-shopping-concept/?utm_source=rss&utm_medium=rss&utm_campaign=travel-hub-enhances-manila-international-airport-retail-offer-with-one-stop-shopping-concept",
-   "data": "2026-11-10T04:20:23+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "In Conversation: Michael Kors’ Chris Amplo on redefining the jet set lifestyle",
-   "url": "https://moodiedavittreport.com/in-conversation-michael-kors-chris-amplo-on-redefining-the-jet-set-lifestyle/?utm_source=rss&utm_medium=rss&utm_campaign=in-conversation-michael-kors-chris-amplo-on-redefining-the-jet-set-lifestyle",
-   "data": "2026-11-10T02:05:39+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3185,14 +3199,21 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-09T21:36:35.476277+00:00",
+   "data": "2026-12-10T23:26:10.208786+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-09T21:36:35.476277+00:00",
+   "data": "2026-12-10T23:26:10.208786+00:00",
+   "tipo": "estudo"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Harding+ reports drop in cruise retail stock shortages with AI-led planning",
+   "url": "https://www.dfnionline.com/latest-news/harding-reports-drop-in-cruise-retail-stock-shortages-with-ai-led-planning-10-12-2026/",
+   "data": "2026-12-10T10:13:59+00:00",
    "tipo": "estudo"
   },
   {
