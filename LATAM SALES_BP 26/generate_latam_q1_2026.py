@@ -20,7 +20,7 @@ YEARS_HIST      = [2018,2019,2020,2021,2022,2023,2024,2025]
 MONTHS_PT       = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez']
 MONTH_IDX       = {m: i for i, m in enumerate(MONTHS_PT)}
 VALID_CHANNELS  = {'DOMESTIC','RETAIL','ONLINE','OTHER'}
-BRAND4_ORDER    = ['TRAVEL BLUE','CLOE','LEXINGHAM+ANOMEO','OTHERS']
+BRAND4_ORDER    = ['TRAVEL BLUE','CLOE','LEXINGHAM','ANOMEO','OTHERS']
 
 # ─────────────────────────── Load & Clean Data ───────────────────────────────
 print("Reading Excel…")
@@ -39,7 +39,7 @@ df['BRAND2_CLEAN'] = df['BRAND 2'].apply(fix_brand)
 def brand4(b3):
     if b3 == 'TRAVEL BLUE': return 'TRAVEL BLUE'
     if b3 == 'CLOE': return 'CLOE'
-    if b3 in ('LEXINGHAM','ANOMEO'): return 'LEXINGHAM+ANOMEO'
+    if b3 in ('LEXINGHAM','ANOMEO'): return b3   # Lexingham e Anomeo separados (19/11/2026)
     return 'OTHERS'
 
 df['BRAND4'] = df['BRAND3_CLEAN'].apply(brand4)
@@ -47,7 +47,7 @@ df['BRAND4'] = df['BRAND3_CLEAN'].apply(brand4)
 def brand2_clean_to_b2(b2):
     if b2 == 'TRAVEL BLUE': return 'TRAVEL BLUE'
     if b2 == 'CLOE': return 'CLOE'
-    if b2 in ('LEXINGHAM','ANOMEO'): return 'LEXINGHAM+ANOMEO'
+    if b2 in ('LEXINGHAM','ANOMEO'): return b2
     return 'OTHERS'
 
 # Ensure YEAR is int
@@ -1007,6 +1007,17 @@ img.flag-img,
 /* NEW pill */
 .pill.new-item{background:#1e3a5f;color:#60a5fa}
 .light-mode .pill.new-item{background:#dbeafe;color:#1d4ed8}
+/* b27 / timeline additions */
+.b27grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.b27t{width:100%;border-collapse:collapse;font-size:.68rem;table-layout:auto}
+.b27t th,.b27t td{padding:5px 7px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.b27t .l{text-align:left}
+.b27t tr.tot td{font-weight:800;border-top:2px solid var(--border)}
+.b27p{display:inline-block;padding:1px 8px;border-radius:10px;font-weight:700;font-size:.68rem;color:var(--muted)}
+.b27p.pos{background:rgba(16,185,129,.15);color:#10b981}
+.b27p.neg{background:rgba(239,68,68,.15);color:#ef4444}
+.light-mode .b27p.pos{background:#dcfce7;color:#166534}
+.light-mode .b27p.neg{background:#fee2e2;color:#b91c1c}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 </head>
@@ -1054,19 +1065,24 @@ img.flag-img,
 <!-- TAB CONTENTS -->
 <div id="tab-summary" class="tab-content active">
   <div class="summary-latam mb16" id="latamCard"></div>
+  <div class="country-pill-bar mb8" id="sumCountryPillBar"></div>
   <div class="country-grid mb16" id="countryGrid"></div>
-  <div class="row2 mb16">
-    <div class="card">
-      <div class="section-title">Country Performance — 2026 Real vs 2025 vs BP</div>
-      <div class="chart-wrap" style="height:320px"><canvas id="chSumBars"></canvas></div>
-    </div>
-    <div class="card" style="overflow:hidden;min-width:0">
-      <div class="section-title">2026 Real — Market Share by Country</div>
-      <div class="chart-wrap" style="height:340px;max-width:100%;overflow:hidden"><canvas id="chSumDonut"></canvas></div>
-    </div>
+  <div class="card mb16">
+    <div class="section-title">Country Performance — 2026 Real vs 2025 vs BP</div>
+    <div class="chart-wrap" style="height:380px"><canvas id="chSumBars"></canvas></div>
+  </div>
+  <div class="b27grid mb16">
+    <div class="card" style="min-width:0"><div class="section-title">Market Share by Country</div><div class="chart-wrap" style="height:300px"><canvas id="chSumDonut"></canvas></div></div>
+    <div class="card" style="min-width:0"><div class="section-title">Channel Mix — 2026</div><div class="chart-wrap" style="height:300px"><canvas id="chSumCh"></canvas></div></div>
+    <div class="card" style="min-width:0"><div class="section-title">Brand Mix — 2026</div><div class="chart-wrap" style="height:300px"><canvas id="chSumB4"></canvas></div></div>
   </div>
 </div>
 <div id="tab-historical" class="tab-content">
+  <div class="card mb16">
+    <div class="section-title">LATAM Total — 2024 vs 2025 vs 2026 — Monthly</div>
+    <div class="chart-wrap" style="height:320px"><canvas id="chHistYears"></canvas></div>
+    <div id="histYearsTable" class="mt12"></div>
+  </div>
   <div class="card mb16">
     <div class="section-title">LATAM Total — Historical Real vs BP</div>
     <div class="chart-wrap"><canvas id="chHistLatam"></canvas></div>
@@ -1144,8 +1160,8 @@ function flagImg(c) {
 // For Chart.js labels (images can't render inside charts — plain country name)
 const COUNTRY_LABELS = COUNTRY_ORDER.map(c => c);
 const SC2_EFFECTS    = {ARGENTINA:'Exchange Rate Effect',BRAZIL:'Unicross Brand Effect',PANAMA:'Month Billing Adjustment',MEXICO:'Maxell Brand Effect'};
-const BRAND4_ORDER   = ['TRAVEL BLUE','CLOE','LEXINGHAM+ANOMEO','OTHERS'];
-const BRAND4_COLORS  = {'TRAVEL BLUE':'#3b82f6','CLOE':'#f59e0b','LEXINGHAM+ANOMEO':'#10b981','OTHERS':'#94a3b8'};
+const BRAND4_ORDER   = ['TRAVEL BLUE','CLOE','LEXINGHAM','ANOMEO','OTHERS'];
+const BRAND4_COLORS  = {'TRAVEL BLUE':'#3b82f6','CLOE':'#f59e0b','LEXINGHAM':'#10b981','ANOMEO':'#ec4899','OTHERS':'#94a3b8'};
 const BRAND_YEARS    = [2024, 2025];
 const CHANNELS       = ['DOMESTIC','RETAIL','ONLINE','OTHER'];
 const CHANNEL_COLORS = {DOMESTIC:'#3b82f6',RETAIL:'#10b981',ONLINE:'#f59e0b',OTHER:'#94a3b8'};
@@ -1170,13 +1186,14 @@ function refreshColors() {
 }
 
 // ── STATE ───────────────────────────────────────────────────────────────────
-let selectedMonths = [0,1,2,3,4,5,6,7,8,9]; // Default: Jan-Oct (YTD)
+let selectedMonths = [0,1,2,3,4,5,6,7,8,9,10]; // Default: Jan-Nov (YTD)
 let tabDirty = {historical:true, annual:true, period:true, country:true, latamdetail:true};
 let charts = {};
 let currentTab       = 'summary';
 let currentCountry   = 'MEXICO';
 let currentSubTab    = 'channels';
 let viewMode         = 'usd'; // 'usd' | 'qty' | 'avg'
+let sumFilter        = null;  // null = ALL, or a country name
 
 function setViewMode(m) {
   viewMode = m;
@@ -1581,9 +1598,11 @@ function renderKPIs() {
 
 // ── SUMMARY TAB ───────────────────────────────────────────────────────────────
 function renderSummary() {
-  const r26 = sumLatam(2026, selectedMonths);
-  const r25 = sumLatam(2025, selectedMonths);
-  const bp  = sumLatamBP(selectedMonths);
+  buildSumCountryPills();
+  const countries = sumFilter ? [sumFilter] : COUNTRY_ORDER;
+  const r26 = sumFilter ? sumReal(2026, selectedMonths, sumFilter) : sumLatam(2026, selectedMonths);
+  const r25 = sumFilter ? sumReal(2025, selectedMonths, sumFilter) : sumLatam(2025, selectedMonths);
+  const bp  = sumFilter ? sumBP(selectedMonths, sumFilter)         : sumLatamBP(selectedMonths);
   const p25 = safePct(r26, r25), pBP = safePct(r26, bp);
   const MONTH_NAMES = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   const periodLabel = selectedMonths.length === 0 ? '2026'
@@ -1622,7 +1641,7 @@ function renderSummary() {
   const grid = document.getElementById('countryGrid');
   grid.innerHTML = '';
   const latam26total = sumLatam(2026, selectedMonths);
-  COUNTRY_ORDER.forEach(c => {
+  countries.forEach(c => {
     const cr26 = sumReal(2026, selectedMonths, c);
     const cr25 = sumReal(2025, selectedMonths, c);
     const cbp  = sumBP(selectedMonths, c);
@@ -1640,25 +1659,25 @@ function renderSummary() {
   });
 
   // ── Summary charts ───────────────────────────────────────────────────────────
-  const vals26 = COUNTRY_ORDER.map(c => getV(sumReal(2026, selectedMonths, c), sumRealQ(2026, selectedMonths, c)));
-  const vals25 = COUNTRY_ORDER.map(c => getV(sumReal(2025, selectedMonths, c), sumRealQ(2025, selectedMonths, c)));
-  const valsBP = COUNTRY_ORDER.map(c => getV(sumBP(selectedMonths, c), sumBPQ(selectedMonths, c)));
+  const vals26 = countries.map(c => getV(sumReal(2026, selectedMonths, c), sumRealQ(2026, selectedMonths, c)));
+  const vals25 = countries.map(c => getV(sumReal(2025, selectedMonths, c), sumRealQ(2025, selectedMonths, c)));
+  const valsBP = countries.map(c => getV(sumBP(selectedMonths, c), sumBPQ(selectedMonths, c)));
 
   // Grouped bar — performance by country
   destroyChart('chSumBars');
   const barEl = document.getElementById('chSumBars');
   if (barEl) {
-    barEl.style.height = '320px';
+    barEl.style.height = '380px';
     charts.chSumBars = new Chart(barEl, {
       type: 'bar',
       data: {
-        labels: COUNTRY_ORDER.map(c => c),
+        labels: countries.map(c => c),
         datasets: [
           { label: '2025',      data: vals25, backgroundColor: '#3b82f699',
             datalabels: { display: ctx => ctx.dataset.data[ctx.dataIndex] > 30000,
               anchor:'end', align:'top', font:{size:7,weight:'600'}, formatter: v => fmtChartLbl(v), color:'#93c5fd', textShadowBlur:2, textShadowColor:'rgba(0,0,0,.8)' } },
           { label: '2026 Real', data: vals26, backgroundColor: '#f59e0bcc',
-            datalabels: { display: ctx => ctx.dataset.data[ctx.dataIndex] > 15000,
+            datalabels: { display: ctx => ctx.dataset.data[ctx.dataIndex] > 10000,
               anchor:'end', align:'top', font:{size:8,weight:'700'}, formatter: v => fmtChartLbl(v), color:'#fcd34d', textShadowBlur:2, textShadowColor:'rgba(0,0,0,.8)' } },
           { label: 'BP 2026',   data: valsBP, backgroundColor: '#10b98166',
             datalabels: { display: ctx => ctx.dataset.data[ctx.dataIndex] > 30000,
@@ -1684,11 +1703,11 @@ function renderSummary() {
   const donutEl = document.getElementById('chSumDonut');
   if (donutEl) {
     donutEl.style.height = '340px';
-    const donutColors = COUNTRY_ORDER.map(c => COUNTRY_COLORS[c]);
+    const donutColors = countries.map(c => COUNTRY_COLORS[c]);
     charts.chSumDonut = new Chart(donutEl, {
       type: 'doughnut',
       data: {
-        labels: COUNTRY_ORDER,
+        labels: countries,
         datasets: [{ data: vals26, backgroundColor: donutColors, borderWidth: 2, borderColor: 'var(--card)' }]
       },
       options: {
@@ -1711,6 +1730,62 @@ function renderSummary() {
             formatter: (v, ctx) => { const t = ctx.dataset.data.reduce((a,b)=>a+b,0); return t>0 ? (v/t*100).toFixed(1)+'%' : ''; },
             color: '#fff', font: { size: 9, weight: '700' }, textShadowBlur: 3, textShadowColor: 'rgba(0,0,0,.7)',
             clamp: true, clip: true }
+        }
+      }
+    });
+  }
+
+  // Channel Mix — doughnut
+  destroyChart('chSumCh');
+  const chEl = document.getElementById('chSumCh');
+  if (chEl) {
+    chEl.style.height = '300px';
+    const allCh = [...new Set(Object.values(chReal).flatMap(ym => Object.values(ym).flatMap(mc => Object.keys(mc))))].sort();
+    const chVals = allCh.map(ch => countries.reduce((s,c) => s + sumChanC(c, 2026, selectedMonths, ch), 0));
+    const chColors = ['#f59e0b','#3b82f6','#10b981','#8b5cf6','#ef4444','#06b6d4','#ec4899','#84cc16'];
+    const totalCh = chVals.reduce((a,b)=>a+b,0);
+    charts.chSumCh = new Chart(chEl, {
+      type: 'doughnut',
+      data: { labels: allCh, datasets: [{ data: chVals, backgroundColor: chColors.slice(0,allCh.length), borderWidth:2, borderColor:'var(--card)' }] },
+      options: { responsive:true, maintainAspectRatio:false, cutout:'55%', layout:{padding:8},
+        plugins: { legend:{position:'right', labels:{color:COLORS.text,font:{size:8},padding:4,boxWidth:9,boxHeight:9,
+          generateLabels: chart => chart.data.labels.map((lbl,i) => {
+            const v = chart.data.datasets[0].data[i];
+            const pct = totalCh>0?(v/totalCh*100).toFixed(1):'0.0';
+            return {text:`${lbl}  ${pct}%`,fillStyle:chColors[i],strokeStyle:chColors[i],fontColor:COLORS.text,hidden:false,index:i,datasetIndex:0};
+          })}},
+          tooltip:{callbacks:{label:ctx=>` ${ctx.label}: ${fmtChartTooltip(ctx.raw)} (${totalCh>0?(ctx.raw/totalCh*100).toFixed(1):'0'}%)`}},
+          datalabels:{display:ctx=>{const t=ctx.dataset.data.reduce((a,b)=>a+b,0);return t>0&&ctx.dataset.data[ctx.dataIndex]/t>=0.08;},
+            formatter:(v,ctx)=>{const t=ctx.dataset.data.reduce((a,b)=>a+b,0);return t>0?(v/t*100).toFixed(1)+'%':'';},
+            color:'#fff',font:{size:9,weight:'700'},textShadowBlur:3,textShadowColor:'rgba(0,0,0,.7)',clamp:true,clip:true}
+        }
+      }
+    });
+  }
+
+  // Brand Mix (BRAND4) — doughnut
+  destroyChart('chSumB4');
+  const b4El = document.getElementById('chSumB4');
+  if (b4El) {
+    b4El.style.height = '300px';
+    const allB4 = [...new Set(Object.values(b4Real).flatMap(ym => Object.values(ym).flatMap(mc => Object.keys(mc))))].sort();
+    const b4Vals = allB4.map(br => countries.reduce((s,c) => s + sumB4C(2026, selectedMonths, c, br), 0));
+    const b4Colors = ['#f59e0b','#3b82f6','#10b981','#8b5cf6','#ef4444','#06b6d4','#ec4899','#84cc16','#fb923c','#a3e635'];
+    const totalB4 = b4Vals.reduce((a,b)=>a+b,0);
+    charts.chSumB4 = new Chart(b4El, {
+      type: 'doughnut',
+      data: { labels: allB4, datasets: [{ data: b4Vals, backgroundColor: b4Colors.slice(0,allB4.length), borderWidth:2, borderColor:'var(--card)' }] },
+      options: { responsive:true, maintainAspectRatio:false, cutout:'55%', layout:{padding:8},
+        plugins: { legend:{position:'right', labels:{color:COLORS.text,font:{size:8},padding:4,boxWidth:9,boxHeight:9,
+          generateLabels: chart => chart.data.labels.map((lbl,i) => {
+            const v = chart.data.datasets[0].data[i];
+            const pct = totalB4>0?(v/totalB4*100).toFixed(1):'0.0';
+            return {text:`${lbl}  ${pct}%`,fillStyle:b4Colors[i],strokeStyle:b4Colors[i],fontColor:COLORS.text,hidden:false,index:i,datasetIndex:0};
+          })}},
+          tooltip:{callbacks:{label:ctx=>` ${ctx.label}: ${fmtChartTooltip(ctx.raw)} (${totalB4>0?(ctx.raw/totalB4*100).toFixed(1):'0'}%)`}},
+          datalabels:{display:ctx=>{const t=ctx.dataset.data.reduce((a,b)=>a+b,0);return t>0&&ctx.dataset.data[ctx.dataIndex]/t>=0.06;},
+            formatter:(v,ctx)=>{const t=ctx.dataset.data.reduce((a,b)=>a+b,0);return t>0?(v/t*100).toFixed(1)+'%':'';},
+            color:'#fff',font:{size:9,weight:'700'},textShadowBlur:3,textShadowColor:'rgba(0,0,0,.7)',clamp:true,clip:true}
         }
       }
     });
@@ -1759,6 +1834,82 @@ function lineChartCfg(labels, datasets, title) {
       }
     }
   };
+}
+
+// ── SUMMARY COUNTRY FILTER ────────────────────────────────────────────────────
+function buildSumCountryPills() {
+  const bar = document.getElementById('sumCountryPillBar');
+  if (!bar) return;
+  bar.innerHTML = '';
+  const addPill = (label, country, inner) => {
+    const btn = document.createElement('button');
+    btn.className = 'cpill' + (country === sumFilter ? ' active' : '');
+    btn.innerHTML = inner;
+    btn.onclick = () => {
+      sumFilter = country;
+      document.querySelectorAll('#sumCountryPillBar .cpill').forEach(el => el.classList.remove('active'));
+      btn.classList.add('active');
+      renderSummary();
+    };
+    bar.appendChild(btn);
+  };
+  addPill('ALL', null, 'ALL');
+  COUNTRY_ORDER.forEach(c => addPill(c, c, flagImg(c) + c));
+}
+
+// ── TIMELINE CHART & TABLE (Historical) ───────────────────────────────────────
+function drawHistYears() {
+  const el = document.getElementById('chHistYears'); if (!el) return;
+  destroyChart('chHistYears');
+  const ix = [0,1,2,3,4,5,6,7,8,9,10,11];
+  const cfg = lineChartCfg(MONTHS_EN, [
+    { label:'2024', data:ix.map(i=>getV(sumLatam(2024,[i]),sumLatamQ(2024,[i]))),
+      borderColor:'#64748b', backgroundColor:'#64748b', fill:false, tension:.3, pointRadius:3, borderWidth:2 },
+    { label:'2025', data:ix.map(i=>getV(sumLatam(2025,[i]),sumLatamQ(2025,[i]))),
+      borderColor:'#94a3b8', backgroundColor:'#94a3b8', fill:false, tension:.3, pointRadius:3, borderWidth:2 },
+    { label:'2026', data:ix.map(i=>getV(sumLatam(2026,[i]),sumLatamQ(2026,[i]))),
+      borderColor:'#f59e0b', backgroundColor:'rgba(245,158,11,.12)', fill:true, tension:.3, pointRadius:4, borderWidth:3 }
+  ]);
+  cfg.options.plugins.datalabels = { display: false };
+  charts.chHistYears = new Chart(el, cfg);
+}
+
+function buildTimelineTable() {
+  const el = document.getElementById('histYearsTable'); if (!el) return;
+  const ix = [0,1,2,3,4,5,6,7,8,9,10,11];
+  let rows = '';
+  let t24 = 0, t25 = 0, t26 = 0;
+  ix.forEach(i => {
+    const v24 = sumLatam(2024,[i]), v25 = sumLatam(2025,[i]), v26 = sumLatam(2026,[i]);
+    t24 += v24; t25 += v25; t26 += v26;
+    const isSelected = selectedMonths.includes(i);
+    const p2524 = safePct(v25, v24), p2625 = safePct(v26, v25);
+    const rowStyle = isSelected ? 'background:rgba(245,158,11,.06)' : '';
+    const dot = isSelected ? '<span style="display:inline-block;width:5px;height:5px;border-radius:50%;background:#f59e0b;margin-right:4px;vertical-align:middle"></span>' : '';
+    rows += `<tr style="${rowStyle}">
+      <td class="l">${dot}${MONTHS_EN[i]}</td>
+      <td>${fmtK(v24)}</td>
+      <td>${fmtK(v25)}</td>
+      <td><span class="b27p ${p2524>=0?'pos':'neg'}">${p2524>=0?'+':''}${p2524}%</span></td>
+      <td style="font-weight:700;color:var(--accent)">${fmtK(v26)}</td>
+      <td><span class="b27p ${p2625>=0?'pos':'neg'}">${p2625>=0?'+':''}${p2625}%</span></td>
+    </tr>`;
+  });
+  const pt24_25 = safePct(t25, t24), pt25_26 = safePct(t26, t25);
+  el.innerHTML = `<div class="tbl-wrap" style="margin-top:8px"><table class="b27t">
+    <thead><tr>
+      <th class="l" style="text-align:left;min-width:60px">Month</th>
+      <th>2024</th><th>2025</th><th>vs 2024</th>
+      <th style="color:#fcd34d">2026</th><th>vs 2025</th>
+    </tr></thead>
+    <tbody>${rows}<tr class="tot">
+      <td class="l" style="text-align:left">TOTAL</td>
+      <td>${fmtK(t24)}</td><td>${fmtK(t25)}</td>
+      <td><span class="b27p ${pt24_25>=0?'pos':'neg'}">${pt24_25>=0?'+':''}${pt24_25}%</span></td>
+      <td style="font-weight:800;color:var(--accent)">${fmtK(t26)}</td>
+      <td><span class="b27p ${pt25_26>=0?'pos':'neg'}">${pt25_26>=0?'+':''}${pt25_26}%</span></td>
+    </tr></tbody>
+  </table></div>`;
 }
 
 // ── HISTORICAL TAB ────────────────────────────────────────────────────────────
@@ -1826,6 +1977,8 @@ function histLatamSC2Data(months) {
 }
 
 function renderHistorical() {
+  drawHistYears();
+  buildTimelineTable();
   const labels = histLabels();
   // LATAM total
   destroyChart('chHistLatam');
@@ -1902,6 +2055,8 @@ function renderHistorical() {
 }
 
 function updateHistorical() {
+  drawHistYears();
+  buildTimelineTable();
   const labels = histLabels();
   // LATAM
   if (charts.chHistLatam) {
@@ -3052,3 +3207,5 @@ print(f"File size: {OUTPUT.stat().st_size / 1024:.0f} KB")
 OUTPUT2 = BASE_DIR / "Business Review LATAM 2026.html"
 OUTPUT2.write_text(html, encoding='utf-8')
 print(f"Also written to: {OUTPUT2}")
+
+# (aba "★ BP 2027" removida em 19/11/2026: o BP 2027 tem painel proprio, gerar_business_review_2027.py)

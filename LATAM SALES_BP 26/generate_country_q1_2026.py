@@ -18,15 +18,15 @@ MONTH_IDX     = {m:i for i,m in enumerate(MONTHS_PT)}
 SC2_EFFECTS   = {'ARGENTINA':'Exchange Rate Effect','BRAZIL':'Unicross Brand Effect',
                  'PANAMA':'Month Billing Adjustment','MEXICO':'Maxell Brand Effect'}
 VALID_CH      = {'DOMESTIC','RETAIL','ONLINE','OTHER'}
-BRAND4_ORDER  = ['TRAVEL BLUE','CLOE','LEXINGHAM+ANOMEO','OTHERS']
-BRAND4_COLORS = {'TRAVEL BLUE':'#3b82f6','CLOE':'#f59e0b','LEXINGHAM+ANOMEO':'#10b981','OTHERS':'#94a3b8'}
+BRAND4_ORDER  = ['TRAVEL BLUE','CLOE','LEXINGHAM','ANOMEO','OTHERS']
+BRAND4_COLORS = {'TRAVEL BLUE':'#3b82f6','CLOE':'#f59e0b','LEXINGHAM':'#10b981','ANOMEO':'#ec4899','OTHERS':'#94a3b8'}
 BRAND4_ORDER_BY_COUNTRY = {
-    'BRAZIL': ['TRAVEL BLUE','SLOOTH','LEXINGHAM+ANOMEO','OTHERS'],
-    'MEXICO': ['TRAVEL BLUE','CLOE','LEXINGHAM+ANOMEO','OTHERS'],
+    'BRAZIL': ['TRAVEL BLUE','SLOOTH','LEXINGHAM','ANOMEO','OTHERS'],
+    'MEXICO': ['TRAVEL BLUE','CLOE','SLOOTH','LEXINGHAM','ANOMEO','OTHERS'],
 }
 BRAND4_COLORS_BY_COUNTRY = {
-    'BRAZIL': {'TRAVEL BLUE':'#3b82f6','SLOOTH':'#8b5cf6','LEXINGHAM+ANOMEO':'#10b981','OTHERS':'#94a3b8'},
-    'MEXICO': {'TRAVEL BLUE':'#3b82f6','CLOE':'#f59e0b','LEXINGHAM+ANOMEO':'#10b981','OTHERS':'#94a3b8'},
+    'BRAZIL': {'TRAVEL BLUE':'#3b82f6','SLOOTH':'#8b5cf6','LEXINGHAM':'#10b981','ANOMEO':'#ec4899','OTHERS':'#94a3b8'},
+    'MEXICO': {'TRAVEL BLUE':'#3b82f6','CLOE':'#f59e0b','SLOOTH':'#8b5cf6','LEXINGHAM':'#10b981','ANOMEO':'#ec4899','OTHERS':'#94a3b8'},
 }
 TARGET        = ['MEXICO','BRAZIL']
 FLAG_CODES    = {'MEXICO':'mx','BRAZIL':'br'}
@@ -45,7 +45,7 @@ df['BRAND3'] = df['BRAND 3'].apply(fix_b)
 df['BRAND4'] = df['BRAND3'].apply(lambda b:
     'TRAVEL BLUE' if b=='TRAVEL BLUE' else 'CLOE' if b=='CLOE' else
     'SLOOTH' if b=='SLOOTH' else
-    'LEXINGHAM+ANOMEO' if b in ('LEXINGHAM','ANOMEO') else 'OTHERS')
+    b if b in ('LEXINGHAM','ANOMEO') else 'OTHERS')   # Lexingham e Anomeo separados (19/11/2026)
 df['CHANNEL'] = df['CHANNEL'].fillna('OTHER').str.strip()
 df['YEAR']   = pd.to_numeric(df['YEAR'], errors='coerce').astype('Int64')
 df = df[df['YEAR'].notna()].copy(); df['YEAR'] = df['YEAR'].astype(int)
@@ -541,6 +541,16 @@ img.flag-img{{border-radius:2px;box-shadow:0 0 2px rgba(0,0,0,.35);vertical-alig
 .vbtn:hover:not(.active){{border-color:var(--accent);color:var(--accent)}}
 .pill.new-item{{background:#1e3a5f;color:#60a5fa}}
 .light-mode .pill.new-item{{background:#dbeafe;color:#1d4ed8}}
+.b27grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}}
+.b27t{{width:100%;border-collapse:collapse;font-size:.68rem;table-layout:auto}}
+.b27t th,.b27t td{{padding:5px 7px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}}
+.b27t .l{{text-align:left}}
+.b27t tr.tot td{{font-weight:800;border-top:2px solid var(--border)}}
+.b27p{{display:inline-block;padding:1px 8px;border-radius:10px;font-weight:700;font-size:.68rem;color:var(--muted)}}
+.b27p.pos{{background:rgba(16,185,129,.15);color:#10b981}}
+.b27p.neg{{background:rgba(239,68,68,.15);color:#ef4444}}
+.light-mode .b27p.pos{{background:#dcfce7;color:#166534}}
+.light-mode .b27p.neg{{background:#fee2e2;color:#b91c1c}}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 </head>
@@ -599,7 +609,7 @@ Chart.register(ChartDataLabels);
 
 const MONTHS_EN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const CH_COLORS = {{DOMESTIC:'#3b82f6',RETAIL:'#f59e0b',ONLINE:'#10b981',OTHER:'#8b5cf6'}};
-let selectedMonths = [0,1,2,3,4,5,6,7,8,9]; // Default: Jan-Aug (YTD)
+let selectedMonths = [0,1,2,3,4,5,6,7,8,9,10]; // Default: Jan-Nov (YTD)
 let currentTab = 'overview';
 let charts = {{}};
 let tabDirty = {{historical:true,channels:true,brands:true,family:true,products:true,customers:true,salescust:true,custbrand:true}};
@@ -1020,7 +1030,8 @@ function renderOverview(){{
     options:{{responsive:true,maintainAspectRatio:false,
       plugins:{{legend:{{labels:{{color:COLORS.text,font:{{size:11}}}}}},tooltip:mkTooltip(),datalabels:{{}}}},
       scales:{{
-        x:{{ticks:{{color:COLORS.tick,font:{{size:10}}}},grid:{{color:COLORS.grid}}}},
+        x:{{ticks:{{color:COLORS.tick,font:{{size:10}},maxRotation:0,minRotation:0,autoSkip:false,
+          callback:function(v){{const l=String(this.getLabelForValue(v));if(l.length<=14)return l;const w=l.split(' ');const h=Math.ceil(w.length/2);return [w.slice(0,h).join(' '),w.slice(h).join(' ')];}}}},grid:{{color:COLORS.grid}}}},
         y:{{ticks:{{color:COLORS.tick,font:{{size:10}},callback:v=>fmtChartLbl(v)}},grid:{{color:COLORS.grid}}}}
       }}
     }}
@@ -1161,12 +1172,70 @@ function renderSC2Table(){{
   el.innerHTML=rows.length?`<div style="margin-top:8px"><table><thead><tr><th style="width:20%;text-align:left">Year</th><th style="width:27%;text-align:right">Real</th><th style="width:27%;text-align:right">Scenario 2</th><th style="width:26%;text-align:right">Delta</th></tr></thead><tbody>${{rows.join('')}}</tbody></table></div>`:'';
 }}
 
+function drawHistYears(){{
+  const el=document.getElementById('chHistYears'); if(!el) return;
+  destroyChart('chHistYears');
+  const ix=[0,1,2,3,4,5,6,7,8,9,10,11];
+  const cfg=lineCfg(MONTHS_EN,[
+    {{label:'2024',data:ix.map(i=>getV(sumReal(2024,[i]),sumRealQ(2024,[i]))),
+      borderColor:'#64748b',backgroundColor:'#64748b',fill:false,tension:.3,pointRadius:3,borderWidth:2}},
+    {{label:'2025',data:ix.map(i=>getV(sumReal(2025,[i]),sumRealQ(2025,[i]))),
+      borderColor:'#94a3b8',backgroundColor:'#94a3b8',fill:false,tension:.3,pointRadius:3,borderWidth:2}},
+    {{label:'2026',data:ix.map(i=>getV(sumReal(2026,[i]),sumRealQ(2026,[i]))),
+      borderColor:'#f59e0b',backgroundColor:'rgba(245,158,11,.12)',fill:true,tension:.3,pointRadius:4,borderWidth:3}}
+  ]);
+  cfg.options.plugins.datalabels={{display:false}};
+  charts.chHistYears=new Chart(el,cfg);
+}}
+
+function buildTimelineTable(){{
+  const el=document.getElementById('histYearsTable'); if(!el) return;
+  const ix=[0,1,2,3,4,5,6,7,8,9,10,11];
+  let rows='';
+  let t24=0,t25=0,t26=0;
+  ix.forEach(i=>{{
+    const v24=sumReal(2024,[i]),v25=sumReal(2025,[i]),v26=sumReal(2026,[i]);
+    t24+=v24;t25+=v25;t26+=v26;
+    const isSelected=selectedMonths.includes(i);
+    const p2524=safePct(v25,v24),p2625=safePct(v26,v25);
+    const rowStyle=isSelected?'background:rgba(245,158,11,.06)':'';
+    const dot=isSelected?'<span style="display:inline-block;width:5px;height:5px;border-radius:50%;background:#f59e0b;margin-right:4px;vertical-align:middle"></span>':'';
+    rows+=`<tr style="${{rowStyle}}">
+      <td class="l">${{dot}}${{MONTHS_EN[i]}}</td>
+      <td>${{fmtK(v24)}}</td><td>${{fmtK(v25)}}</td>
+      <td><span class="b27p ${{p2524>=0?'pos':'neg'}}">${{p2524>=0?'+':''}}${{p2524}}%</span></td>
+      <td style="font-weight:700;color:var(--accent)">${{fmtK(v26)}}</td>
+      <td><span class="b27p ${{p2625>=0?'pos':'neg'}}">${{p2625>=0?'+':''}}${{p2625}}%</span></td>
+    </tr>`;
+  }});
+  const pt24_25=safePct(t25,t24),pt25_26=safePct(t26,t25);
+  el.innerHTML=`<div class="tbl-wrap" style="margin-top:8px"><table class="b27t">
+    <thead><tr>
+      <th class="l" style="text-align:left;min-width:60px">Month</th>
+      <th>2024</th><th>2025</th><th>vs 2024</th>
+      <th style="color:#fcd34d">2026</th><th>vs 2025</th>
+    </tr></thead>
+    <tbody>${{rows}}<tr class="tot">
+      <td class="l" style="text-align:left">TOTAL</td>
+      <td>${{fmtK(t24)}}</td><td>${{fmtK(t25)}}</td>
+      <td><span class="b27p ${{pt24_25>=0?'pos':'neg'}}">${{pt24_25>=0?'+':''}}${{pt24_25}}%</span></td>
+      <td style="font-weight:800;color:var(--accent)">${{fmtK(t26)}}</td>
+      <td><span class="b27p ${{pt25_26>=0?'pos':'neg'}}">${{pt25_26>=0?'+':''}}${{pt25_26}}%</span></td>
+    </tr></tbody>
+  </table></div>`;
+}}
+
 function renderHistorical(){{
   const labels=histLabels();
   const el=document.getElementById('histContent');
   const hasSC2=Object.keys(sc2Diff).length>0;
 
   el.innerHTML=`
+  <div class="card mb16">
+    <div class="section-title"><i class="bi bi-clock-history"></i> Monthly Timeline — 2024 vs 2025 vs 2026</div>
+    <div class="chart-wrap" style="height:300px"><canvas id="chHistYears"></canvas></div>
+    <div id="histYearsTable" class="mt12"></div>
+  </div>
   <div class="card mb16">
     <div class="section-title"><i class="bi bi-graph-up-arrow"></i> Historical — Real vs BP</div>
     <div id="histKpi"></div>
@@ -1178,6 +1247,9 @@ function renderHistorical(){{
     <div class="sc2-legend"><span></span>Amber point = adjusted months in selection</div>
     <div class="sc2-detail" id="sc2DetailHist"></div>
   </div>`:''}}</div>`;
+
+  drawHistYears();
+  buildTimelineTable();
 
   destroyChart('chHistReal');
   charts.chHistReal=new Chart(document.getElementById('chHistReal'),lineCfg(labels,[
@@ -1202,6 +1274,8 @@ function renderHistorical(){{
 
 function updateHistorical(){{
   if(!charts.chHistReal)return;
+  drawHistYears();
+  buildTimelineTable();
   const labels=histLabels();
   charts.chHistReal.data.datasets[0].data=histRealVals(selectedMonths);
   charts.chHistReal.data.datasets[1].data=histBPVals(selectedMonths);
@@ -1279,7 +1353,8 @@ function renderDimTab(containerId, chartId, realData, bpData, realDataQ, bpDataQ
     options:{{responsive:true,maintainAspectRatio:false,
       plugins:{{legend:{{labels:{{color:COLORS.text,font:{{size:11}}}}}},tooltip:mkTooltip(),datalabels:{{}}}},
       scales:{{
-        x:{{ticks:{{color:COLORS.tick,font:{{size:10}}}},grid:{{color:COLORS.grid}}}},
+        x:{{ticks:{{color:COLORS.tick,font:{{size:10}},maxRotation:0,minRotation:0,autoSkip:false,
+          callback:function(v){{const l=String(this.getLabelForValue(v));if(l.length<=14)return l;const w=l.split(' ');const h=Math.ceil(w.length/2);return [w.slice(0,h).join(' '),w.slice(h).join(' ')];}}}},grid:{{color:COLORS.grid}}}},
         y:{{ticks:{{color:COLORS.tick,font:{{size:10}},callback:v=>fmtChartLbl(v)}},grid:{{color:COLORS.grid}}}}
       }}
     }}
@@ -1573,5 +1648,7 @@ for country in TARGET:
     out2 = BASE_DIR / f"Business Review {label} 2026.html"
     with open(out2, 'w', encoding='utf-8') as f:
         f.write(html)
+
+# (aba "★ BP 2027" removida em 19/11/2026: o BP 2027 tem painel proprio, gerar_business_review_2027.py)
 
 print("\nDone!")
