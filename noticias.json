@@ -1,11 +1,9 @@
 {
- "atualizado": "2026-12-11T23:52:18+00:00",
+ "atualizado": "2026-12-15T02:33:38+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
  "fontes_com_falha": [
-  "DFNI",
-  "DFNI/TravelBlue",
-  "DFNI/clientes"
+  "TRBusiness"
  ],
  "travelblue": [
   {
@@ -87,6 +85,41 @@
   }
  ],
  "clientes": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Images of the Day: China Duty Free Group delivers on store development promise at Shanghai airports",
+   "url": "https://moodiedavittreport.com/images-of-the-day-china-duty-free-group-delivers-on-store-development-promise-at-shanghai-airports/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-china-duty-free-group-delivers-on-store-development-promise-at-shanghai-airports",
+   "data": "2026-12-14T23:14:20+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "A new look for Pernod Ricard’s Royal Salute Treasured Blend at Changi 1st relaunch with Lotte Duty Free",
+   "url": "https://moodiedavittreport.com/a-new-look-for-royal-salute-treasured-blend-as-pernod-ricard-stages-changi-1st-relaunch-with-lotte-duty-free/?utm_source=rss&utm_medium=rss&utm_campaign=a-new-look-for-royal-salute-treasured-blend-as-pernod-ricard-stages-changi-1st-relaunch-with-lotte-duty-free",
+   "data": "2026-12-14T15:13:09+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Avolta expands duty-free presence at São Paulo Guarulhos Airport",
+   "url": "https://moodiedavittreport.com/avolta-expands-duty-free-presence-at-sao-paulo-guarulhos-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=avolta-expands-duty-free-presence-at-sao-paulo-guarulhos-international-airport",
+   "data": "2026-12-14T11:09:14+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Avolta expands duty-free presence at São Paulo Guarulhos Airport",
+   "url": "https://www.dfnionline.com/latest-news/avolta-expands-duty-free-presence-at-sao-paulo-guarulhos-airport-14-12-2026/",
+   "data": "2026-12-14T09:58:46+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Lotte Duty Free opens South Korea’s largest downtown duty-free Jimmy Choo boutique",
+   "url": "https://www.dfnionline.com/brand-news/fashion-leathergoods/lotte-duty-free-opens-south-koreas-largest-downtown-duty-free-jimmy-choo-boutique-11-12-2026/",
+   "data": "2026-12-11T10:07:12+00:00",
+   "tipo": "clientes"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Avelines goes on a ‘Grand Voyage’ with TREX launch at Geneva Airport with Lagardère",
@@ -947,16 +980,93 @@
    "url": "https://www.dfnionline.com/latest-news/lagardere-travel-retail-posts-record-q3-revenue-despite-north-asia-decline-16-10-2026/",
    "data": "2026-10-16T10:17:40+00:00",
    "tipo": "clientes"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Avolta celebrates multiple wins at Frontier Awards 2026",
-   "url": "https://www.dfnionline.com/latest-news/avolta-celebrates-multiple-wins-at-frontier-awards-2026-15-10-2026/",
-   "data": "2026-10-15T11:18:30+00:00",
-   "tipo": "clientes"
   }
  ],
  "noticias": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "A bluer future, in your hands: Making waves across borders as KOSÉ Travel Retail scales up SEKKISEI SAVE the BLUE initiative",
+   "url": "https://moodiedavittreport.com/a-bluer-future-in-your-hands-making-waves-across-borders-as-kose-travel-retail-scales-up-sekkisei-save-the-blue-initiative/?utm_source=rss&utm_medium=rss&utm_campaign=a-bluer-future-in-your-hands-making-waves-across-borders-as-kose-travel-retail-scales-up-sekkisei-save-the-blue-initiative",
+   "data": "2026-12-15T02:00:32+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "William Grant & Sons spotlights Tullamore D.E.W.’s Be the Blender initiative with Moodie Davitt makeover",
+   "url": "https://moodiedavittreport.com/william-grant-sons-spotlights-tullamore-d-e-w-s-be-the-blender-activation-with-moodie-davitt-makeover/?utm_source=rss&utm_medium=rss&utm_campaign=william-grant-sons-spotlights-tullamore-d-e-w-s-be-the-blender-activation-with-moodie-davitt-makeover",
+   "data": "2026-12-14T15:15:08+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Masi puts Amarone at the heart of festive gifting with two Costasera special editions and Advent calendar",
+   "url": "https://moodiedavittreport.com/masi-puts-amarone-at-the-heart-of-festive-gifting-with-two-costasera-special-editions-and-advent-calendar/?utm_source=rss&utm_medium=rss&utm_campaign=masi-puts-amarone-at-the-heart-of-festive-gifting-with-two-costasera-special-editions-and-advent-calendar",
+   "data": "2026-12-14T15:00:26+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "A taste of Christmas: Fortnum & Mason brings Piccadilly festivities to Dubai International",
+   "url": "https://moodiedavittreport.com/a-taste-of-christmas-fortnum-mason-brings-piccadilly-festivities-to-dubai-international/?utm_source=rss&utm_medium=rss&utm_campaign=a-taste-of-christmas-fortnum-mason-brings-piccadilly-festivities-to-dubai-international",
+   "data": "2026-12-14T14:59:59+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "2026: A Year in Travel Retail – Part 1",
+   "url": "https://www.dfnionline.com/latest-news/2026-a-year-in-travel-retail-part-1-14-12-2026/",
+   "data": "2026-12-14T12:54:45+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Inside DFNI December 2026: Celebrating a year of innovation",
+   "url": "https://www.dfnionline.com/dfni-blog-comment/inside-dfni-december-2026-celebrating-a-year-of-innovation-14-12-2026/",
+   "data": "2026-12-14T12:49:12+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Exclusive: London Luton Airport eyes Universal growth as retail and F&B opportunities come to market",
+   "url": "https://moodiedavittreport.com/exclusive-london-luton-airport-eyes-universal-growth-as-it-brings-raft-of-retail-and-fb-opportunities-to-market/?utm_source=rss&utm_medium=rss&utm_campaign=exclusive-london-luton-airport-eyes-universal-growth-as-it-brings-raft-of-retail-and-fb-opportunities-to-market",
+   "data": "2026-12-14T11:38:15+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Ashwaa debuts first retail store at Mumbai Airport with Ospree Duty Free",
+   "url": "https://www.dfnionline.com/brand-news/fashion-leathergoods/ashwaa-debuts-first-retail-store-at-mumbai-airport-with-ospree-duty-free-14-12-2026/",
+   "data": "2026-12-14T11:17:14+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Seasonal moments: Mondelez puts Toblerone and Milka in the gifting spotlight at six airports",
+   "url": "https://moodiedavittreport.com/seasonal-moments-mondelez-puts-toblerone-and-milka-in-the-gifting-spotlight-at-six-airports/?utm_source=rss&utm_medium=rss&utm_campaign=seasonal-moments-mondelez-puts-toblerone-and-milka-in-the-gifting-spotlight-at-six-airports",
+   "data": "2026-12-14T11:07:06+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Qatar Duty Free retains Leading Airport Duty Free Operator accolade at World Travel Awards",
+   "url": "https://moodiedavittreport.com/qatar-duty-free-retains-leading-airport-duty-free-operator-title-from-world-travel-awards/?utm_source=rss&utm_medium=rss&utm_campaign=qatar-duty-free-retains-leading-airport-duty-free-operator-title-from-world-travel-awards",
+   "data": "2026-12-14T10:50:29+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "ARI expands in-house Patch Pals brand across four markets",
+   "url": "https://www.dfnionline.com/brand-news/gifts-electronics/ari-expands-in-house-patch-pals-brand-across-four-markets-14-12-2026/",
+   "data": "2026-12-14T10:47:13+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Brown-Forman GTR expands The Glendronach activation programme",
+   "url": "https://www.dfnionline.com/latest-news/brown-forman-gtr-expands-the-glendronach-global-activation-programme-11-12-2026/",
+   "data": "2026-12-11T17:42:43+00:00",
+   "tipo": "noticia"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Images of the Day: Leaning into the festive spirit at London Heathrow",
@@ -972,6 +1082,20 @@
    "tipo": "noticia"
   },
   {
+   "fonte": "DFNI",
+   "titulo": "Everrich strengthens sustainable travel retail ecosystem in Taiwan",
+   "url": "https://www.dfnionline.com/latest-news/retail/everrich-strengthens-sustainable-travel-retail-ecosystem-in-taiwan-11-12-2026/",
+   "data": "2026-12-11T12:49:01+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "London Gatwick unveils £7bn airport transformation programme",
+   "url": "https://www.dfnionline.com/latest-news/london-gatwick-unveils-7bn-airport-transformation-programme-11-12-2026/",
+   "data": "2026-12-11T12:16:51+00:00",
+   "tipo": "noticia"
+  },
+  {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Nyetimber pairs tastings with festive gifting in Heathrow Terminal 2",
    "url": "https://moodiedavittreport.com/nyetimber-pairs-tastings-with-festive-gifting-in-heathrow-terminal-2/?utm_source=rss&utm_medium=rss&utm_campaign=nyetimber-pairs-tastings-with-festive-gifting-in-heathrow-terminal-2",
@@ -979,10 +1103,24 @@
    "tipo": "noticia"
   },
   {
+   "fonte": "DFNI",
+   "titulo": "The Estée Lauder Companies appoints Irene Giatra to lead Travel Retail West",
+   "url": "https://www.dfnionline.com/latest-news/the-estee-lauder-companies-appoints-irene-giatra-to-lead-travel-retail-west-11-12-2026/",
+   "data": "2026-12-11T11:19:47+00:00",
+   "tipo": "noticia"
+  },
+  {
    "fonte": "The Moodie Davitt Report",
    "titulo": "The Sweet Atelier of Dreams: Extime and Dior unveil gingerbread-inspired pop-ups at Paris Charles de Gaulle",
    "url": "https://moodiedavittreport.com/the-sweet-atelier-of-dreams-dior-and-extime-unveil-gingerbread-inspired-pop-ups-at-paris-charles-de-gaulle/?utm_source=rss&utm_medium=rss&utm_campaign=the-sweet-atelier-of-dreams-dior-and-extime-unveil-gingerbread-inspired-pop-ups-at-paris-charles-de-gaulle",
    "data": "2026-12-11T11:01:11+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Sarah Branquinho re-elected as TFWA President",
+   "url": "https://www.dfnionline.com/latest-news/sarah-branquinho-re-elected-as-tfwa-president-11-12-2026/",
+   "data": "2026-12-11T10:46:44+00:00",
    "tipo": "noticia"
   },
   {
@@ -3014,195 +3152,6 @@
    "url": "https://moodiedavittreport.com/the-moodie-davitt-ezine-aci-europes-revised-tender-code-puts-long-term-value-in-focus/?utm_source=rss&utm_medium=rss&utm_campaign=the-moodie-davitt-ezine-aci-europes-revised-tender-code-puts-long-term-value-in-focus",
    "data": "2026-11-15T11:19:54+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Airport Hospitality World: Virgin Australia reveals Perth and Brisbane plans; Swiss to open two lounges at Zurich in Q1 2027",
-   "url": "https://moodiedavittreport.com/airport-hospitality-world-virgin-australia-reveals-perth-and-brisbane-plans-swiss-to-open-two-lounges-at-zurich-in-q1-2027/?utm_source=rss&utm_medium=rss&utm_campaign=airport-hospitality-world-virgin-australia-reveals-perth-and-brisbane-plans-swiss-to-open-two-lounges-at-zurich-in-q1-2027",
-   "data": "2026-11-13T13:57:44+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Manchester Airport gives first look at Terminal 3 revamp plans",
-   "url": "https://www.dfnionline.com/latest-news/manchester-airport-gives-first-look-at-terminal-3-revamp-plans-13-11-2026/",
-   "data": "2026-11-13T13:35:26+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Microsoft Outage: Airport & airlines maintain operations – UPDATES",
-   "url": "https://www.dfnionline.com/latest-news/microsoft-outage-airport-airlines-maintain-operations-updates-13-11-2026/",
-   "data": "2026-11-13T12:55:46+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "APTRA North Asia Forum creates stimulating debate and places spotlight on Hong Kong Airport’s ‘Playground on the Runway’ Terminal 2",
-   "url": "https://moodiedavittreport.com/aptra-north-asia-forum-creates-stimulating-debate-and-places-spotlight-on-hong-kong-airports-playground-on-the-runway-terminal-2/?utm_source=rss&utm_medium=rss&utm_campaign=aptra-north-asia-forum-creates-stimulating-debate-and-places-spotlight-on-hong-kong-airports-playground-on-the-runway-terminal-2",
-   "data": "2026-11-13T11:29:10+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Sharing the Mana: Teremana Tequila puts people at the heart of growth plans",
-   "url": "https://www.dfnionline.com/latest-news/sharing-the-mana-teremana-tequila-puts-people-at-the-heart-of-growth-plans-13-11-2026/",
-   "data": "2026-11-13T08:17:25+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Cavu joins heavyweight industry line-up for The Trinity Forum 2027 as Silver Partner",
-   "url": "https://moodiedavittreport.com/cavu-joins-heavyweight-industry-line-up-for-the-trinity-forum-2027-as-silver-partner/?utm_source=rss&utm_medium=rss&utm_campaign=cavu-joins-heavyweight-industry-line-up-for-the-trinity-forum-2027-as-silver-partner",
-   "data": "2026-11-13T07:35:41+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Airside sales growth continues to buoy Zurich Airport commercial performance through October",
-   "url": "https://moodiedavittreport.com/airside-sales-growth-continues-to-buoy-zurich-airport-commercial-performance-through-october/?utm_source=rss&utm_medium=rss&utm_campaign=airside-sales-growth-continues-to-buoy-zurich-airport-commercial-performance-through-october",
-   "data": "2026-11-13T07:27:30+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "reisenthel brings design-led lifestyle essentials to Frankfurt and Munich airports in travel retail debut",
-   "url": "https://moodiedavittreport.com/reisenthel-brings-design-led-lifestyle-essentials-to-frankfurt-and-munich-airports-in-travel-retail-debut/?utm_source=rss&utm_medium=rss&utm_campaign=reisenthel-brings-design-led-lifestyle-essentials-to-frankfurt-and-munich-airports-in-travel-retail-debut",
-   "data": "2026-11-13T07:17:56+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Plaza Premium Group to open New Chitose Airport lounge as Hokkaido international connectivity expands",
-   "url": "https://moodiedavittreport.com/plaza-premium-group-to-open-new-chitose-airport-lounge-as-hokkaido-international-connectivity-expands/?utm_source=rss&utm_medium=rss&utm_campaign=plaza-premium-group-to-open-new-chitose-airport-lounge-as-hokkaido-international-connectivity-expands",
-   "data": "2026-11-13T07:15:26+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Babor brings Body & Soul collection to the fore with latest displays",
-   "url": "https://moodiedavittreport.com/babor-brings-body-soul-collection-to-the-fore-with-latest-displays/?utm_source=rss&utm_medium=rss&utm_campaign=babor-brings-body-soul-collection-to-the-fore-with-latest-displays",
-   "data": "2026-11-13T07:13:37+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Food & Beverage in Focus: Famed French Chef Jean-Christophe Novelli introduces dining concept for autistic and sensory-challenged diners",
-   "url": "https://moodiedavittreport.com/food-beverage-in-focus-famed-french-chef-jean-christophe-novelli-introduces-dining-concept-for-autistic-and-sensory-challenged-diners/?utm_source=rss&utm_medium=rss&utm_campaign=food-beverage-in-focus-famed-french-chef-jean-christophe-novelli-introduces-dining-concept-for-autistic-and-sensory-challenged-diners",
-   "data": "2026-11-13T05:28:23+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "T3 retail gives Fraport a boost despite Middle East decline",
-   "url": "https://www.trbusiness.com/regional-news/europe/t3-retail-gives-fraport-a-boost-despite-middle-east-decline/285559",
-   "data": "2026-11-13T04:56:47+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "More Chinese travellers, less overseas spending: North Asia’s travel retail challenge",
-   "url": "https://www.dfnionline.com/comment-insight/more-chinese-travellers-less-overseas-spending-north-asias-travel-retail-challenge-12-11-2026/",
-   "data": "2026-11-12T15:58:25+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Pernod Ricard gives Diwali gifting a couture twist with Chivas Regal XV Gaurav Gupta expression",
-   "url": "https://moodiedavittreport.com/pernod-ricard-gives-diwali-gifting-a-couture-twist-with-chivas-regal-xv-gaurav-gupta-expression/?utm_source=rss&utm_medium=rss&utm_campaign=pernod-ricard-gives-diwali-gifting-a-couture-twist-with-chivas-regal-xv-gaurav-gupta-expression",
-   "data": "2026-11-12T15:51:41+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Babor unveils new travel retail displays at five European airports",
-   "url": "https://www.dfnionline.com/latest-news/babor-unveils-new-travel-retail-displays-at-five-european-airports-12-11-2026/",
-   "data": "2026-11-12T14:15:23+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "World of Patria International enters administration",
-   "url": "https://www.dfnionline.com/latest-news/world-of-patria-international-enters-administration-12-11-2026/",
-   "data": "2026-11-12T13:53:19+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Zhuhai Duty Free to be reintegrated into Gree Group amid consolidation play",
-   "url": "https://moodiedavittreport.com/zhuhai-duty-free-set-for-reintegration-into-gree-group-ecosystem-amid-consolidation-play/?utm_source=rss&utm_medium=rss&utm_campaign=zhuhai-duty-free-set-for-reintegration-into-gree-group-ecosystem-amid-consolidation-play",
-   "data": "2026-11-12T13:36:25+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "In Conversation: KOSÉ Travel Retail’s Hiroto Kitaki on connecting travellers to lifelong beauty",
-   "url": "https://moodiedavittreport.com/in-conversation-kose-travel-retails-hiroto-kitaki-on-connecting-travellers-to-lifelong-beauty/?utm_source=rss&utm_medium=rss&utm_campaign=in-conversation-kose-travel-retails-hiroto-kitaki-on-connecting-travellers-to-lifelong-beauty",
-   "data": "2026-11-12T12:51:57+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Art meets whisky as The Balvenie, EVERRICH and Tasa Meng host bottle signing with Daniel Arsham",
-   "url": "https://moodiedavittreport.com/art-meets-whisky-as-the-balvenie-everrich-and-tasa-meng-host-bottle-signing-with-daniel-arsham/?utm_source=rss&utm_medium=rss&utm_campaign=art-meets-whisky-as-the-balvenie-everrich-and-tasa-meng-host-bottle-signing-with-daniel-arsham",
-   "data": "2026-11-12T12:37:24+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "The Balvenie celebrates Daniel Arsham collaboration at Taipei Airport",
-   "url": "https://www.dfnionline.com/latest-news/the-balvenie-celebrates-daniel-arsham-collaboration-at-taipei-airport-12-11-2026/",
-   "data": "2026-11-12T12:32:47+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "North America recovery buoys Safilo performance in Q3",
-   "url": "https://moodiedavittreport.com/north-america-recovery-buoys-safilo-performance-in-q3/?utm_source=rss&utm_medium=rss&utm_campaign=north-america-recovery-buoys-safilo-performance-in-q3",
-   "data": "2026-11-12T12:30:42+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Interview: Bvlgari’s Valentina Colombo talks the brand’s new maison strategy",
-   "url": "https://www.dfnionline.com/uncategorized/bvlgari-interview-12-11-2026/",
-   "data": "2026-11-12T11:15:20+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "ACI Europe releases updated Tender Code as a blueprint for tenders, transparency and partnership",
-   "url": "https://moodiedavittreport.com/aci-europe-releases-updated-tender-code-as-a-blueprint-for-tenders-transparency-and-partnership/?utm_source=rss&utm_medium=rss&utm_campaign=aci-europe-releases-updated-tender-code-as-a-blueprint-for-tenders-transparency-and-partnership",
-   "data": "2026-11-12T09:00:35+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Unifree Duty Free taps rising K-beauty demand with dedicated concept at Istanbul Airport",
-   "url": "https://moodiedavittreport.com/unifree-duty-free-taps-rising-k-beauty-demand-with-dedicated-concept-at-istanbul-airport/?utm_source=rss&utm_medium=rss&utm_campaign=unifree-duty-free-taps-rising-k-beauty-demand-with-dedicated-concept-at-istanbul-airport",
-   "data": "2026-11-12T08:28:18+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Eight weeks left: TREX Awards 2027 gathers momentum as entry deadline draws closer",
-   "url": "https://moodiedavittreport.com/eight-weeks-left-trex-awards-2027-gathers-momentum-as-entry-deadline-draws-closer/?utm_source=rss&utm_medium=rss&utm_campaign=eight-weeks-left-trex-awards-2027-gathers-momentum-as-entry-deadline-draws-closer",
-   "data": "2026-11-12T08:25:09+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Airport Authority Hong Kong opens tender for T1 lifestyle accessories concession",
-   "url": "https://moodiedavittreport.com/airport-authority-hong-kong-opens-tender-for-t1-lifestyle-accessories-concession/?utm_source=rss&utm_medium=rss&utm_campaign=airport-authority-hong-kong-opens-tender-for-t1-lifestyle-accessories-concession",
-   "data": "2026-11-12T08:24:07+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Images of the Day: Taking Tequila showcasing to new heights in Guadalajara",
-   "url": "https://moodiedavittreport.com/images-of-the-day-taking-tequila-showcasing-to-new-heights-in-guadalajara/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-taking-tequila-showcasing-to-new-heights-in-guadalajara",
-   "data": "2026-11-12T07:25:30+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3210,14 +3159,14 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-11T23:52:18.638572+00:00",
+   "data": "2026-12-15T02:33:38.155222+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-11T23:52:18.638572+00:00",
+   "data": "2026-12-15T02:33:38.155222+00:00",
    "tipo": "estudo"
   },
   {
