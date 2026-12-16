@@ -1,9 +1,11 @@
 {
- "atualizado": "2026-12-16T02:35:30+00:00",
+ "atualizado": "2026-12-16T17:31:17+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
  "fontes_com_falha": [
-  "ACI World"
+  "DFNI",
+  "DFNI/TravelBlue",
+  "DFNI/clientes"
  ],
  "travelblue": [
   {
@@ -85,6 +87,27 @@
   }
  ],
  "clientes": [
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Lagardère Travel Retail unveils transformed Auckland Duty Free",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/lagardere-travel-retail-unveils-transformed-auckland-duty-free/286714",
+   "data": "2026-12-16T16:59:08+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Chanel partners with Avolta for Barcelona Airport T1 Fragrance & Beauty boutique",
+   "url": "https://moodiedavittreport.com/chanel-partners-with-avolta-for-barcelona-airport-t1-fragrance-beauty-boutique/?utm_source=rss&utm_medium=rss&utm_campaign=chanel-partners-with-avolta-for-barcelona-airport-t1-fragrance-beauty-boutique",
+   "data": "2026-12-16T16:05:48+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Lotte Duty Free drives festive engagement with brand activations and retailtainment at Changi Airport",
+   "url": "https://moodiedavittreport.com/lotte-duty-free-drives-festive-engagement-with-brand-activations-and-retailtainment-at-changi-airport/?utm_source=rss&utm_medium=rss&utm_campaign=lotte-duty-free-drives-festive-engagement-with-brand-activations-and-retailtainment-at-changi-airport",
+   "data": "2026-12-16T09:10:02+00:00",
+   "tipo": "clientes"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "People Moves: Robert Ramsey lands St. Louis Lambert CEO role; Anne-Kristin Hohnschild appointed to lead Heinemann Nordic airports sales",
@@ -998,10 +1021,87 @@
  ],
  "noticias": [
   {
+   "fonte": "TRBusiness",
+   "titulo": "Munich Airport diversifies retail mix with new openings",
+   "url": "https://www.trbusiness.com/regional-news/europe/munich-airport-diversifies-retail-mix-with-new-openings/286709",
+   "data": "2026-12-16T13:57:21+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Whyte & Mackay strengthens GTR leadership team",
+   "url": "https://www.trbusiness.com/regional-news/international/whyte-mackay-strengthens-gtr-leadership-team/286704",
+   "data": "2026-12-16T12:26:40+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "BAT GTR rounds off 2026 with European airport activations",
+   "url": "https://www.trbusiness.com/regional-news/europe/bat-gtr-rounds-off-2026-with-european-airport-activations/286698",
+   "data": "2026-12-16T12:13:07+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Royal Salute debuts refreshed 25YO Treasured Blend at Changi",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/royal-salute-debuts-refreshed-25yo-treasured-blend-at-changi/286689",
+   "data": "2026-12-16T10:45:58+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Brown-Forman Global Travel Retail names new heads of marketing and finance",
+   "url": "https://moodiedavittreport.com/brown-forman-global-travel-retail-names-new-heads-of-marketing-and-finance/?utm_source=rss&utm_medium=rss&utm_campaign=brown-forman-global-travel-retail-names-new-heads-of-marketing-and-finance",
+   "data": "2026-12-16T10:44:04+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Whyte & Mackay names Clarisse Daniels as Managing Director, Global Travel Retail; Alvin Tan joins as Regional Director",
+   "url": "https://moodiedavittreport.com/whyte-alvin-tan-joins-as-regional-director/?utm_source=rss&utm_medium=rss&utm_campaign=whyte-alvin-tan-joins-as-regional-director",
+   "data": "2026-12-16T10:19:08+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Haikou Meilan Airport shopping festival returns with focus on local products and cultural experiences",
+   "url": "https://moodiedavittreport.com/haikou-meilan-airport-shopping-festival-returns-with-fresh-focus-on-local-products-and-cultural-experiences/?utm_source=rss&utm_medium=rss&utm_campaign=haikou-meilan-airport-shopping-festival-returns-with-fresh-focus-on-local-products-and-cultural-experiences",
+   "data": "2026-12-16T10:09:03+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "BAT puts VELO’s Alpine Edition in the spotlight with high-impact European airport activations",
+   "url": "https://moodiedavittreport.com/bat-puts-velos-alpine-edition-in-the-spotlight-with-high-impact-european-airport-activations/?utm_source=rss&utm_medium=rss&utm_campaign=bat-puts-velos-alpine-edition-in-the-spotlight-with-high-impact-european-airport-activations",
+   "data": "2026-12-16T09:21:33+00:00",
+   "tipo": "noticia"
+  },
+  {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Moodie Davitt Spotlight Series eZine: A legacy of beauty reimagined with The Estée Lauder Companies",
    "url": "https://moodiedavittreport.com/moodie-davitt-spotlight-series-ezine-a-legacy-of-beauty-reimagined-with-the-estee-lauder-companies/?utm_source=rss&utm_medium=rss&utm_campaign=moodie-davitt-spotlight-series-ezine-a-legacy-of-beauty-reimagined-with-the-estee-lauder-companies",
-   "data": "2026-12-15T18:45:15+00:00",
+   "data": "2026-12-16T09:00:15+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Images of the Day: Santa Claus makes his festive rounds by air",
+   "url": "https://moodiedavittreport.com/images-of-the-day-santa-claus-makes-his-festive-rounds-by-air/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-santa-claus-makes-his-festive-rounds-by-air",
+   "data": "2026-12-16T08:59:18+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Exterior Plus extends Spanish footprint with advertising win across Balearic Islands airports",
+   "url": "https://moodiedavittreport.com/exterior-plus-extends-spanish-footprint-with-advertising-win-across-balearic-islands-airports/?utm_source=rss&utm_medium=rss&utm_campaign=exterior-plus-extends-spanish-footprint-with-advertising-win-across-balearic-islands-airports",
+   "data": "2026-12-16T08:48:27+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "36T Hub invites travel retail community to help make Christmas count for three charities",
+   "url": "https://moodiedavittreport.com/36t-hub-invites-travel-retail-community-to-help-make-christmas-count-for-three-charities/?utm_source=rss&utm_medium=rss&utm_campaign=36t-hub-invites-travel-retail-community-to-help-make-christmas-count-for-three-charities",
+   "data": "2026-12-16T08:42:56+00:00",
    "tipo": "noticia"
   },
   {
@@ -3180,90 +3280,6 @@
    "url": "https://moodiedavittreport.com/cartier-and-atu-duty-free-curate-an-enhanced-luxury-experience-at-istanbul-airport/?utm_source=rss&utm_medium=rss&utm_campaign=cartier-and-atu-duty-free-curate-an-enhanced-luxury-experience-at-istanbul-airport",
    "data": "2026-11-16T22:09:35+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "TAV Airports unveils revamped Almaty Airport domestic terminal with expanded passenger facilities",
-   "url": "https://moodiedavittreport.com/tav-airports-unveils-revamped-almaty-airport-domestic-terminal-with-expanded-passenger-facilities/?utm_source=rss&utm_medium=rss&utm_campaign=tav-airports-unveils-revamped-almaty-airport-domestic-terminal-with-expanded-passenger-facilities",
-   "data": "2026-11-16T16:49:54+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "MEADFA President: “We are having to learn some tough lessons”",
-   "url": "https://www.trbusiness.com/regional-news/middle-east/meadfa-president-we-are-having-to-learn-some-tough-lessons/285667",
-   "data": "2026-11-16T16:43:59+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "MEADFA 2026: Travel retail leaders urge continued investment amid regional uncertainty",
-   "url": "https://www.dfnionline.com/latest-news/meadfa-2026-travel-retail-leaders-urge-continued-investment-amid-regional-uncertainty-16-11-2026/",
-   "data": "2026-11-16T16:29:01+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Brisbane Airport announces major retail expansion",
-   "url": "https://www.trbusiness.com/regional-news/asia-pacific/brisbane-airport-announces-major-retail-expansion/285661",
-   "data": "2026-11-16T14:17:08+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Lotte becomes first duty free retailer to achieve top shared growth rating",
-   "url": "https://www.trbusiness.com/regional-news/asia-pacific/lotte-becomes-first-duty-free-retailer-to-achieve-top-shared-growth-rating/285651",
-   "data": "2026-11-16T12:03:12+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Cartier and ATU Duty Free expand Istanbul Airport boutique",
-   "url": "https://www.dfnionline.com/brand-news/fashion-leathergoods/cartier-and-atu-duty-free-expand-istanbul-airport-boutique-16-11-2026/",
-   "data": "2026-11-16T11:02:12+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Chivas Regal and Gaurav Gupta unveil new TREX gift box",
-   "url": "https://www.trbusiness.com/regional-news/middle-east/chivas-regal-and-gaurav-gupta-unveil-new-trex-gift-box/285644",
-   "data": "2026-11-16T10:39:50+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "On location at the MEADFA Conference in Rabat",
-   "url": "https://moodiedavittreport.com/on-location-at-the-meadfa-conference-in-rabat/?utm_source=rss&utm_medium=rss&utm_campaign=on-location-at-the-meadfa-conference-in-rabat",
-   "data": "2026-11-16T09:36:30+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Live from Rabat: MEADFA Conference 2026",
-   "url": "https://www.dfnionline.com/dfni-blog-comment/live-from-rabat-meadfa-conference-2026-16-11-2026/",
-   "data": "2026-11-16T09:18:21+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Hamad International Airport gives Qatari cinema a global stage with Screening Room",
-   "url": "https://moodiedavittreport.com/hamad-international-airport-gives-qatari-cinema-a-global-stage-with-screening-room/?utm_source=rss&utm_medium=rss&utm_campaign=hamad-international-airport-gives-qatari-cinema-a-global-stage-with-screening-room",
-   "data": "2026-11-16T07:37:58+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Coeur de Lion and Harding+ bring Meet the Designer experience aboard P&O Cruises’ Iona",
-   "url": "https://moodiedavittreport.com/coeur-de-lion-and-harding-bring-meet-the-designer-experience-aboard-po-cruises-iona/?utm_source=rss&utm_medium=rss&utm_campaign=coeur-de-lion-and-harding-bring-meet-the-designer-experience-aboard-po-cruises-iona",
-   "data": "2026-11-16T07:35:42+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "ACI World",
-   "titulo": "Airports to governments at ICAO’s Air Transport Conference: back airports for strong economies and communities",
-   "url": "https://aci.aero/2026/11/16/airports-to-governments-at-icaos-air-transport-conference-back-airports-for-strong-economies-and-communities/",
-   "data": "2026-11-16T05:30:19+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3271,14 +3287,14 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-16T02:35:30.711408+00:00",
+   "data": "2026-12-16T17:31:17.012994+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-16T02:35:30.711408+00:00",
+   "data": "2026-12-16T17:31:17.012994+00:00",
    "tipo": "estudo"
   },
   {
