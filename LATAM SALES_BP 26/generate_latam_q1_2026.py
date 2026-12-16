@@ -11,6 +11,10 @@ from pathlib import Path
 BASE_DIR = Path(r"C:\Users\Soporte\OneDrive - Travel Blue\Ambiente de Trabalho\Dashboards Camila\travel-blue-dashboards\LATAM SALES_BP 26")
 EXCEL = BASE_DIR / "ANALISE Q1 2026 2.xlsx"
 OUTPUT = Path(r"C:\Users\Soporte\OneDrive - Travel Blue\Ambiente de Trabalho\Dashboards Camila\DASHBOARDS CAMINHO NOVO") / "Business Review LATAM 2026.html"
+LATAM_SALES_SRC = Path(r"C:\Users\Soporte\OneDrive - Travel Blue\Ambiente de Trabalho\Dashboards Camila\TOTAL SALES TB GROUP\REPORTS CORRIGIDOS\LATAM SALES.xlsx")
+CUSTOMER3_RENAME = {
+    'BRAZIL': {'NEW CUSTOMER 01': 'AMAZON', 'NEW CUSTOMER 02': 'HAVAN'},
+}
 
 # ─────────────────────────── Constants ───────────────────────────────────────
 COUNTRY_ORDER   = ['MEXICO','BRAZIL','ARGENTINA','COLOMBIA','PANAMA','CHILE','PERU']
@@ -85,6 +89,26 @@ def build_2d(sub, dim_col):
 # Split by type — NO channel filter here so 2018-2023 historical data is preserved
 real_df = df[df['TYPE'] == 'REAL'].copy()
 bp_df   = df[df['TYPE'] == 'BP 26'].copy()
+
+# Preenche FAMILY 2 ausente nas linhas BP usando FAMILY BP do LATAM SALES source
+print("Loading FAMILY BP lookup from LATAM SALES source...")
+_ls = pd.read_excel(LATAM_SALES_SRC, sheet_name='Planilha1')
+_ls_bp = _ls[_ls['TYPE'] == 'BP 26'][['COUNTRY','YEAR','MONTH','BRAND 2','NET AMOUNT (USD)','FAMILY BP']].copy()
+_ls_bp['_jk'] = (_ls_bp['COUNTRY'].astype(str) + '|' + _ls_bp['YEAR'].astype(str) + '|' +
+                 _ls_bp['MONTH'].astype(str) + '|' + _ls_bp['BRAND 2'].astype(str) + '|' +
+                 _ls_bp['NET AMOUNT (USD)'].round(4).astype(str))
+_fam_bp_map = _ls_bp.set_index('_jk')['FAMILY BP'].to_dict()
+_bp_null = bp_df['FAMILY 2'].isna()
+if _bp_null.any():
+    def _get_fam_latam(row):
+        k = (str(row['COUNTRY']) + '|' + str(row['YEAR']) + '|' +
+             str(int(row['midx']) + 1) + '|' + str(row['BRAND 2']) + '|' +
+             str(round(float(row[amt]), 4)))
+        return _fam_bp_map.get(k)
+    bp_df.loc[_bp_null, 'FAMILY 2'] = bp_df[_bp_null].apply(_get_fam_latam, axis=1)
+    filled = (_bp_null & bp_df['FAMILY 2'].notna()).sum()
+    print(f"  FAMILY 2 preenchido em {filled} linhas BP")
+
 print("Building monthly country data…")
 realM   = build_3d(real_df, 'COUNTRY')
 bpM     = build_2d(bp_df,   'COUNTRY')
@@ -261,12 +285,21 @@ for _cty in COUNTRY_ORDER:
     _named  = _combo[~_combo['CUSTOMER 3'].isin(['OTHERS','nan',''])]
     cu3_fix_map_per_country[_cty] = _named.groupby('CUSTOMER')['CUSTOMER 3'].first().to_dict()
 
+# Aplica correcoes de CUSTOMER 3 por pais nos mapas per-country
+for _cty, _rn in CUSTOMER3_RENAME.items():
+    if _cty in cu3_fix_map_per_country:
+        cu3_fix_map_per_country[_cty] = {k: _rn.get(v, v) for k, v in cu3_fix_map_per_country[_cty].items()}
+
 # For the global LATAM top-15, build a combined map (cross-country merging is fine at LATAM level)
 _cu3_global_combo = pd.concat([bp_df[['CUSTOMER','CUSTOMER 3']], real_df[['CUSTOMER','CUSTOMER 3']]]).copy()
 _cu3_global_combo['CUSTOMER']   = _cu3_global_combo['CUSTOMER'].astype(str)
 _cu3_global_combo['CUSTOMER 3'] = _cu3_global_combo['CUSTOMER 3'].astype(str)
 _cu3_global_named = _cu3_global_combo[~_cu3_global_combo['CUSTOMER 3'].isin(['OTHERS','nan',''])]
 cu3_fix_map_global = _cu3_global_named.groupby('CUSTOMER')['CUSTOMER 3'].first().to_dict()
+# Aplica correcoes no mapa global tambem
+_all_renames = {}
+for _rn in CUSTOMER3_RENAME.values(): _all_renames.update(_rn)
+cu3_fix_map_global = {k: _all_renames.get(v, v) for k, v in cu3_fix_map_global.items()}
 
 # Apply global map for LATAM-wide CUST_KEY
 real_df['CUST3_FIXED_GLOBAL'] = real_df['CUSTOMER'].astype(str).map(cu3_fix_map_global).fillna('OTHERS')
