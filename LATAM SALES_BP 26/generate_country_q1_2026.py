@@ -30,6 +30,15 @@ BRAND4_COLORS_BY_COUNTRY = {
 }
 TARGET        = ['MEXICO','BRAZIL']
 FLAG_CODES    = {'MEXICO':'mx','BRAZIL':'br'}
+LATAM_SALES_SRC = Path(r"C:\Users\Soporte\OneDrive - Travel Blue\Ambiente de Trabalho\Dashboards Camila\TOTAL SALES TB GROUP\REPORTS CORRIGIDOS\LATAM SALES.xlsx")
+
+# Correcoes de CUSTOMER 3 por pais (nomes incorretos na base)
+CUSTOMER3_RENAME = {
+    'BRAZIL': {
+        'NEW CUSTOMER 01': 'AMAZON',
+        'NEW CUSTOMER 02': 'HAVAN',
+    },
+}
 
 # ── Load & prep ────────────────────────────────────────────────────────────────
 print("Reading Excel…")
@@ -52,6 +61,27 @@ df = df[df['YEAR'].notna()].copy(); df['YEAR'] = df['YEAR'].astype(int)
 df['SKU 2']  = df['SKU 2'].astype(str)  # normalise: column has mixed int/str values
 df['midx']   = df['MONTH'].map(MONTH_IDX)
 df = df[df['midx'].notna()].copy(); df['midx'] = df['midx'].astype(int)
+# Preenche FAMILY 2 ausente nas linhas BP usando FAMILY BP do LATAM SALES source
+print("Loading FAMILY BP lookup from LATAM SALES source...")
+_ls = pd.read_excel(LATAM_SALES_SRC, sheet_name='Planilha1')
+_ls_bp = _ls[_ls['TYPE'] == 'BP 26'][['COUNTRY','YEAR','MONTH','BRAND 2','NET AMOUNT (USD)','FAMILY BP']].copy()
+_ls_bp['_jk'] = (_ls_bp['COUNTRY'].astype(str) + '|' + _ls_bp['YEAR'].astype(str) + '|' +
+                 _ls_bp['MONTH'].astype(str) + '|' + _ls_bp['BRAND 2'].astype(str) + '|' +
+                 _ls_bp['NET AMOUNT (USD)'].round(4).astype(str))
+_fam_bp_map = _ls_bp.set_index('_jk')['FAMILY BP'].to_dict()
+print(f"  {len(_fam_bp_map)} chaves FAMILY BP carregadas")
+
+_bp_null = (df['TYPE'] == 'BP 26') & df['FAMILY 2'].isna()
+if _bp_null.any():
+    def _get_fam(row):
+        k = (str(row['COUNTRY']) + '|' + str(row['YEAR']) + '|' +
+             str(int(row['midx']) + 1) + '|' + str(row['BRAND 2']) + '|' +
+             str(round(float(row['NET AMOUNT (USD)']), 4)))
+        return _fam_bp_map.get(k)
+    df.loc[_bp_null, 'FAMILY 2'] = df[_bp_null].apply(_get_fam, axis=1)
+    filled = (_bp_null & df['FAMILY 2'].notna()).sum()
+    print(f"  FAMILY 2 preenchido em {filled} linhas BP")
+
 df['FAM2']   = df['FAMILY 2'].apply(lambda f: 'OTHERS' if pd.isna(f) else
                ('ANOMEO' if ('AN' in str(f) and 'MEO' in str(f)) else str(f)))
 amt = 'NET AMOUNT (USD)'
@@ -144,6 +174,10 @@ def build_data(country):
     _cu3_combo['CUSTOMER 3'] = _cu3_combo['CUSTOMER 3'].astype(str)
     _cu3_named = _cu3_combo[~_cu3_combo['CUSTOMER 3'].isin(['OTHERS','nan',''])]
     cu3_fix_map = _cu3_named.groupby('CUSTOMER')['CUSTOMER 3'].first().to_dict()
+    # Aplica correcoes de nome por pais (ex: "NEW CUSTOMER 02" → "HAVAN")
+    _cu3_rename = CUSTOMER3_RENAME.get(country, {})
+    if _cu3_rename:
+        cu3_fix_map = {k: _cu3_rename.get(v, v) for k, v in cu3_fix_map.items()}
 
     # top10 = top 10 "named-with-BP" customers by total REAL sales
     r2=r.copy(); b2=b.copy()
