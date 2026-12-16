@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-15T02:33:38+00:00",
+ "atualizado": "2026-12-16T02:35:30+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
  "fontes_com_falha": [
-  "TRBusiness"
+  "ACI World"
  ],
  "travelblue": [
   {
@@ -87,9 +87,30 @@
  "clientes": [
   {
    "fonte": "The Moodie Davitt Report",
+   "titulo": "People Moves: Robert Ramsey lands St. Louis Lambert CEO role; Anne-Kristin Hohnschild appointed to lead Heinemann Nordic airports sales",
+   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
+   "data": "2026-12-15T18:20:42+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Local Heroes: Lagardère Travel Retail champions craft and community with launch of Grounded video series",
+   "url": "https://moodiedavittreport.com/local-heroes-lagardere-travel-retail-champions-craft-and-community-with-launch-of-grounded-video-series/?utm_source=rss&utm_medium=rss&utm_campaign=local-heroes-lagardere-travel-retail-champions-craft-and-community-with-launch-of-grounded-video-series",
+   "data": "2026-12-15T17:38:07+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
    "titulo": "Images of the Day: China Duty Free Group delivers on store development promise at Shanghai airports",
    "url": "https://moodiedavittreport.com/images-of-the-day-china-duty-free-group-delivers-on-store-development-promise-at-shanghai-airports/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-china-duty-free-group-delivers-on-store-development-promise-at-shanghai-airports",
    "data": "2026-12-14T23:14:20+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Avolta expands duty free presence at São Paulo Guarulhos",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/avolta-expands-duty-free-presence-at-sao-paulo-guarulhos/286669",
+   "data": "2026-12-14T16:16:01+00:00",
    "tipo": "clientes"
   },
   {
@@ -973,21 +994,126 @@
    "url": "https://www.dfnionline.com/brand-news/food-beverage/hudson-unveils-hybrid-dining-and-retail-concept-at-oakland-airport-20-10-2026/",
    "data": "2026-10-20T10:54:51+00:00",
    "tipo": "clientes"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Lagardère Travel Retail posts record Q3 revenue despite North Asia decline",
-   "url": "https://www.dfnionline.com/latest-news/lagardere-travel-retail-posts-record-q3-revenue-despite-north-asia-decline-16-10-2026/",
-   "data": "2026-10-16T10:17:40+00:00",
-   "tipo": "clientes"
   }
  ],
  "noticias": [
   {
    "fonte": "The Moodie Davitt Report",
-   "titulo": "A bluer future, in your hands: Making waves across borders as KOSÉ Travel Retail scales up SEKKISEI SAVE the BLUE initiative",
+   "titulo": "Moodie Davitt Spotlight Series eZine: A legacy of beauty reimagined with The Estée Lauder Companies",
+   "url": "https://moodiedavittreport.com/moodie-davitt-spotlight-series-ezine-a-legacy-of-beauty-reimagined-with-the-estee-lauder-companies/?utm_source=rss&utm_medium=rss&utm_campaign=moodie-davitt-spotlight-series-ezine-a-legacy-of-beauty-reimagined-with-the-estee-lauder-companies",
+   "data": "2026-12-15T18:45:15+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "HTDF launches inaugural Member Festival in Sanya to boost year-end consumption",
+   "url": "https://moodiedavittreport.com/htdf-launches-inaugural-member-festival-in-sanya-to-boost-year-end-consumption/?utm_source=rss&utm_medium=rss&utm_campaign=htdf-launches-inaugural-member-festival-in-sanya-to-boost-year-end-consumption",
+   "data": "2026-12-15T18:35:26+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Images of the Day: Smiles per square metre – Hong Kong Airport’s winter wonderland creates a new metric",
+   "url": "https://moodiedavittreport.com/images-of-the-day-smiles-per-square-metre-hong-kong-airports-winter-wonderland-creates-a-new-passenger-metric/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-smiles-per-square-metre-hong-kong-airports-winter-wonderland-creates-a-new-passenger-metric",
+   "data": "2026-12-15T17:59:26+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Plaza Premium Group commits US$30 million to accelerate Latin American expansion",
+   "url": "https://moodiedavittreport.com/plaza-premium-group-commits-us30-million-to-latin-american-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=plaza-premium-group-commits-us30-million-to-latin-american-expansion",
+   "data": "2026-12-15T17:39:02+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "iGA Istanbul Airport and Unifree partner to create UNIGA Duty Free joint venture",
+   "url": "https://moodiedavittreport.com/iga-istanbul-airport-and-unifree-partner-to-launch-uniga-duty-free-joint-venture/?utm_source=rss&utm_medium=rss&utm_campaign=iga-istanbul-airport-and-unifree-partner-to-launch-uniga-duty-free-joint-venture",
+   "data": "2026-12-15T17:14:31+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Making waves across borders as KOSÉ Travel Retail scales up SEKKISEI SAVE the BLUE initiative",
    "url": "https://moodiedavittreport.com/a-bluer-future-in-your-hands-making-waves-across-borders-as-kose-travel-retail-scales-up-sekkisei-save-the-blue-initiative/?utm_source=rss&utm_medium=rss&utm_campaign=a-bluer-future-in-your-hands-making-waves-across-borders-as-kose-travel-retail-scales-up-sekkisei-save-the-blue-initiative",
-   "data": "2026-12-15T02:00:32+00:00",
+   "data": "2026-12-15T17:11:32+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Mondelēz WTR rolls out Toblerone and Milka festive campaigns across six airports",
+   "url": "https://www.dfnionline.com/brand-news/confectionery-fine-foods/mondelez-wtr-rolls-out-toblerone-and-milka-festive-campaigns-across-six-airports-15-12-2026/",
+   "data": "2026-12-15T14:23:07+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Spirits battle short-term headwinds",
+   "url": "https://www.dfnionline.com/brand-news/liquor-wines/spirits-battle-short-term-headwinds-15-12-2026/",
+   "data": "2026-12-15T12:52:16+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "BOSS serves up Australian Open capsule collection at Singapore Changi Airport",
+   "url": "https://moodiedavittreport.com/boss-serves-up-australian-open-capsule-collection-at-singapore-changi-airport/?utm_source=rss&utm_medium=rss&utm_campaign=boss-serves-up-australian-open-capsule-collection-at-singapore-changi-airport",
+   "data": "2026-12-15T12:37:42+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Walker’s Shortbread targets festive gifting with exclusive flavours for World Duty Free",
+   "url": "https://moodiedavittreport.com/walkers-shortbread-targets-festive-gifting-with-exclusive-flavours-for-world-duty-free/?utm_source=rss&utm_medium=rss&utm_campaign=walkers-shortbread-targets-festive-gifting-with-exclusive-flavours-for-world-duty-free",
+   "data": "2026-12-15T11:24:53+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Dublin Airport Duty Free hosts exclusive Whiskey Club event with Daniel Whittington",
+   "url": "https://www.dfnionline.com/brand-news/liquor-wines/dublin-airport-duty-free-hosts-exclusive-whiskey-club-event-with-daniel-whittington-15-12-2026/",
+   "data": "2026-12-15T10:23:54+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "DFNI Product Award Winners 2026: Tobacco",
+   "url": "https://www.dfnionline.com/latest-news/dfni-product-award-winners-2026-tobacco-15-12-2026/",
+   "data": "2026-12-15T09:58:04+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Fortnum & Mason brings festive campaign to Dubai International Airport",
+   "url": "https://www.dfnionline.com/latest-news/fortnum-mason-brings-festive-campaign-to-dubai-international-airport-15-12-2026/",
+   "data": "2026-12-15T09:54:53+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Culture, quality & international growth: Teremana CEO Richard Black talks taking Mexico’s spirit to the world",
+   "url": "https://www.dfnionline.com/latest-news/culture-quality-international-growth-teremana-ceo-richard-black-talks-taking-mexicos-spirit-to-the-world-15-12-2026/",
+   "data": "2026-12-15T09:37:40+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Qatar Duty Free named World’s Leading Airport Duty Free Operator for second consecutive year",
+   "url": "https://www.dfnionline.com/latest-news/qatar-duty-free-named-worlds-leading-airport-duty-free-operator-for-second-consecutive-year-15-12-2026/",
+   "data": "2026-12-15T09:35:46+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Heathrow T5 and Stansted ranked as UK’s key Christmas-shopper gateways",
+   "url": "https://www.trbusiness.com/regional-news/international/heathrow-t5-and-stansted-ranked-as-uks-key-christmas-shopper-gateways/286680",
+   "data": "2026-12-14T21:20:04+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "ARI expands in-house Patch Pals brand across four markets",
+   "url": "https://www.trbusiness.com/regional-news/international/ari-expands-in-house-patch-pals-brand-across-four-markets/286673",
+   "data": "2026-12-14T16:26:35+00:00",
    "tipo": "noticia"
   },
   {
@@ -1009,6 +1135,20 @@
    "titulo": "A taste of Christmas: Fortnum & Mason brings Piccadilly festivities to Dubai International",
    "url": "https://moodiedavittreport.com/a-taste-of-christmas-fortnum-mason-brings-piccadilly-festivities-to-dubai-international/?utm_source=rss&utm_medium=rss&utm_campaign=a-taste-of-christmas-fortnum-mason-brings-piccadilly-festivities-to-dubai-international",
    "data": "2026-12-14T14:59:59+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Nyetimber returns to Heathrow with festive activation",
+   "url": "https://www.trbusiness.com/regional-news/europe/nyetimber-returns-to-heathrow-with-festive-activation/286662",
+   "data": "2026-12-14T14:34:38+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Everrich champions sustainability through local partnerships",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/everrich-champions-sustainability-through-local-partnerships/286653",
+   "data": "2026-12-14T12:57:18+00:00",
    "tipo": "noticia"
   },
   {
@@ -1058,6 +1198,27 @@
    "titulo": "ARI expands in-house Patch Pals brand across four markets",
    "url": "https://www.dfnionline.com/brand-news/gifts-electronics/ari-expands-in-house-patch-pals-brand-across-four-markets-14-12-2026/",
    "data": "2026-12-14T10:47:13+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Mondelēz WTR champions festive gifting across six airports",
+   "url": "https://www.trbusiness.com/regional-news/international/mondelez-wtr-champions-festive-gifting-across-six-airports/286641",
+   "data": "2026-12-14T10:12:50+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Irene Giatra to step into Senior VP & GM, Travel Retail West at ELC",
+   "url": "https://www.trbusiness.com/channel-news/other-stores/irene-giatra-to-step-into-senior-vp-gm-travel-retail-west-at-elc/286635",
+   "data": "2026-12-14T10:00:15+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Avelines unveils TREX collection at Geneva Airport",
+   "url": "https://www.trbusiness.com/regional-news/europe/avelines-unveils-trex-collection-at-geneva-airport/286633",
+   "data": "2026-12-14T09:11:22+00:00",
    "tipo": "noticia"
   },
   {
@@ -1205,13 +1366,6 @@
    "titulo": "WiTR+ celebrates Scottish heritage with Walker’s Shortbread and Glenfarclas on St Andrew’s Day",
    "url": "https://moodiedavittreport.com/on-location-witr-celebrates-scottish-heritage-with-walkers-shortbread-and-glenfarclas-on-st-andrews-day/?utm_source=rss&utm_medium=rss&utm_campaign=on-location-witr-celebrates-scottish-heritage-with-walkers-shortbread-and-glenfarclas-on-st-andrews-day",
    "data": "2026-12-10T19:02:14+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "People Moves – The Hershey Company promotes Melissa Benner to TR Director role; Lars Schmidt named Venchi CEO Asia Pacific",
-   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
-   "data": "2026-12-10T18:48:42+00:00",
    "tipo": "noticia"
   },
   {
@@ -3110,48 +3264,6 @@
    "url": "https://aci.aero/2026/11/16/airports-to-governments-at-icaos-air-transport-conference-back-airports-for-strong-economies-and-communities/",
    "data": "2026-11-16T05:30:19+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "JCDecaux UK rolls out new ‘attention’ aligned ad offering for TR brands",
-   "url": "https://www.trbusiness.com/regional-news/international/jcdecaux-uk-rolls-out-new-attention-aligned-ad-offering-for-tr-brands/285617",
-   "data": "2026-11-15T18:11:57+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "VIEW NOW: November issue – MEADFA show edition",
-   "url": "https://www.trbusiness.com/regional-news/international/view-now-november-issue-meadfa-show-edition/285520",
-   "data": "2026-11-15T16:04:39+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Trieste Airport and Aeroforma Studio pay homage to heritage",
-   "url": "https://moodiedavittreport.com/trieste-airport-and-aeroforma-studio-pay-homage-to-heritage/?utm_source=rss&utm_medium=rss&utm_campaign=trieste-airport-and-aeroforma-studio-pay-homage-to-heritage",
-   "data": "2026-11-15T12:59:02+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Unifree Duty Free introduces dedicated K-Beauty area at IST",
-   "url": "https://www.trbusiness.com/channel-news/airports/unifree-duty-free-introduces-dedicated-k-beauty-area-at-ist/285611",
-   "data": "2026-11-15T12:16:34+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Duty Free World Council Q3 Monitor: Travel retail exclusives and new product discovery gain ground",
-   "url": "https://moodiedavittreport.com/duty-free-world-council-q3-monitor-travel-retail-exclusives-and-new-product-discovery-gain-ground/?utm_source=rss&utm_medium=rss&utm_campaign=duty-free-world-council-q3-monitor-travel-retail-exclusives-and-new-product-discovery-gain-ground",
-   "data": "2026-11-15T11:33:56+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "The Moodie Davitt eZine: ACI Europe’s revised Tender Code puts long-term value in focus",
-   "url": "https://moodiedavittreport.com/the-moodie-davitt-ezine-aci-europes-revised-tender-code-puts-long-term-value-in-focus/?utm_source=rss&utm_medium=rss&utm_campaign=the-moodie-davitt-ezine-aci-europes-revised-tender-code-puts-long-term-value-in-focus",
-   "data": "2026-11-15T11:19:54+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3159,14 +3271,14 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-15T02:33:38.155222+00:00",
+   "data": "2026-12-16T02:35:30.711408+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-15T02:33:38.155222+00:00",
+   "data": "2026-12-16T02:35:30.711408+00:00",
    "tipo": "estudo"
   },
   {
