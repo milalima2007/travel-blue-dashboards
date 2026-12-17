@@ -1,12 +1,8 @@
 {
- "atualizado": "2026-12-16T17:31:17+00:00",
+ "atualizado": "2026-12-17T13:41:35+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
- "fontes_com_falha": [
-  "DFNI",
-  "DFNI/TravelBlue",
-  "DFNI/clientes"
- ],
+ "fontes_com_falha": [],
  "travelblue": [
   {
    "fonte": "TRBusiness",
@@ -88,6 +84,20 @@
  ],
  "clientes": [
   {
+   "fonte": "DFNI",
+   "titulo": "Avolta launches Okinawa loyalty programme in Japan",
+   "url": "https://www.dfnionline.com/latest-news/avolta-launches-club-avolta-okinawa-loyalty-programme-in-japan-17-12-2026/",
+   "data": "2026-12-17T13:28:44+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Avolta puts sense of place centre stage with upgraded World Duty Free store at Jersey Airport",
+   "url": "https://moodiedavittreport.com/avolta-puts-sense-of-place-centre-stage-with-upgraded-world-duty-free-store-at-jersey-airport/?utm_source=rss&utm_medium=rss&utm_campaign=avolta-puts-sense-of-place-centre-stage-with-upgraded-world-duty-free-store-at-jersey-airport",
+   "data": "2026-12-17T11:19:44+00:00",
+   "tipo": "clientes"
+  },
+  {
    "fonte": "TRBusiness",
    "titulo": "Lagardère Travel Retail unveils transformed Auckland Duty Free",
    "url": "https://www.trbusiness.com/regional-news/asia-pacific/lagardere-travel-retail-unveils-transformed-auckland-duty-free/286714",
@@ -99,6 +109,13 @@
    "titulo": "Chanel partners with Avolta for Barcelona Airport T1 Fragrance & Beauty boutique",
    "url": "https://moodiedavittreport.com/chanel-partners-with-avolta-for-barcelona-airport-t1-fragrance-beauty-boutique/?utm_source=rss&utm_medium=rss&utm_campaign=chanel-partners-with-avolta-for-barcelona-airport-t1-fragrance-beauty-boutique",
    "data": "2026-12-16T16:05:48+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Avolta secures long-term motorway concession extensions in Switzerland",
+   "url": "https://www.dfnionline.com/brand-news/food-beverage/avolta-secures-long-term-motorway-concession-extensions-in-switzerland-16-12-2026/",
+   "data": "2026-12-16T13:03:53+00:00",
    "tipo": "clientes"
   },
   {
@@ -1021,10 +1038,136 @@
  ],
  "noticias": [
   {
+   "fonte": "DFNI",
+   "titulo": "Estée Lauder TR brings Grand Hotel festive experience to Asia Pacific",
+   "url": "https://www.dfnionline.com/brand-news/cosmetics/estee-lauder-tr-brings-grand-hotel-festive-experience-to-asia-pacific-17-12-2026/",
+   "data": "2026-12-17T12:10:35+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Noida International Airport announces Sanjay Khanna as Chief Executive Officer",
+   "url": "https://moodiedavittreport.com/noida-international-airport-names-sanjay-khanna-as-chief-executive-officer/?utm_source=rss&utm_medium=rss&utm_campaign=noida-international-airport-names-sanjay-khanna-as-chief-executive-officer",
+   "data": "2026-12-17T11:57:02+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Estée Lauder goes grand with APAC festive activations",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/estee-lauder-goes-grand-with-apac-festive-activations/286740",
+   "data": "2026-12-17T11:53:50+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "DFNI Product Award Winners 2026: Beauty",
+   "url": "https://www.dfnionline.com/latest-news/dfni-product-award-winners-2026-beauty-17-12-2026/",
+   "data": "2026-12-17T11:43:10+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Baileys puts festive gifting in focus across 10 European airports",
+   "url": "https://www.trbusiness.com/regional-news/europe/baileys-puts-festive-gifting-in-focus-across-10-european-airports/286733",
+   "data": "2026-12-17T11:38:58+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "The Trinity Forum 2027 attendees invited to secure preferential rates at Milan Marriott Hotel",
+   "url": "https://moodiedavittreport.com/the-trinity-forum-2027-attendees-invited-to-secure-preferential-rates-at-milan-marriott-hotel/?utm_source=rss&utm_medium=rss&utm_campaign=the-trinity-forum-2027-attendees-invited-to-secure-preferential-rates-at-milan-marriott-hotel",
+   "data": "2026-12-17T11:24:51+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "BAT GTR closes 2026 with European airport activations and exclusives",
+   "url": "https://www.dfnionline.com/brand-news/tobacco-new-gen-products/bat-gtr-closes-2026-with-european-airport-activations-and-exclusives-17-12-2026/",
+   "data": "2026-12-17T11:20:55+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Boss celebrates Australian Open partnership with Changi Airport pop-up",
+   "url": "https://www.dfnionline.com/brand-news/fashion-leathergoods/boss-celebrates-australian-open-partnership-with-changi-airport-pop-up-17-12-2026/",
+   "data": "2026-12-17T11:05:47+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "‘Make It Grand’ – Estée Lauder Travel Retail launches colourful holiday campaign across Asia Pacific",
+   "url": "https://moodiedavittreport.com/make-it-grand-estee-lauder-travel-retail-launches-colourful-holiday-campaign-across-asia-pacific/?utm_source=rss&utm_medium=rss&utm_campaign=make-it-grand-estee-lauder-travel-retail-launches-colourful-holiday-campaign-across-asia-pacific",
+   "data": "2026-12-17T10:31:23+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Jura Scotch whisky reveals Aurora travel retail-exclusive collection",
+   "url": "https://moodiedavittreport.com/jura-scotch-whisky-reveals-aurora-travel-retail-exclusive-collection/?utm_source=rss&utm_medium=rss&utm_campaign=jura-scotch-whisky-reveals-aurora-travel-retail-exclusive-collection",
+   "data": "2026-12-17T09:48:25+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Dubai Duty Free to mark 43rd anniversary with 24-hour discount drive",
+   "url": "https://moodiedavittreport.com/dubai-duty-free-to-mark-43rd-anniversary-with-24-hour-discount-drive/?utm_source=rss&utm_medium=rss&utm_campaign=dubai-duty-free-to-mark-43rd-anniversary-with-24-hour-discount-drive",
+   "data": "2026-12-17T09:46:40+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "EVERRICH Duty Free turns up the festive sparkle with Swarovski at Taoyuan International Airport",
+   "url": "https://moodiedavittreport.com/everrich-duty-free-turns-up-the-festive-sparkle-with-swarovski-at-taoyuan-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=everrich-duty-free-turns-up-the-festive-sparkle-with-swarovski-at-taoyuan-international-airport",
+   "data": "2026-12-17T09:11:44+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "DFS unwraps Care Bears-themed festive experiences across Hong Kong and Macau",
+   "url": "https://moodiedavittreport.com/dfs-unwraps-care-bears-themed-festive-experiences-across-hong-kong-and-macau/?utm_source=rss&utm_medium=rss&utm_campaign=dfs-unwraps-care-bears-themed-festive-experiences-across-hong-kong-and-macau",
+   "data": "2026-12-17T09:09:38+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Puig showcases Jean Paul Gaultier La Favorite’s couture-inspired activation across European airports",
+   "url": "https://moodiedavittreport.com/puig-showcases-jean-paul-gaultier-la-favorites-couture-inspired-activation-across-european-airports/?utm_source=rss&utm_medium=rss&utm_campaign=puig-showcases-jean-paul-gaultier-la-favorites-couture-inspired-activation-across-european-airports",
+   "data": "2026-12-17T08:34:14+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "St-Germain puts airport dwell time to use at Frankfurt",
+   "url": "https://www.trbusiness.com/regional-news/europe/st-germain-puts-airport-dwell-time-to-use-at-frankfurt/286724",
+   "data": "2026-12-17T07:58:04+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Cultural cues and culinary diversity: SSP begins a new chapter at Belfast International Airport",
+   "url": "https://moodiedavittreport.com/cultural-cues-and-culinary-diversity-ssps-tale-of-transformation-at-belfast-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=cultural-cues-and-culinary-diversity-ssps-tale-of-transformation-at-belfast-international-airport",
+   "data": "2026-12-17T07:43:50+00:00",
+   "tipo": "noticia"
+  },
+  {
    "fonte": "TRBusiness",
    "titulo": "Munich Airport diversifies retail mix with new openings",
    "url": "https://www.trbusiness.com/regional-news/europe/munich-airport-diversifies-retail-mix-with-new-openings/286709",
    "data": "2026-12-16T13:57:21+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Kate Herzig: The Power of Never Standing Still",
+   "url": "https://www.dfnionline.com/dfni-blog-comment/interviews-2/kate-herzig-the-power-of-never-standing-still-16-12-2026/",
+   "data": "2026-12-16T13:16:00+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "2026: A Year in Travel Retail – Part 2",
+   "url": "https://www.dfnionline.com/dfni-blog-comment/2026-a-year-in-travel-retail-part-2-16-12-2026/",
+   "data": "2026-12-16T12:35:28+00:00",
    "tipo": "noticia"
   },
   {
@@ -1035,10 +1178,31 @@
    "tipo": "noticia"
   },
   {
+   "fonte": "DFNI",
+   "titulo": "Jean Paul Gaultier brings Parisian-inspired activation to Paris CDG Airport",
+   "url": "https://www.dfnionline.com/brand-news/fragrances/jean-paul-gaultier-brings-parisian-inspired-activation-to-paris-cdg-airport-16-12-2026/",
+   "data": "2026-12-16T12:26:13+00:00",
+   "tipo": "noticia"
+  },
+  {
    "fonte": "TRBusiness",
    "titulo": "BAT GTR rounds off 2026 with European airport activations",
    "url": "https://www.trbusiness.com/regional-news/europe/bat-gtr-rounds-off-2026-with-european-airport-activations/286698",
    "data": "2026-12-16T12:13:07+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "Sanya Hailv Duty Free City launches inaugural Members’ Carnival",
+   "url": "https://www.dfnionline.com/latest-news/sanya-hailv-duty-free-city-launches-inaugural-members-carnival-16-12-2026/",
+   "data": "2026-12-16T11:49:29+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "iGA Istanbul Airport and Unifree establish UNIGA Duty Free joint venture",
+   "url": "https://www.dfnionline.com/latest-news/iga-istanbul-airport-and-unifree-establish-uniga-duty-free-joint-venture-16-12-2026/",
+   "data": "2026-12-16T11:10:42+00:00",
    "tipo": "noticia"
   },
   {
@@ -1067,6 +1231,13 @@
    "titulo": "Haikou Meilan Airport shopping festival returns with focus on local products and cultural experiences",
    "url": "https://moodiedavittreport.com/haikou-meilan-airport-shopping-festival-returns-with-fresh-focus-on-local-products-and-cultural-experiences/?utm_source=rss&utm_medium=rss&utm_campaign=haikou-meilan-airport-shopping-festival-returns-with-fresh-focus-on-local-products-and-cultural-experiences",
    "data": "2026-12-16T10:09:03+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "The DFNI Travel Retail Edit – Episode 2: MEADFA Conference 2026",
+   "url": "https://www.dfnionline.com/dfni-blog-comment/the-dfni-travel-retail-edit-episode-2-meadfa-conference-2026-16-12-2026/",
+   "data": "2026-12-16T09:37:22+00:00",
    "tipo": "noticia"
   },
   {
@@ -3231,55 +3402,6 @@
    "url": "https://www.trbusiness.com/regional-news/middle-east/le-damas-launches-chocolate-experience-across-three-markets/285692",
    "data": "2026-11-17T15:51:29+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "The Moodies 2026: Deadline for travel retail social and digital excellence awards nears",
-   "url": "https://moodiedavittreport.com/the-moodies-2026-search-for-travel-retail-social-and-digital-excellence-continues-with-two-months-left-to-enter/?utm_source=rss&utm_medium=rss&utm_campaign=the-moodies-2026-search-for-travel-retail-social-and-digital-excellence-continues-with-two-months-left-to-enter",
-   "data": "2026-11-17T13:28:36+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Putting people first when navigating a crisis – and continuing to invest",
-   "url": "https://www.trbusiness.com/channel-news/other-stores/putting-people-first-when-navigating-a-crisis-and-continuing-to-invest/285686",
-   "data": "2026-11-17T11:02:38+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Chivas Regal rolls out Gaurav Gupta-designed XV gift box in global travel retail",
-   "url": "https://www.dfnionline.com/brand-news/liquor-wines/chivas-regal-rolls-out-gaurav-gupta-designed-xv-gift-box-in-global-travel-retail-17-11-2026/",
-   "data": "2026-11-17T10:07:52+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Nice Côte d’Azur Airport selects Moment to power online retail platform",
-   "url": "https://www.dfnionline.com/latest-news/nice-cote-dazur-airport-selects-moment-to-power-online-retail-platform-17-11-2026/",
-   "data": "2026-11-17T09:56:17+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "ACI World",
-   "titulo": "What do travellers want from airports in 2027? To know what happens next.",
-   "url": "https://aci.aero/2026/11/17/what-do-travellers-want-from-airports-in-2027-to-know-what-happens-next/",
-   "data": "2026-11-17T05:30:05+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Nice Côte d’Azur Airport taps Moment’s retail platform to power Nice Airport Shopping online service",
-   "url": "https://moodiedavittreport.com/nice-cote-dazur-airport-taps-moments-retail-platform-to-power-nice-airport-shopping-online-service/?utm_source=rss&utm_medium=rss&utm_campaign=nice-cote-dazur-airport-taps-moments-retail-platform-to-power-nice-airport-shopping-online-service",
-   "data": "2026-11-17T00:41:27+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Cartier and ATÜ Duty Free curate an enhanced luxury experience at Istanbul Airport",
-   "url": "https://moodiedavittreport.com/cartier-and-atu-duty-free-curate-an-enhanced-luxury-experience-at-istanbul-airport/?utm_source=rss&utm_medium=rss&utm_campaign=cartier-and-atu-duty-free-curate-an-enhanced-luxury-experience-at-istanbul-airport",
-   "data": "2026-11-16T22:09:35+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3287,14 +3409,14 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-16T17:31:17.012994+00:00",
+   "data": "2026-12-17T13:41:35.807527+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-16T17:31:17.012994+00:00",
+   "data": "2026-12-17T13:41:35.807527+00:00",
    "tipo": "estudo"
   },
   {
