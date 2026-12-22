@@ -104,6 +104,7 @@ table.dt th.r{text-align:right;}
 table.dt td{padding:7px 10px;border-bottom:1px solid #1e293b;}
 table.dt td.r{text-align:right;font-variant-numeric:tabular-nums;}
 table.dt tr:hover td{background:#1e293b55;}
+table.dt tr.tot td,.al-tbl tr.tot td{font-weight:800;color:#e2e8f0;background:#1e293b;border-bottom:2px solid #334155;}
 .badge{display:inline-block;padding:2px 8px;border-radius:20px;font-size:11px;font-weight:700;}
 .bg{background:#10b98122;color:#10b981;}
 .by{background:var(--accent)22;color:var(--accent);}
@@ -143,7 +144,7 @@ footer{text-align:center;color:var(--dim);font-size:11px;padding:16px;border-top
       <span class="sub"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAeCAMAAABpA6zvAAABfVBMVEVHcEwCbFLDw8OqESMATjXMzMywsLCPBxI1WUnS0tKZChjU1NTOmJ8Db1UASzMAUjerEiUCY0qZDhkAUDeoDyCMBxEAVTmUDxuaCxiZChjR0dHU1NTCwsLCwsKXs6wBUjmMBxICb1eNo5vT09PU1NTDw8O/v78CbVLDw8OvfYK8vLz////MDyPCCxvJDiHEDB3HDR8AdlYAakkAc1MAe1u/ChkAbEwAeFkAcVIAZ0cAZUXPECYAb08AY0TQEikAbVMAfl+OBxGbCRapCRYAX0K11Mu2DiAAbk0AUjfV1dWxCxvvr7b+/v6VCRTurbO3184AaU600MeiDBvw8O8AWj8AVjuRYz7Hx8epDh/q6Ojk4N38+/r49/W5ESXsq7Hp5tre2sHh38rEsKDw7uHrqa9/Vjq3uJ3jzbbOy6qniIHJxqSqpYdzRiaqlm93paZYmJhnQSWbtq7UxbPUtG2yx7ecf2/Ok07U0LS4CRb2w8OPzNWncj9iOB9WNSFxx9khKb0rAAAAK3RSTlMAuP7JyUIEvCL+rYX1g9dg2EIv7u6RCQlyVSFkhWSaq9na66/VryCb1ZkiVhPlrgAAAjhJREFUOMtt1HdTIjEAhvF4IChn717vLRTX9WB3WY4Oyi2CtJMqoGCh2q9/9kuyCVG458/Mb97MzuwEANTE/PT7Mdyzh4/HH5nASKvrBqSmX3ppyfMd1OSb13f96sKaZWk/BcYkr+ja8vm2UK6EViyl8wWEUVNzBoNhbmkfFYmlgCT4fJS5XAmoaRqEUCum0/mpcjkSiZTLDrvVGkkBr4s7IQHv9PULye1261BgThD+B4mjkM4JgjgC3bojUGRzgiiGhyBlVjuCSZE6URyG7oGzRwIgKQ2cJBGoFY5LDFJnj2HInYrhQb2TaxwQaGWOQuIk5AisXf5q9HNFCHe520BQVqlTVTWK4GHtIve73b5gkDgMFS+9Vo1GnWF4UDo7zvVz7Wsd2nVHoJM7Z1g7+3F7meu3Tk+LGDLniMWBB0FyrdPp3NyD1XD3uN74U282tV3GNhwEJtnc5iaCtepVr9fpXBeqcJc7RzAOQknuENROEn9bvW739gRWuCNQHjhZ3kNffZK4uflZOysiyJjDpkM6J8sKgjDdvKq3qocQVrjTIZuTFQIhzBcO8d9b4c4W9IOMQp2iMEirDJjtM4aegfN47kPudMjdfXjEHYPYIeYJjUDqMMyGuBuGjFEoy55QJpvdRp0X8umSxiB33wMIZjKYLM4YjcaZV99wkzvEH1EXCwb8fjPIbi8+n51foe+H6d340ydvPzzAnQZQ8bjf73+xvACAcXZl9FEyfUL+o8VsNluW19Yn8NE/JnD8QNWyGKUAAAAASUVORK5CYII=" width="20" height="15" style="border-radius:2px;vertical-align:middle;margin-right:5px;"> Mexico Margin 2026</span>
     </div>
   </div>
-  <div class="header-right">Jan–Nov 2026 &middot; Updated on 22/12/2026 at 15:15</div>
+  <div class="header-right">Jan–Nov 2026 &middot; Updated on 22/12/2026 at 15:20</div>
 </div>
 
 
@@ -472,6 +473,14 @@ function si(id,col){
 function mkTh(id,col,lbl,right){
   return '<th class="'+(right?'r':'')+'" onclick="thSort(\''+id+'\',\''+col+'\')" style="cursor:pointer">'+lbl+si(id,col)+'</th>';
 }
+/* Total row (first line, so it is visible in long tables). profit+cost = net without shipment tax */
+function totalRow(rows,k,span){
+  var a=[0,0,0,0];
+  rows.forEach(function(r){a[0]+=r.net;a[1]+=r.qty;a[2]+=r.tcost;a[3]+=r.profit;});
+  var base=a[3]+a[2],mg=Math.abs(base)<0.005?null:+(a[3]/base*100).toFixed(1);
+  return '<tr class="tot"><td colspan="'+span+'">Total</td><td class="r">'+fc(a[0],k)+'</td><td class="r">'+fq(a[1])+'</td>'+
+         '<td class="r">'+fc(a[2],k)+'</td><td class="r">'+fc(a[3],k)+'</td><td class="r">'+badge(mg)+'</td></tr>';
+}
 function renderTable(id){
   var d=TDATA[id];if(!d)return;
   var t=document.getElementById(id);if(!t)return;
@@ -507,7 +516,7 @@ function renderTable(id){
     }).join('');
     var el=document.getElementById(d.cid);if(el)el.textContent=sorted.length+' items';
   }
-  t.innerHTML=h+'<tbody>'+rows_html+'</tbody>';
+  t.innerHTML=h+'<tbody>'+totalRow(sorted,d.ckey,d.isSku?4:2)+rows_html+'</tbody>';
 }
 function fillT(id,rows,key,lbl,ckey,cid){
   TDATA[id]={rows:rows,key:key,lbl:lbl,ckey:ckey,cid:cid,isSku:false};
@@ -896,6 +905,8 @@ function askShow(p,q,msg){
         return '<tr><td><strong style="color:#e2e8f0">'+n+'</strong></td><td class="r">'+fq(Math.round(x.qty))+'</td><td class="r">'+fc(x.net,k)+'</td>'+
           '<td class="r">'+f2(x.up)+'</td><td class="r">'+f2(x.uc)+'</td><td class="r">'+fc(x.cost,k)+'</td>'+
           '<td class="r" style="font-weight:700;color:'+(x.mg===null?'#64748b':mclr(x.mg))+'">'+(x.mg===null?'—':fp(x.mg))+'</td></tr>';}).join('')+
+      '<tr class="tot"><td>Total</td><td class="r">'+fq(Math.round(a.qty))+'</td><td class="r">'+fc(a.net,k)+'</td><td class="r">'+f2(a.up)+'</td><td class="r">'+f2(a.uc)+'</td>'+
+      '<td class="r">'+fc(a.cost,k)+'</td><td class="r">'+(a.mg===null?'—':fp(a.mg))+'</td></tr>'+
       '</tbody></table></div>'+(more?'<div class="ask-msg">+'+more+' more not shown. Narrow the question to see them.</div>':'');
   }
   out.innerHTML=chips+main+kpis+tbl+
@@ -970,7 +981,18 @@ function buildCostMatrix(p,rows,d,k){
   hdr+='</tr>';
 
   /* Body */
-  var body='';
+  var avgUc=function(mi){
+    var tc=0,q=0;Object.keys(mat).forEach(function(s){var v=mat[s][mi];if(v){tc+=v.tc;q+=v.qty;}});
+    return q>0?tc/q:null;
+  };
+  var body='<tr class="tot"><td colspan="3">Average unit cost (total cost / units)</td>';
+  moIdxs.forEach(function(mi,idx){
+    var u=avgUc(mi);
+    body+='<td style="text-align:right">'+(u===null?'—':fmt2(u))+'</td>';
+    if(idx>0){var pv=avgUc(moIdxs[idx-1]),pc=(u!==null&&pv)?(u-pv)/pv*100:null;
+      body+='<td style="text-align:right">'+(pc===null?'—':(pc>0?'+':'')+pc.toFixed(1)+'%')+'</td>';}
+  });
+  body+='</tr>';
   skuList.forEach(function(si){
     var sk=skus[si];
     var brand=d.dims.brands[sk.b]||'';
@@ -1274,6 +1296,16 @@ function buildOV(){
     tblHtml += '</tr>';
   });
 
+  /* Average row: currencies differ, so countries cannot be added up; same simple average as the card above */
+  var avgCell=function(vals,extra){
+    var m=vals.length?vals.reduce(function(a,b){return a+b;},0)/vals.length:null;
+    return '<td style="text-align:center;padding:9px 12px;border-top:2px solid #334155;font-weight:800;color:'+mclr(m)+(extra||'')+'">'+fp(m)+'</td>';
+  };
+  tblHtml += '<tr style="background:#1e293b66"><td style="padding:9px 12px;border-top:2px solid #334155;font-weight:800;color:#e2e8f0;white-space:nowrap">LATAM average</td>';
+  tblMo.forEach(function(mo){
+    tblHtml += avgCell(activeDefs.map(function(x){return D[x.k].by_month.find(function(b){return b.month===mo;});}).filter(Boolean).map(function(r){return r.margin;}));
+  });
+  tblHtml += avgCell(activeDefs.map(function(x){return D[x.k].kpi.margin;}),';border-left:1px solid #1e293b')+'</tr>';
   tblHtml += '</tbody></table></div>';
   document.getElementById('ov-margin-table').innerHTML = tblHtml;
 }
