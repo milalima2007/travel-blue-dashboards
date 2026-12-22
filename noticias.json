@@ -1,8 +1,12 @@
 {
- "atualizado": "2026-12-21T16:04:19+00:00",
+ "atualizado": "2026-12-22T14:31:37+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
- "fontes_com_falha": [],
+ "fontes_com_falha": [
+  "DFNI",
+  "DFNI/TravelBlue",
+  "DFNI/clientes"
+ ],
  "travelblue": [
   {
    "fonte": "TRBusiness",
@@ -83,6 +87,69 @@
   }
  ],
  "clientes": [
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Lotte Duty Free strengthens luxury credentials at Jeju Airport",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/lotte-duty-free-strengthens-luxury-credentials-at-jeju-airport/286916",
+   "data": "2026-12-22T13:48:39+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "The Shilla DF Singapore wins two-year P&C concession extension at Changi",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/the-shilla-df-singapore-wins-two-year-pc-concession-extension-at-changi/286904",
+   "data": "2026-12-22T12:42:58+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Avolta’s Journey For Good Foundation raises record funds",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/avoltas-journey-for-good-foundation-raises-record-funds/286898",
+   "data": "2026-12-22T09:47:18+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Lego and Lagardère build momentum at Dubai International Airport with seasonal pop-up",
+   "url": "https://moodiedavittreport.com/lego-and-lagardere-build-momentum-at-dubai-international-airport-with-seasonal-pop-up/?utm_source=rss&utm_medium=rss&utm_campaign=lego-and-lagardere-build-momentum-at-dubai-international-airport-with-seasonal-pop-up",
+   "data": "2026-12-22T08:00:55+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Coeur de Lion and Gebr. Heinemann bring a splash of colour to Travel Free Romania",
+   "url": "https://moodiedavittreport.com/coeur-de-lion-and-gebr-heinemann-bring-a-splash-of-colour-to-travel-free-romania/?utm_source=rss&utm_medium=rss&utm_campaign=coeur-de-lion-and-gebr-heinemann-bring-a-splash-of-colour-to-travel-free-romania",
+   "data": "2026-12-22T06:37:21+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Avolta captures 14-year retail contract at San Francisco International Airport",
+   "url": "https://moodiedavittreport.com/avolta-captures-14-year-retail-contract-at-san-francisco-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=avolta-captures-14-year-retail-contract-at-san-francisco-international-airport",
+   "data": "2026-12-22T03:50:24+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Lotte Duty Free elevates beauty offer at Jeju Airport with trio of openings",
+   "url": "https://moodiedavittreport.com/lotte-duty-free-elevates-luxury-beauty-offer-at-jeju-airport-with-trio-of-openings/?utm_source=rss&utm_medium=rss&utm_campaign=lotte-duty-free-elevates-luxury-beauty-offer-at-jeju-airport-with-trio-of-openings",
+   "data": "2026-12-22T02:47:32+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Avolta’s Hudson awarded 14-year contract at San Francisco Intl. Airport",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/avoltas-hudson-awarded-14-year-contract-at-san-francisco-international-airport/286875",
+   "data": "2026-12-21T17:54:07+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "The Shilla Duty Free secures two-year beauty concession extension at Changi Airport",
+   "url": "https://moodiedavittreport.com/the-shilla-duty-free-secures-two-year-beauty-concession-extension-at-changi-airport/?utm_source=rss&utm_medium=rss&utm_campaign=the-shilla-duty-free-secures-two-year-beauty-concession-extension-at-changi-airport",
+   "data": "2026-12-21T16:00:33+00:00",
+   "tipo": "clientes"
+  },
   {
    "fonte": "TRBusiness",
    "titulo": "Lotte Duty Free expands key categories at Gimhae Airport",
@@ -1121,6 +1188,62 @@
   }
  ],
  "noticias": [
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Henkell Freixenet champions festive gifting across eight airports",
+   "url": "https://www.trbusiness.com/regional-news/international/henkell-freixenet-champions-festive-gifting-across-eight-airports/286906",
+   "data": "2026-12-22T11:57:35+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Rabanne goes full throttle with 1 Million Black European experiential airport campaign",
+   "url": "https://moodiedavittreport.com/rabanne-goes-full-throttle-with-1-million-black-european-airport-campaign/?utm_source=rss&utm_medium=rss&utm_campaign=rabanne-goes-full-throttle-with-1-million-black-european-airport-campaign",
+   "data": "2026-12-22T09:46:49+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Season’s Greetings from TRBusiness",
+   "url": "https://www.trbusiness.com/regional-news/international/seasons-greetings-from-trbusiness-4/286880",
+   "data": "2026-12-22T09:00:17+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "QDF brings wellness bar Tease to Hamad International Airport",
+   "url": "https://www.trbusiness.com/regional-news/middle-east/qdf-brings-wellness-bar-tease-to-hamad-international-airport/286891",
+   "data": "2026-12-22T08:53:13+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Grupo Retail Services expands São Paulo Congonhas Airport presence with key F&B contract gains",
+   "url": "https://moodiedavittreport.com/grupo-retail-services-expands-sao-paulo-congonhas-airport-presence-with-key-fb-contract-gains/?utm_source=rss&utm_medium=rss&utm_campaign=grupo-retail-services-expands-sao-paulo-congonhas-airport-presence-with-key-fb-contract-gains",
+   "data": "2026-12-22T08:35:38+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Henkell Freixenet puts festive fizz in the spotlight with multi-market airport campaign",
+   "url": "https://moodiedavittreport.com/henkell-freixenet-puts-festive-fizz-in-the-spotlight-with-multi-market-airport-campaign/?utm_source=rss&utm_medium=rss&utm_campaign=henkell-freixenet-puts-festive-fizz-in-the-spotlight-with-multi-market-airport-campaign",
+   "data": "2026-12-22T08:20:25+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "The Moodie Davitt eZine: People of the Year and 2026 in review",
+   "url": "https://moodiedavittreport.com/the-moodie-davitt-ezine-people-of-the-year-and-2026-in-review/?utm_source=rss&utm_medium=rss&utm_campaign=the-moodie-davitt-ezine-people-of-the-year-and-2026-in-review",
+   "data": "2026-12-22T08:11:12+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Moodie Davitt CHECK-IN: Grand vision becomes reality at New York JFK and taking personalisation to new heights",
+   "url": "https://moodiedavittreport.com/moodie-davitt-check-in-grand-vision-becomes-reality-at-new-york-jfk-and-taking-personalisation-to-new-heights/?utm_source=rss&utm_medium=rss&utm_campaign=moodie-davitt-check-in-grand-vision-becomes-reality-at-new-york-jfk-and-taking-personalisation-to-new-heights",
+   "data": "2026-12-21T15:45:03+00:00",
+   "tipo": "noticia"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Maison Martell marks Year of the Goat with limited-edition launches and Changi 1st campaign",
@@ -3395,21 +3518,21 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-21T16:04:19.893117+00:00",
+   "data": "2026-12-22T14:31:37.944860+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-21T16:04:19.893117+00:00",
+   "data": "2026-12-22T14:31:37.944860+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Public finance instruments for decarbonizing air transport in europe",
    "url": "https://www.iata.org/en/publications/economics/reports/public-finance-instruments-for-decarbonizing-air-transport-in-europe/",
-   "data": "2026-12-21T16:04:19.893117+00:00",
+   "data": "2026-12-22T14:31:37.944860+00:00",
    "tipo": "estudo"
   },
   {
