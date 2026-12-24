@@ -1,8 +1,10 @@
 {
- "atualizado": "2026-12-23T14:14:34+00:00",
+ "atualizado": "2026-12-24T14:17:32+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
- "fontes_com_falha": [],
+ "fontes_com_falha": [
+  "ACI World"
+ ],
  "travelblue": [
   {
    "fonte": "TRBusiness",
@@ -83,6 +85,34 @@
   }
  ],
  "clientes": [
+  {
+   "fonte": "DFNI",
+   "titulo": "Avolta expands North American duty-free footprint with Atlanta Airport contract",
+   "url": "https://www.dfnionline.com/latest-news/avolta-expands-north-american-duty-free-footprint-with-atlanta-airport-contract-24-12-2026/",
+   "data": "2026-12-24T09:16:53+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Avolta-owned Dufry snaps up key duty-free contract at Hartsfield-Jackson Atlanta Airport",
+   "url": "https://moodiedavittreport.com/avolta-owned-dufry-snaps-up-key-duty-free-contract-at-hartsfield-jackson-atlanta-airport/?utm_source=rss&utm_medium=rss&utm_campaign=avolta-owned-dufry-snaps-up-key-duty-free-contract-at-hartsfield-jackson-atlanta-airport",
+   "data": "2026-12-24T00:46:09+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Lotte Duty Free spreads holiday cheer by fulfilling vulnerable children’s Christmas wishes",
+   "url": "https://moodiedavittreport.com/lotte-duty-free-spreads-holiday-cheer-by-fulfilling-childrens-christmas-wishes/?utm_source=rss&utm_medium=rss&utm_campaign=lotte-duty-free-spreads-holiday-cheer-by-fulfilling-childrens-christmas-wishes",
+   "data": "2026-12-24T00:03:13+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Avolta introduces Café 242 by Hudson hybrid concept in the Caribbean",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/avolta-introduces-cafe-242-by-hudson-hybrid-concept-in-the-caribbean/286966",
+   "data": "2026-12-23T14:16:08+00:00",
+   "tipo": "clientes"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "WHSmith unveils new Aberdeen Airport store as £2.5 million transformation advances",
@@ -1233,6 +1263,69 @@
   }
  ],
  "noticias": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Manchester Airport completes £1.5 billion Terminal 2 transformation with major commercial upgrade",
+   "url": "https://moodiedavittreport.com/manchester-airport-completes-1-5-billion-terminal-2-transformation-with-major-commercial-upgrade/?utm_source=rss&utm_medium=rss&utm_campaign=manchester-airport-completes-1-5-billion-terminal-2-transformation-with-major-commercial-upgrade",
+   "data": "2026-12-24T13:51:13+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "The power of people: TAV’s Aude Ferrand on building a culture of excellence in airport hospitality",
+   "url": "https://moodiedavittreport.com/tavs-aude-ferrand-on-building-a-culture-of-excellence-in-airport-hospitality/?utm_source=rss&utm_medium=rss&utm_campaign=tavs-aude-ferrand-on-building-a-culture-of-excellence-in-airport-hospitality",
+   "data": "2026-12-24T13:07:36+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Zhuhai Duty Free unveils duo of arrivals duty-free stores in Guangdong province",
+   "url": "https://moodiedavittreport.com/zhuhai-duty-free-unveils-duo-of-arrivals-duty-free-stores-in-guangdong-province/?utm_source=rss&utm_medium=rss&utm_campaign=zhuhai-duty-free-unveils-duo-of-arrivals-duty-free-stores-in-guangdong-province",
+   "data": "2026-12-24T09:26:00+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "The Moodie Dialogues: Jenny Lai on Bluespace by Bluebell and the new generation of travelling Chinese customers",
+   "url": "https://moodiedavittreport.com/the-moodie-dialogues-jenny-lai-on-bluespace-by-bluebell-and-the-new-generation-of-travelling-chinese-customers/?utm_source=rss&utm_medium=rss&utm_campaign=the-moodie-dialogues-jenny-lai-on-bluespace-by-bluebell-and-the-new-generation-of-travelling-chinese-customers",
+   "data": "2026-12-24T09:25:21+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "DFNI Product Award Winners 2026: Jewellery & Watches",
+   "url": "https://www.dfnionline.com/latest-news/dfni-product-award-winners-2026-jewellery-watches-24-12-2026/",
+   "data": "2026-12-24T09:00:33+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Duty Zero by cdf launches AI shopping agent Wine Whisperer",
+   "url": "https://moodiedavittreport.com/duty-zero-by-cdf-launches-ai-shopping-agent-wine-whisperer/?utm_source=rss&utm_medium=rss&utm_campaign=duty-zero-by-cdf-launches-ai-shopping-agent-wine-whisperer",
+   "data": "2026-12-24T08:40:52+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Areas expands Barcelona-El Prat Airport dining offer with Vezzo and La Place openings",
+   "url": "https://moodiedavittreport.com/areas-expands-barcelona-el-prat-airport-dining-offer-with-vezzo-and-la-place-openings/?utm_source=rss&utm_medium=rss&utm_campaign=areas-expands-barcelona-el-prat-airport-dining-offer-with-vezzo-and-la-place-openings",
+   "data": "2026-12-24T08:35:36+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Lindt & Sprüngli Global Travel Retail leans on seasonal gifting to drive category growth",
+   "url": "https://moodiedavittreport.com/lindt-sprungli-global-travel-retail-leans-on-seasonal-gifting-to-drive-category-growth/?utm_source=rss&utm_medium=rss&utm_campaign=lindt-sprungli-global-travel-retail-leans-on-seasonal-gifting-to-drive-category-growth",
+   "data": "2026-12-24T08:06:44+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Images of the Day: Western Sydney Airport spreads festive cheer amid first Christmas celebrations",
+   "url": "https://moodiedavittreport.com/images-of-the-day-western-sydney-airport-spreads-festive-cheer-amid-first-christmas-celebrations/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-western-sydney-airport-spreads-festive-cheer-amid-first-christmas-celebrations",
+   "data": "2026-12-23T15:21:56+00:00",
+   "tipo": "noticia"
+  },
   {
    "fonte": "TRBusiness",
    "titulo": "Walker’s gets festive with expanded GTR range as demand for Scottish goods grows",
@@ -3493,111 +3586,6 @@
    "url": "https://moodiedavittreport.com/mars-wrigley-and-ospree-duty-free-introduce-mms-experience-at-mumbai-airport/?utm_source=rss&utm_medium=rss&utm_campaign=mars-wrigley-and-ospree-duty-free-introduce-mms-experience-at-mumbai-airport",
    "data": "2026-11-24T15:18:24+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "The Moodies winners in profile: KOSÉ Travel Retail connects conservation and digital engagement with ‘Mangrove to Ocean’",
-   "url": "https://moodiedavittreport.com/the-moodies-2025-winners-kose-travel-retail-connects-conservation-and-digital-engagement-with-mangrove-to-ocean/?utm_source=rss&utm_medium=rss&utm_campaign=the-moodies-2025-winners-kose-travel-retail-connects-conservation-and-digital-engagement-with-mangrove-to-ocean",
-   "data": "2026-11-24T13:12:56+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Revised China Customs rules for cosmetics labels boost traditional (but not offshore) duty free",
-   "url": "https://moodiedavittreport.com/revised-china-customs-requirements-for-cosmetics-labelling-exempt-traditional-but-not-offshore-duty-freeexempt/?utm_source=rss&utm_medium=rss&utm_campaign=revised-china-customs-requirements-for-cosmetics-labelling-exempt-traditional-but-not-offshore-duty-freeexempt",
-   "data": "2026-11-24T13:11:12+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Cartwright & Butler marks Heathrow’s 80th anniversary with World Duty Free exclusive",
-   "url": "https://moodiedavittreport.com/cartwright-butler-marks-heathrows-80th-anniversary-with-world-duty-free-exclusive/?utm_source=rss&utm_medium=rss&utm_campaign=cartwright-butler-marks-heathrows-80th-anniversary-with-world-duty-free-exclusive",
-   "data": "2026-11-24T11:50:36+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Moët Hennessy Travel Retail brings Cognac heritage to life across Asia",
-   "url": "https://www.dfnionline.com/brand-news/liquor-wines/moet-hennessy-travel-retail-celebrates-hennessys-heritage-with-exclusive-events-across-asia-24-11-2026/",
-   "data": "2026-11-24T11:49:24+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Brewing up new business: Evolvending enters airport coffee category with Florida debut",
-   "url": "https://moodiedavittreport.com/brewing-up-new-business-evolvending-enters-airport-coffee-category-with-florida-debut/?utm_source=rss&utm_medium=rss&utm_campaign=brewing-up-new-business-evolvending-enters-airport-coffee-category-with-florida-debut",
-   "data": "2026-11-24T11:44:43+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Travelex extends airport footprint across Australia and New Zealand",
-   "url": "https://moodiedavittreport.com/travelex-extends-airport-footprint-across-australia-and-new-zealand/?utm_source=rss&utm_medium=rss&utm_campaign=travelex-extends-airport-footprint-across-australia-and-new-zealand",
-   "data": "2026-11-24T11:32:51+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "China excludes Hainan offshore duty-free cosmetics from new labelling exemption",
-   "url": "https://www.dfnionline.com/brand-news/cosmetics/china-excludes-hainan-offshore-duty-free-cosmetics-from-new-labelling-exemption-24-11-2026/",
-   "data": "2026-11-24T11:21:04+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Choices by DL expands travel retail presence with Changi Airport debut",
-   "url": "https://www.dfnionline.com/brand-news/jewellery-watches/choices-by-dl-expands-travel-retail-presence-with-changi-airport-debut-24-11-2026/",
-   "data": "2026-11-24T11:17:37+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Emirates reveals new First Class Lounge at Dubai Airport amid AED400 million transformation",
-   "url": "https://moodiedavittreport.com/emirates-reveals-new-first-class-lounge-at-dubai-airport-amid-aed400-million-transformation/?utm_source=rss&utm_medium=rss&utm_campaign=emirates-reveals-new-first-class-lounge-at-dubai-airport-amid-aed400-million-transformation",
-   "data": "2026-11-24T11:00:35+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "CDFI opens duty-free store onboard Adora Flora City",
-   "url": "https://www.dfnionline.com/latest-news/cdfi-opens-duty-free-store-onboard-adora-flora-city-24-11-2026/",
-   "data": "2026-11-24T10:15:58+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "JIVAGO 24K Gold targets Middle East and Africa travel retail growth with Liberty campaign",
-   "url": "https://moodiedavittreport.com/jivago-24k-gold-targets-middle-east-and-africa-travel-retail-growth-with-liberty-campaign/?utm_source=rss&utm_medium=rss&utm_campaign=jivago-24k-gold-targets-middle-east-and-africa-travel-retail-growth-with-liberty-campaign",
-   "data": "2026-11-24T10:01:34+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Loacker backs “cross-sector progress” at The Trinity Forum 2027 as Coffee Break Partner",
-   "url": "https://moodiedavittreport.com/loacker-backs-cross-sector-progress-at-the-trinity-forum-2027-as-coffee-break-partner/?utm_source=rss&utm_medium=rss&utm_campaign=loacker-backs-cross-sector-progress-at-the-trinity-forum-2027-as-coffee-break-partner",
-   "data": "2026-11-23T17:10:13+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Villars launches festive chocolate collection in Switzerland and Dubai",
-   "url": "https://moodiedavittreport.com/villars-launches-festive-chocolate-collection-in-switzerland-and-dubai/?utm_source=rss&utm_medium=rss&utm_campaign=villars-launches-festive-chocolate-collection-in-switzerland-and-dubai",
-   "data": "2026-11-23T16:24:17+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "‘Spirit of Legacy’ – Maurice and Marie Hennessy honour nine generations of Cognac heritage with private dinner series",
-   "url": "https://moodiedavittreport.com/spirit-of-legacy-maurice-and-marie-hennessy-honour-nine-generations-of-cognac-heritage-with-private-dinner-series/?utm_source=rss&utm_medium=rss&utm_campaign=spirit-of-legacy-maurice-and-marie-hennessy-honour-nine-generations-of-cognac-heritage-with-private-dinner-series",
-   "data": "2026-11-23T15:33:55+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "ACI World",
-   "titulo": "ACI Airports Innovate 2026 kicks off in Barcelona with focus on AI, Net-Zero, and operational efficiency",
-   "url": "https://aci.aero/2026/11/23/aci-airports-innovate-2026-kicks-off-in-barcelona-with-focus-on-ai-net-zero-and-operational-efficiency/",
-   "data": "2026-11-23T14:54:12+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3605,21 +3593,21 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-23T14:14:34.544103+00:00",
+   "data": "2026-12-24T14:17:32.477287+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-23T14:14:34.544103+00:00",
+   "data": "2026-12-24T14:17:32.477287+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Public finance instruments for decarbonizing air transport in europe",
    "url": "https://www.iata.org/en/publications/economics/reports/public-finance-instruments-for-decarbonizing-air-transport-in-europe/",
-   "data": "2026-12-23T14:14:34.544103+00:00",
+   "data": "2026-12-24T14:17:32.477287+00:00",
    "tipo": "estudo"
   },
   {
