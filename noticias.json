@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T14:17:32+00:00",
+ "atualizado": "2026-12-25T14:14:31+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
  "fontes_com_falha": [
@@ -85,6 +85,13 @@
   }
  ],
  "clientes": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Dufry opens trio of stores at Astana International Airport",
+   "url": "https://moodiedavittreport.com/dufry-opens-trio-of-stores-at-astana-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=dufry-opens-trio-of-stores-at-astana-international-airport",
+   "data": "2026-12-25T10:33:36+00:00",
+   "tipo": "clientes"
+  },
   {
    "fonte": "DFNI",
    "titulo": "Avolta expands North American duty-free footprint with Atlanta Airport contract",
@@ -1263,6 +1270,20 @@
   }
  ],
  "noticias": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Images of the Day: How the global travel retail community is embracing the Christmas spirit",
+   "url": "https://moodiedavittreport.com/images-of-the-day-how-the-travel-retail-community-is-embracing-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-how-the-travel-retail-community-is-embracing-christmas",
+   "data": "2026-12-25T12:23:39+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "DFNI",
+   "titulo": "DFNI Product Award Winners 2026: Food & Confectionery",
+   "url": "https://www.dfnionline.com/latest-news/dfni-product-award-winners-2026-food-confectionery-25-12-2026/",
+   "data": "2026-12-25T09:00:23+00:00",
+   "tipo": "noticia"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Manchester Airport completes £1.5 billion Terminal 2 transformation with major commercial upgrade",
@@ -3509,83 +3530,6 @@
    "url": "https://aci.aero/2026/11/25/aci-brings-the-worlds-airport-innovators-to-montreal-in-2027/",
    "data": "2026-11-25T15:30:15+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Frankfurt Airport brings fine dining and retail together with The Grand Taste campaign",
-   "url": "https://www.dfnionline.com/latest-news/frankfurt-airport-brings-fine-dining-and-retail-together-with-the-grand-taste-campaign-25-11-2026/",
-   "data": "2026-11-25T13:55:15+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "m1nd-set identifies key opportunities in duty free gifting",
-   "url": "https://www.trbusiness.com/regional-news/international/m1nd-set-identifies-key-opportunities-in-duty-free-gifting/285961",
-   "data": "2026-11-25T13:44:29+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "From consumer expectations to creating value – Mapping the future at Dubai Airports",
-   "url": "https://moodiedavittreport.com/from-consumer-expectations-to-creating-value-mapping-the-future-at-dubai-airports/?utm_source=rss&utm_medium=rss&utm_campaign=from-consumer-expectations-to-creating-value-mapping-the-future-at-dubai-airports",
-   "data": "2026-11-25T12:01:03+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Choices by DL makes travel retail debut at Changi Airport",
-   "url": "https://www.trbusiness.com/regional-news/asia-pacific/choices-by-dl-makes-travel-retail-debut-at-changi-airport/285954",
-   "data": "2026-11-25T11:37:26+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Mars Wrigley ITR and Ospree Duty Free unveil India’s first M&M’S Experience",
-   "url": "https://www.dfnionline.com/uncategorized/mars-wrigley-itr-and-ospree-duty-free-unveil-indias-first-mms-experience-25-11-2026/",
-   "data": "2026-11-25T11:34:28+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "BTA expands Central Asian footprint with ten-year Manas International Airport F&B contract",
-   "url": "https://moodiedavittreport.com/bta-expands-central-asian-footprint-with-ten-year-manas-international-airport-fb-contract/?utm_source=rss&utm_medium=rss&utm_campaign=bta-expands-central-asian-footprint-with-ten-year-manas-international-airport-fb-contract",
-   "data": "2026-11-25T11:24:33+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Rémy Cointreau underlines high ambitions for travel retail amid encouraging first-half performance",
-   "url": "https://moodiedavittreport.com/remy-cointreau-underlines-high-ambitions-for-travel-retail-amid-encouraging-first-half-performance/?utm_source=rss&utm_medium=rss&utm_campaign=remy-cointreau-underlines-high-ambitions-for-travel-retail-amid-encouraging-first-half-performance",
-   "data": "2026-11-25T10:55:39+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "In Pictures: Flemingo Duty Free celebrates 15 years in Sri Lanka",
-   "url": "https://www.dfnionline.com/latest-news/in-pictures-flemingo-duty-free-celebrates-15-years-in-sri-lanka-25-11-2026/",
-   "data": "2026-11-25T10:50:49+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Airports of Thailand concession revenue falls by -11% in FY2026",
-   "url": "https://www.trbusiness.com/regional-news/asia-pacific/airports-of-thailand-concession-revenue-falls-by-11-in-fy2026/285941",
-   "data": "2026-11-25T04:17:33+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "ACI World",
-   "titulo": "ACI World names the world’s most innovative airports of 2026",
-   "url": "https://aci.aero/2026/11/24/aci-world-names-the-worlds-most-innovative-airports-of-2026/",
-   "data": "2026-11-24T20:00:54+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Mars Wrigley and Ospree Duty Free introduce M&M’s Experience at Mumbai Airport",
-   "url": "https://moodiedavittreport.com/mars-wrigley-and-ospree-duty-free-introduce-mms-experience-at-mumbai-airport/?utm_source=rss&utm_medium=rss&utm_campaign=mars-wrigley-and-ospree-duty-free-introduce-mms-experience-at-mumbai-airport",
-   "data": "2026-11-24T15:18:24+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3593,21 +3537,21 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-24T14:17:32.477287+00:00",
+   "data": "2026-12-25T14:14:31.771494+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-24T14:17:32.477287+00:00",
+   "data": "2026-12-25T14:14:31.771494+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Public finance instruments for decarbonizing air transport in europe",
    "url": "https://www.iata.org/en/publications/economics/reports/public-finance-instruments-for-decarbonizing-air-transport-in-europe/",
-   "data": "2026-12-24T14:17:32.477287+00:00",
+   "data": "2026-12-25T14:14:31.771494+00:00",
    "tipo": "estudo"
   },
   {
