@@ -1,12 +1,8 @@
 {
- "atualizado": "2026-12-28T17:10:26+00:00",
+ "atualizado": "2026-12-29T15:22:29+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
- "fontes_com_falha": [
-  "DFNI",
-  "DFNI/TravelBlue",
-  "DFNI/clientes"
- ],
+ "fontes_com_falha": [],
  "travelblue": [
   {
    "fonte": "TRBusiness",
@@ -386,13 +382,6 @@
    "titulo": "Lotte Duty Free drives festive engagement with brand activations and retailtainment at Changi Airport",
    "url": "https://moodiedavittreport.com/lotte-duty-free-drives-festive-engagement-with-brand-activations-and-retailtainment-at-changi-airport/?utm_source=rss&utm_medium=rss&utm_campaign=lotte-duty-free-drives-festive-engagement-with-brand-activations-and-retailtainment-at-changi-airport",
    "data": "2026-12-16T09:10:02+00:00",
-   "tipo": "clientes"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "People Moves: Robert Ramsey lands St. Louis Lambert CEO role; Anne-Kristin Hohnschild appointed to lead Heinemann Nordic airports sales",
-   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
-   "data": "2026-12-15T18:20:42+00:00",
    "tipo": "clientes"
   },
   {
@@ -1199,37 +1188,51 @@
    "url": "https://moodiedavittreport.com/pyd-showcases-tous-kaos-collection-with-avolta-at-madrid-barajas-airport/?utm_source=rss&utm_medium=rss&utm_campaign=pyd-showcases-tous-kaos-collection-with-avolta-at-madrid-barajas-airport",
    "data": "2026-11-02T11:31:15+00:00",
    "tipo": "clientes"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Haribo and Avolta launch Halloween treasure hunt across Europe",
-   "url": "https://www.dfnionline.com/brand-news/confectionery-fine-foods/haribo-and-avolta-launch-halloween-treasure-hunt-across-europe-30-10-2026/",
-   "data": "2026-10-30T13:45:34+00:00",
-   "tipo": "clientes"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Marc Jacobs Beauty brings colour and ‘Joyride Sensoriality’ to Sydney Airport with Heinemann Oceania",
-   "url": "https://moodiedavittreport.com/marc-jacobs-beauty-brings-colour-and-joyride-sensoriality-to-sydney-airport-with-heinemann-oceania/?utm_source=rss&utm_medium=rss&utm_campaign=marc-jacobs-beauty-brings-colour-and-joyride-sensoriality-to-sydney-airport-with-heinemann-oceania",
-   "data": "2026-10-30T11:45:03+00:00",
-   "tipo": "clientes"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "China Duty Free International expands China Chic focus with Hong Kong launch of 52TOYS global pop-up tour",
-   "url": "https://moodiedavittreport.com/china-duty-free-international-expands-china-chic-focus-with-hong-kong-launch-of-52toys-global-pop-up-tour/?utm_source=rss&utm_medium=rss&utm_campaign=china-duty-free-international-expands-china-chic-focus-with-hong-kong-launch-of-52toys-global-pop-up-tour",
-   "data": "2026-10-30T09:19:53+00:00",
-   "tipo": "clientes"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Strong Q3 for Avolta but Pudong suffers tobacco setback",
-   "url": "https://www.trbusiness.com/regional-news/international/strong-q3-for-avolta-but-pudong-suffers-tobacco-setback/285222",
-   "data": "2026-10-29T23:52:55+00:00",
-   "tipo": "clientes"
   }
  ],
  "noticias": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Unifree Duty Free marks new year with festive experiences at Istanbul Airport",
+   "url": "https://moodiedavittreport.com/unifree-duty-free-marks-new-year-with-festive-experiences-at-istanbul-airport/?utm_source=rss&utm_medium=rss&utm_campaign=unifree-duty-free-marks-new-year-with-festive-experiences-at-istanbul-airport",
+   "data": "2026-12-29T15:04:21+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "People Moves: Aspire promotes Andrew Marston to Growth Marketing Director; Amouage’s Ahmed Eldeeb takes on senior regional role",
+   "url": "https://moodiedavittreport.com/people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role/?utm_source=rss&utm_medium=rss&utm_campaign=people-moves-carolina-viviani-named-thelios-americas-tr-manager-lagardere-travel-retail-promotes-joyce-popall-to-senior-netherlands-role",
+   "data": "2026-12-29T12:20:42+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Serpent’s Cask offers US$20,000 auction prize for SwanSong Smiles Charity Dinner in Singapore",
+   "url": "https://moodiedavittreport.com/serpents-cask-offers-us20000-auction-prize-for-swansong-smiles-charity-dinner-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=serpents-cask-offers-us20000-auction-prize-for-swansong-smiles-charity-dinner-in-singapore",
+   "data": "2026-12-29T09:15:09+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "China National Service Corporation opens arrivals store at Guiyang Longdongbao International Airport",
+   "url": "https://moodiedavittreport.com/china-national-service-corporation-opens-arrivals-store-at-guiyang-longdongbao-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=china-national-service-corporation-opens-arrivals-store-at-guiyang-longdongbao-international-airport",
+   "data": "2026-12-29T08:34:13+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Dior turns Paris CDG into a festive playground",
+   "url": "https://www.trbusiness.com/regional-news/europe/dior-turns-paris-cdg-into-a-festive-playground/287003",
+   "data": "2026-12-29T08:05:53+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Uncoiled: Serpent’s Cask strikes quickly in travel retail",
+   "url": "https://moodiedavittreport.com/coiled-and-now-released-serpents-cask-strikes-quickly-in-travel-retail/?utm_source=rss&utm_medium=rss&utm_campaign=coiled-and-now-released-serpents-cask-strikes-quickly-in-travel-retail",
+   "data": "2026-12-29T03:31:52+00:00",
+   "tipo": "noticia"
+  },
   {
    "fonte": "TRBusiness",
    "titulo": "Lindt targets confectionery growth through seasonal gifting",
@@ -1239,7 +1242,7 @@
   },
   {
    "fonte": "The Moodie Davitt Report",
-   "titulo": "CDF Taikoo Li Sanya complex to host Cirque du Soleil show amid opening phase",
+   "titulo": "CDF Taikoo Li Sanya to host Cirque du Soleil show amid opening phase",
    "url": "https://moodiedavittreport.com/cdf-taikoo-li-sanya-complex-to-host-cirque-du-soleil-show-amid-opening-phase/?utm_source=rss&utm_medium=rss&utm_campaign=cdf-taikoo-li-sanya-complex-to-host-cirque-du-soleil-show-amid-opening-phase",
    "data": "2026-12-28T08:59:23+00:00",
    "tipo": "noticia"
@@ -3343,21 +3346,21 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-28T17:10:26.987806+00:00",
+   "data": "2026-12-29T15:22:29.576719+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-28T17:10:26.987806+00:00",
+   "data": "2026-12-29T15:22:29.576719+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Public finance instruments for decarbonizing air transport in europe",
    "url": "https://www.iata.org/en/publications/economics/reports/public-finance-instruments-for-decarbonizing-air-transport-in-europe/",
-   "data": "2026-12-28T17:10:26.987806+00:00",
+   "data": "2026-12-29T15:22:29.576719+00:00",
    "tipo": "estudo"
   },
   {
