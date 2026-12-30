@@ -1,8 +1,10 @@
 {
- "atualizado": "2026-12-29T15:22:29+00:00",
+ "atualizado": "2026-12-30T14:39:47+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
- "fontes_com_falha": [],
+ "fontes_com_falha": [
+  "ACI World"
+ ],
  "travelblue": [
   {
    "fonte": "TRBusiness",
@@ -83,6 +85,13 @@
   }
  ],
  "clientes": [
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Lotte Duty Free joins 2027 Korea Grand Sale to drive inbound tourism and foreign spending",
+   "url": "https://moodiedavittreport.com/lotte-duty-free-joins-2027-korea-grand-sale-to-drive-inbound-tourism-and-foreign-spending/?utm_source=rss&utm_medium=rss&utm_campaign=lotte-duty-free-joins-2027-korea-grand-sale-to-drive-inbound-tourism-and-foreign-spending",
+   "data": "2026-12-30T01:25:34+00:00",
+   "tipo": "clientes"
+  },
   {
    "fonte": "TRBusiness",
    "titulo": "Lotte Duty Free spreads festive cheer in Incheon",
@@ -1193,6 +1202,48 @@
  "noticias": [
   {
    "fonte": "The Moodie Davitt Report",
+   "titulo": "Interview: Groupe ADP strikes an upbeat note as rollout of Extime eco-system continues",
+   "url": "https://moodiedavittreport.com/interview-groupe-adp-strikes-an-upbeat-note-as-rollout-of-extime-eco-system-continues/?utm_source=rss&utm_medium=rss&utm_campaign=interview-groupe-adp-strikes-an-upbeat-note-as-rollout-of-extime-eco-system-continues",
+   "data": "2026-12-30T12:20:49+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Lotte targets international shoppers with Korea Grand Sale",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/lotte-targets-international-shoppers-with-korea-grand-sale/287033",
+   "data": "2026-12-30T11:24:05+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Cam Ranh International Terminal, IPP Travel Retail and I.A.A.C Global sign airport advertising development strategic partnership",
+   "url": "https://moodiedavittreport.com/cam-ranh-international-terminal-ipp-travel-retail-and-i-a-a-c-global-sign-airport-advertising-development-strategic-partnership/?utm_source=rss&utm_medium=rss&utm_campaign=cam-ranh-international-terminal-ipp-travel-retail-and-i-a-a-c-global-sign-airport-advertising-development-strategic-partnership",
+   "data": "2026-12-30T09:17:06+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Unifree rings in the New Year at Istanbul Airport",
+   "url": "https://www.trbusiness.com/regional-news/europe/unifree-rings-in-the-new-year-at-istanbul-airport/287025",
+   "data": "2026-12-30T09:07:10+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Shinsegae taps into K-pop fandom with Zo&Friends airport debut",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/shinsegae-taps-into-k-pop-fandom-with-zofriends-airport-debut/287019",
+   "data": "2026-12-30T08:56:15+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "L’Occitane rounds off 50th anniversary with festive GTR campaign",
+   "url": "https://www.trbusiness.com/regional-news/international/loccitane-rounds-off-50th-anniversary-with-festive-gtr-campaign/287011",
+   "data": "2026-12-30T08:36:08+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
    "titulo": "Unifree Duty Free marks new year with festive experiences at Istanbul Airport",
    "url": "https://moodiedavittreport.com/unifree-duty-free-marks-new-year-with-festive-experiences-at-istanbul-airport/?utm_source=rss&utm_medium=rss&utm_campaign=unifree-duty-free-marks-new-year-with-festive-experiences-at-istanbul-airport",
    "data": "2026-12-29T15:04:21+00:00",
@@ -1234,6 +1285,13 @@
    "tipo": "noticia"
   },
   {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Shinsegae Duty Free brings ZO&FRIENDS to Incheon Airport",
+   "url": "https://moodiedavittreport.com/shinsegae-duty-free-brings-zofriends-to-incheon-airport/?utm_source=rss&utm_medium=rss&utm_campaign=shinsegae-duty-free-brings-zofriends-to-incheon-airport",
+   "data": "2026-12-28T23:43:50+00:00",
+   "tipo": "noticia"
+  },
+  {
    "fonte": "TRBusiness",
    "titulo": "Lindt targets confectionery growth through seasonal gifting",
    "url": "https://www.trbusiness.com/regional-news/international/lindt-targets-confectionery-growth-through-seasonal-gifting/286987",
@@ -1245,13 +1303,6 @@
    "titulo": "CDF Taikoo Li Sanya to host Cirque du Soleil show amid opening phase",
    "url": "https://moodiedavittreport.com/cdf-taikoo-li-sanya-complex-to-host-cirque-du-soleil-show-amid-opening-phase/?utm_source=rss&utm_medium=rss&utm_campaign=cdf-taikoo-li-sanya-complex-to-host-cirque-du-soleil-show-amid-opening-phase",
    "data": "2026-12-28T08:59:23+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Shinsegae Duty Free brings ZO&FRIENDS to Incheon Airport",
-   "url": "https://moodiedavittreport.com/shinsegae-duty-free-brings-zofriends-to-incheon-airport/?utm_source=rss&utm_medium=rss&utm_campaign=shinsegae-duty-free-brings-zofriends-to-incheon-airport",
-   "data": "2026-12-28T08:43:50+00:00",
    "tipo": "noticia"
   },
   {
@@ -3262,83 +3313,6 @@
    "url": "https://www.trbusiness.com/regional-news/international/calm-is-a-commercial-measure-sita-on-passenger-wellbeing/286038",
    "data": "2026-11-30T15:00:17+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Designed to feel good: Why traveller wellbeing could be good for business",
-   "url": "https://www.trbusiness.com/regional-news/international/designed-to-feel-good-why-traveller-wellbeing-could-be-good-for-business/285989",
-   "data": "2026-11-30T13:00:36+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Local Heroes: Pressi Vend puts Australian wellness brands on the map at Sydney Airport",
-   "url": "https://moodiedavittreport.com/local-heroes-pressi-vend-puts-australian-wellness-brands-on-the-map-at-sydney-airport/?utm_source=rss&utm_medium=rss&utm_campaign=local-heroes-pressi-vend-puts-australian-wellness-brands-on-the-map-at-sydney-airport",
-   "data": "2026-11-30T12:58:06+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Puig to acquire 75% stake in Artessence Group for €1.2bn",
-   "url": "https://www.dfnionline.com/brand-news/fragrances/puig-to-acquire-75-stake-in-artessence-group-for-e1-2bn-30-11-2026/",
-   "data": "2026-11-30T12:25:15+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "McDonald’s signs long-term lease at Western Sydney International Airport",
-   "url": "https://www.dfnionline.com/latest-news/mcdonalds-signs-long-term-lease-at-western-sydney-international-airport-30-11-2026/",
-   "data": "2026-11-30T11:08:33+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "TRI-POD: Up close and authentically with Brown-Forman’s Oscar Camargo",
-   "url": "https://moodiedavittreport.com/tri-pod-up-close-and-authentically-with-brown-formans-oscar-camargo/?utm_source=rss&utm_medium=rss&utm_campaign=tri-pod-up-close-and-authentically-with-brown-formans-oscar-camargo",
-   "data": "2026-11-30T10:34:36+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Estée Lauder unveils destination-inspired travel retail exclusives",
-   "url": "https://www.trbusiness.com/regional-news/asia-pacific/estee-lauder-unveils-destination-inspired-travel-retail-exclusives/286142",
-   "data": "2026-11-30T10:34:28+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Interview: Proximo Spirits’ Roy Summers on the potential of RTDs",
-   "url": "https://www.dfnionline.com/dfni-blog-comment/interviews-2/interview-proximo-spirits-roy-summers-on-the-potential-of-rtds-30-11-2026/",
-   "data": "2026-11-30T10:26:43+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Tullamore D.E.W.’s Be The Blender makes travel retail debut at Dublin Airport",
-   "url": "https://www.dfnionline.com/brand-news/tullamore-d-e-w-s-be-the-blender-makes-travel-retail-debut-at-dublin-airport-30-11-2026/",
-   "data": "2026-11-30T10:24:25+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Tullamore D.E.W.’s Be the Blender: a world first at Dublin Airport",
-   "url": "https://www.trbusiness.com/product-news/wine-spirits/tullamore-d-e-w-s-be-the-blender-elevates-personalisation-at-dublin-airport/286133",
-   "data": "2026-11-30T10:00:49+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Travellers may be short on time, but experiences should not be limited",
-   "url": "https://www.trbusiness.com/channel-news/other-stores/travellers-may-be-short-on-time-but-experiences-should-not-be-limited/285418",
-   "data": "2026-11-30T10:00:29+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "‘Be the Blender’ – Tullamore D.E.W. Irish whiskey and ARI take personalisation to next level with Dublin Airport installation",
-   "url": "https://moodiedavittreport.com/be-the-blender-tullamore-d-e-w-irish-whiskey-and-ari-take-personalisation-to-next-level-with-dublin-airport-installation/?utm_source=rss&utm_medium=rss&utm_campaign=be-the-blender-tullamore-d-e-w-irish-whiskey-and-ari-take-personalisation-to-next-level-with-dublin-airport-installation",
-   "data": "2026-11-30T10:00:13+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3346,21 +3320,21 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-29T15:22:29.576719+00:00",
+   "data": "2026-12-30T14:39:47.071247+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-29T15:22:29.576719+00:00",
+   "data": "2026-12-30T14:39:47.071247+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Public finance instruments for decarbonizing air transport in europe",
    "url": "https://www.iata.org/en/publications/economics/reports/public-finance-instruments-for-decarbonizing-air-transport-in-europe/",
-   "data": "2026-12-29T15:22:29.576719+00:00",
+   "data": "2026-12-30T14:39:47.071247+00:00",
    "tipo": "estudo"
   },
   {
