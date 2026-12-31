@@ -1,10 +1,8 @@
 {
- "atualizado": "2026-12-30T14:39:47+00:00",
+ "atualizado": "2026-12-31T14:51:34+00:00",
  "janela_noticias_dias": 30,
  "janela_estudos_dias": 365,
- "fontes_com_falha": [
-  "ACI World"
- ],
+ "fontes_com_falha": [],
  "travelblue": [
   {
    "fonte": "TRBusiness",
@@ -85,6 +83,34 @@
   }
  ],
  "clientes": [
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Lagardère enters Munich Airport with Aichinger Gastro acquisition",
+   "url": "https://www.trbusiness.com/regional-news/europe/lagardere-enters-munich-airport-with-aichinger-gastro-acquisition-2/287055",
+   "data": "2026-12-31T11:56:52+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "China Duty Free Group unleashes sixth anniversary campaign at Sanya Phoenix Airport",
+   "url": "https://moodiedavittreport.com/china-duty-free-group-unleashes-sixth-anniversary-campaign-at-sanya-phoenix-airport/?utm_source=rss&utm_medium=rss&utm_campaign=china-duty-free-group-unleashes-sixth-anniversary-campaign-at-sanya-phoenix-airport",
+   "data": "2026-12-31T10:19:36+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Connecting fragrance and cocktail culture – How Kilian Paris took over Avolta’s ‘Speakeasy Lounge’ at JFK Terminal 8",
+   "url": "https://moodiedavittreport.com/connecting-fragrance-and-cocktail-culture-kilian-paris-takes-over-avolta-speakeasy-lounge-at-jfk-terminal-8/?utm_source=rss&utm_medium=rss&utm_campaign=connecting-fragrance-and-cocktail-culture-kilian-paris-takes-over-avolta-speakeasy-lounge-at-jfk-terminal-8",
+   "data": "2026-12-31T08:41:39+00:00",
+   "tipo": "clientes"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Lagardère Travel Retail completes Aichinger Gastro acquisition",
+   "url": "https://moodiedavittreport.com/lagardere-travel-retail-completes-aichinger-gastro-acquisition/?utm_source=rss&utm_medium=rss&utm_campaign=lagardere-travel-retail-completes-aichinger-gastro-acquisition",
+   "data": "2026-12-30T17:31:31+00:00",
+   "tipo": "clientes"
+  },
   {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Lotte Duty Free joins 2027 Korea Grand Sale to drive inbound tourism and foreign spending",
@@ -1201,10 +1227,59 @@
  ],
  "noticias": [
   {
+   "fonte": "TRBusiness",
+   "titulo": "Kilian Paris mixes fragrance and cocktail culture at JFK",
+   "url": "https://www.trbusiness.com/regional-news/the-americas/kilian-paris-mixes-fragrance-and-cocktail-culture-at-jfk/287060",
+   "data": "2026-12-31T14:17:00+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "Everrich brings a taste of Taiwan’s coffee culture to airports",
+   "url": "https://www.trbusiness.com/regional-news/asia-pacific/everrich-brings-a-taste-of-taiwans-coffee-culture-to-airports/287048",
+   "data": "2026-12-31T11:29:46+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "The Donegal-style whiskeys of Sliabh Liag Distillers – Creating a smoky niche in a crowded market",
+   "url": "https://moodiedavittreport.com/the-donegal-style-whiskeys-of-sliabh-liag-distillers-creating-a-smoky-niche-in-a-crowded-market/?utm_source=rss&utm_medium=rss&utm_campaign=the-donegal-style-whiskeys-of-sliabh-liag-distillers-creating-a-smoky-niche-in-a-crowded-market",
+   "data": "2026-12-31T09:43:00+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "EVERRICH Duty Free and L.E.A.F COFFEE curate airport range with top local coffee estates",
+   "url": "https://moodiedavittreport.com/everrich-duty-free-and-l-e-a-f-coffee-curate-airport-range-with-top-local-coffee-estates/?utm_source=rss&utm_medium=rss&utm_campaign=everrich-duty-free-and-l-e-a-f-coffee-curate-airport-range-with-top-local-coffee-estates",
+   "data": "2026-12-31T09:41:47+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "TRBusiness",
+   "titulo": "King or queen of travel retail for a day… what would you do?",
+   "url": "https://www.trbusiness.com/channel-news/other-stores/king-or-queen-of-travel-retail-for-a-day-what-would-you-do/287032",
+   "data": "2026-12-30T18:43:24+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Airport Hospitality World: Qantas opens revamped Sydney International facility; Kumul Lounge revealed at Port Moresby Jacksons International",
+   "url": "https://moodiedavittreport.com/airport-hospitality-world-plaza-premium-group-and-desjardins-group-partner-on-montreal-lounge-qantas-to-unveil-new-sydney-facility/?utm_source=rss&utm_medium=rss&utm_campaign=airport-hospitality-world-plaza-premium-group-and-desjardins-group-partner-on-montreal-lounge-qantas-to-unveil-new-sydney-facility",
+   "data": "2026-12-30T15:57:02+00:00",
+   "tipo": "noticia"
+  },
+  {
    "fonte": "The Moodie Davitt Report",
    "titulo": "Interview: Groupe ADP strikes an upbeat note as rollout of Extime eco-system continues",
    "url": "https://moodiedavittreport.com/interview-groupe-adp-strikes-an-upbeat-note-as-rollout-of-extime-eco-system-continues/?utm_source=rss&utm_medium=rss&utm_campaign=interview-groupe-adp-strikes-an-upbeat-note-as-rollout-of-extime-eco-system-continues",
-   "data": "2026-12-30T12:20:49+00:00",
+   "data": "2026-12-30T14:20:49+00:00",
+   "tipo": "noticia"
+  },
+  {
+   "fonte": "The Moodie Davitt Report",
+   "titulo": "Interview: Why happiness is serious business for ARI’s Paula Pryor",
+   "url": "https://moodiedavittreport.com/interview-why-happiness-is-serious-business-for-aris-paula-pryor/?utm_source=rss&utm_medium=rss&utm_campaign=interview-why-happiness-is-serious-business-for-aris-paula-pryor",
+   "data": "2026-12-30T12:45:42+00:00",
    "tipo": "noticia"
   },
   {
@@ -2462,13 +2537,6 @@
   },
   {
    "fonte": "The Moodie Davitt Report",
-   "titulo": "Airport Hospitality World: Plaza Premium Group and Desjardins Group partner on Montréal lounge; Qantas to unveil new Sydney facility",
-   "url": "https://moodiedavittreport.com/airport-hospitality-world-plaza-premium-group-and-desjardins-group-partner-on-montreal-lounge-qantas-to-unveil-new-sydney-facility/?utm_source=rss&utm_medium=rss&utm_campaign=airport-hospitality-world-plaza-premium-group-and-desjardins-group-partner-on-montreal-lounge-qantas-to-unveil-new-sydney-facility",
-   "data": "2026-12-10T12:42:02+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
    "titulo": "In Conversation: Champagne Lanson’s François Van Aal on putting value before volume in travel retail",
    "url": "https://moodiedavittreport.com/in-conversation-champagne-lansons-francois-van-aal-on-putting-value-before-volume-in-travel-retail/?utm_source=rss&utm_medium=rss&utm_campaign=in-conversation-champagne-lansons-francois-van-aal-on-putting-value-before-volume-in-travel-retail",
    "data": "2026-12-10T12:10:02+00:00",
@@ -3166,153 +3234,6 @@
    "url": "https://www.trbusiness.com/regional-news/the-americas/chicago-ohare-seeks-proposals-for-26-fb-and-retail-concessions-in-new-concourses/286226",
    "data": "2026-12-01T14:55:00+00:00",
    "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Images of the Day: Venchi’s largest boutique at sea sets sail on MSC World Asia",
-   "url": "https://moodiedavittreport.com/images-of-the-day-venchis-largest-store-at-sea-sets-sail-on-msc-world-asia/?utm_source=rss&utm_medium=rss&utm_campaign=images-of-the-day-venchis-largest-store-at-sea-sets-sail-on-msc-world-asia",
-   "data": "2026-12-01T14:21:17+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "On location: Lola Casademunt sets sights on travel retail expansion",
-   "url": "https://moodiedavittreport.com/on-location-lola-casademunt-sets-sights-on-travel-retail-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=on-location-lola-casademunt-sets-sights-on-travel-retail-expansion",
-   "data": "2026-12-01T13:26:46+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "The feel-good factor: Bringing a fresh approach to suncare in travel retail",
-   "url": "https://www.trbusiness.com/regional-news/international/the-feel-good-factor-bringing-a-fresh-approach-to-suncare-in-travel-retail/286006",
-   "data": "2026-12-01T13:00:31+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Moët Hennessy targets 30 million travellers with Hennessy X.O OOH media campaign in Asia Pacific",
-   "url": "https://moodiedavittreport.com/moet-hennessy-targets-30-million-travellers-with-hennessy-x-o-ooh-media-campaign-in-asia-pacific/?utm_source=rss&utm_medium=rss&utm_campaign=moet-hennessy-targets-30-million-travellers-with-hennessy-x-o-ooh-media-campaign-in-asia-pacific",
-   "data": "2026-12-01T12:42:37+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "SSP accelerates Asia Pacific expansion with airport openings in New Zealand, Thailand and Indonesia",
-   "url": "https://moodiedavittreport.com/a-taste-of-vietnam-rolld-extends-ssp-partnership-with-auckland-airport-opening/?utm_source=rss&utm_medium=rss&utm_campaign=a-taste-of-vietnam-rolld-extends-ssp-partnership-with-auckland-airport-opening",
-   "data": "2026-12-01T12:19:28+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Onboard Retail extends inflight services contract with Ryanair",
-   "url": "https://moodiedavittreport.com/onboard-retail-extends-inflight-services-contract-with-ryanair/?utm_source=rss&utm_medium=rss&utm_campaign=onboard-retail-extends-inflight-services-contract-with-ryanair",
-   "data": "2026-12-01T11:10:12+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "From Kunafa to Jabuticaba: how world flavours are leading the way in confectionery",
-   "url": "https://www.dfnionline.com/dfni-blog-comment/from-kunafa-to-jabuticaba-how-world-flavours-are-leading-the-way-01-12-2026/",
-   "data": "2026-12-01T11:00:59+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "Onboard Retail secures extended contract with Ryanair",
-   "url": "https://www.dfnionline.com/brand-news/food-beverage/onboard-retail-secures-extended-contract-with-ryanair-01-12-2026/",
-   "data": "2026-12-01T10:49:29+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "“We work in generations, not quarters”: Mars Wrigley ITR share long-term ESG achievements",
-   "url": "https://www.dfnionline.com/csr/we-work-in-generations-not-quarters-mars-wrigley-itr-share-long-term-esg-achievements-01-12-2026/",
-   "data": "2026-12-01T10:17:07+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "“Customers don’t shop by category, they shop by need-state”",
-   "url": "https://www.trbusiness.com/sustainability/customers-dont-shop-by-category-they-shop-by-need-state/285426",
-   "data": "2026-12-01T10:00:51+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Enter the Travel Retail Awards; limited-time 10th anniversary rate available",
-   "url": "https://www.trbusiness.com/regional-news/international/enter-the-travel-retail-awards-limited-time-10th-anniversary-rate-available/286183",
-   "data": "2026-12-01T09:20:45+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "MEADFA 2026: Agzoul calls for agility and resilience amid regional uncertainty",
-   "url": "https://www.dfnionline.com/latest-news/meadfa-2026-agzoul-calls-for-agility-and-resilience-amid-regional-uncertainty-30-11-2026/",
-   "data": "2026-11-30T18:33:50+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "MEADFA 2026: Morocco’s tourism boom unlocks travel retail opportunities",
-   "url": "https://www.dfnionline.com/latest-news/meadfa-2026-moroccos-tourism-boom-unlocks-travel-retail-opportunities-30-11-2026/",
-   "data": "2026-11-30T17:53:12+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Tossed enters travel food & beverage channel with landmark London Gatwick opening",
-   "url": "https://moodiedavittreport.com/tossed-enters-travel-food-beverage-channel-with-landmark-london-gatwick-opening/?utm_source=rss&utm_medium=rss&utm_campaign=tossed-enters-travel-food-beverage-channel-with-landmark-london-gatwick-opening",
-   "data": "2026-11-30T17:13:54+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "DFNI",
-   "titulo": "MEADFA 2026: Industry leaders call for united approach to protecting duty free",
-   "url": "https://www.dfnionline.com/latest-news/meadfa-2026-industry-leaders-call-for-united-approach-to-protecting-duty-free-30-11-2026/",
-   "data": "2026-11-30T17:08:29+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "TFWA and Martin Moodie to chronicle 80 years of travel retail in commemorative book",
-   "url": "https://moodiedavittreport.com/tfwa-and-martin-moodie-to-chronicle-80-years-of-travel-retail-in-commemorative-book/?utm_source=rss&utm_medium=rss&utm_campaign=tfwa-and-martin-moodie-to-chronicle-80-years-of-travel-retail-in-commemorative-book",
-   "data": "2026-11-30T16:54:03+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "Watch this year’s winning moments at the Travel Retail Awards and get set for 2027",
-   "url": "https://www.trbusiness.com/regional-news/international/watch-this-years-winning-moments-and-get-set-for-2027/286166",
-   "data": "2026-11-30T16:25:45+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "CTD: AI shopping recommendations pose new challenge for travel retail",
-   "url": "https://www.trbusiness.com/regional-news/asia-pacific/ctd-ai-shopping-recommendations-pose-new-challenge-for-travel-retail/286204",
-   "data": "2026-11-30T16:17:53+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "The Moodie Davitt Report",
-   "titulo": "Puig to extend niche fragrance portfolio with majority stake in Parfums de Marly and Initio holding company",
-   "url": "https://moodiedavittreport.com/puig-to-acquire-75-stake-in-parfums-de-marly-and-initio-in-expansion-of-niche-fragrance-portfolio/?utm_source=rss&utm_medium=rss&utm_campaign=puig-to-acquire-75-stake-in-parfums-de-marly-and-initio-in-expansion-of-niche-fragrance-portfolio",
-   "data": "2026-11-30T15:57:30+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "SSP America secures master concessions contract at ECP",
-   "url": "https://www.trbusiness.com/regional-news/the-americas/ssp-america-secures-master-concessions-contract-at-ecp/286176",
-   "data": "2026-11-30T15:34:56+00:00",
-   "tipo": "noticia"
-  },
-  {
-   "fonte": "TRBusiness",
-   "titulo": "‘Calm is a commercial measure’: SITA on passenger wellbeing",
-   "url": "https://www.trbusiness.com/regional-news/international/calm-is-a-commercial-measure-sita-on-passenger-wellbeing/286038",
-   "data": "2026-11-30T15:00:17+00:00",
-   "tipo": "noticia"
   }
  ],
  "estudos": [
@@ -3320,21 +3241,21 @@
    "fonte": "IATA",
    "titulo": "Value of air transport country reports",
    "url": "https://www.iata.org/en/publications/economics/reports/value-of-air-transport-country-reports/",
-   "data": "2026-12-30T14:39:47.071247+00:00",
+   "data": "2026-12-31T14:51:34.019211+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Quantifying international catering waste",
    "url": "https://www.iata.org/en/publications/economics/reports/quantifying-international-catering-waste/",
-   "data": "2026-12-30T14:39:47.071247+00:00",
+   "data": "2026-12-31T14:51:34.019211+00:00",
    "tipo": "estudo"
   },
   {
    "fonte": "IATA",
    "titulo": "Public finance instruments for decarbonizing air transport in europe",
    "url": "https://www.iata.org/en/publications/economics/reports/public-finance-instruments-for-decarbonizing-air-transport-in-europe/",
-   "data": "2026-12-30T14:39:47.071247+00:00",
+   "data": "2026-12-31T14:51:34.019211+00:00",
    "tipo": "estudo"
   },
   {
